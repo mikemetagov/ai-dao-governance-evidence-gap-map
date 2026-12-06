@@ -1,0 +1,47 @@
+# Checks the data, runs the Ask tests and builds the site on every push and pull request.
+# Deployment to GitHub Pages runs only on pushes to main, and only works once the repository
+# is public (or on a paid plan) and Pages is set to deploy from GitHub Actions.
+name: Check data, test and build site
+on:
+  push:
+    branches: [main]
+  pull_request: {}
+  workflow_dispatch: {}
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "22"
+      - run: pip install -r requirements.txt
+      - name: Check data and build generated files
+        run: python scripts/build.py
+      - name: Test Ask the Map and Ask the Report
+        run: node tests/ask_tests.mjs
+      - name: Build site
+        run: zensical build --clean
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+  deploy:
+    if: github.event_name == 'push' && github.event.repository.private == false
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

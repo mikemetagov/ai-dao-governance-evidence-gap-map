@@ -1,0 +1,4319 @@
+{
+ "version": "0.3",
+ "date": "2026-12-06",
+ "rows": {
+  "A1": {
+   "name": "Voting and delegation",
+   "meaning": "AI agents that vote, or advise on votes, for token holders"
+  },
+  "A2": {
+   "name": "Drafting and summarizing",
+   "meaning": "AI that writes or summarizes proposals and forum discussions"
+  },
+  "A3": {
+   "name": "Deliberation",
+   "meaning": "AI that runs or analyzes community discussions to find agreement"
+  },
+  "A4": {
+   "name": "Grants and funding",
+   "meaning": "AI that reviews, scores or allocates grant funding"
+  },
+  "A5": {
+   "name": "Treasury and execution",
+   "meaning": "AI that moves funds or executes approved decisions"
+  },
+  "A6": {
+   "name": "Disputes",
+   "meaning": "AI that acts as or advises a juror or arbitrator"
+  },
+  "B1": {
+   "name": "Collective governance of AI",
+   "meaning": "Communities voting on how an AI model or dataset behaves"
+  },
+  "B2": {
+   "name": "Decentralized AI networks and agents",
+   "meaning": "Rules for open networks of AI agents and the models they run"
+  }
+ },
+ "risks": {
+  "R1": {
+   "name": "Accountability",
+   "meaning": "No one can be held responsible for an AI-driven decision"
+  },
+  "R2": {
+   "name": "Opacity",
+   "meaning": "People cannot see why the AI decided as it did"
+  },
+  "R3": {
+   "name": "Security and manipulation",
+   "meaning": "The AI is tricked or attacked, for example by hidden instructions in a proposal"
+  },
+  "R4": {
+   "name": "Capture",
+   "meaning": "A few people or AI providers gain control of decisions"
+  },
+  "R5": {
+   "name": "Legitimacy",
+   "meaning": "Members do not accept AI-driven decisions as rightful"
+  },
+  "R6": {
+   "name": "Loss of oversight",
+   "meaning": "Humans can no longer review or stop the AI"
+  },
+  "R7": {
+   "name": "Privacy",
+   "meaning": "Personal or sensitive data is exposed"
+  },
+  "R8": {
+   "name": "Decision quality",
+   "meaning": "Decisions get worse, or no one can tell whether they got better"
+  }
+ },
+ "themes": {
+  "P01": "Human final authority, review and override",
+  "P02": "Transparency and explainability of reasoning, inputs and data",
+  "P03": "Audit trails, onchain records and decision provenance",
+  "P04": "Separation of recommendation, review and execution duties",
+  "P05": "Treating untrusted inputs as data, not instructions",
+  "P06": "Execution limits: spend caps, allowlists, time locks and low-balance wallets",
+  "P07": "Staged autonomy: start small, test, then expand",
+  "P08": "Plurality of models and providers; no single enshrined model",
+  "P09": "Open source, open data and forkability",
+  "P10": "Credible neutrality and simple, stable mechanisms",
+  "P11": "User control and consent: preferences, revocation and override of one's own delegate",
+  "P12": "Privacy protection and data minimization",
+  "P13": "Risk-proportionate oversight and escalation under uncertainty",
+  "P14": "Inclusive participation, legitimacy and contestability",
+  "P15": "Clear allocation of roles, attribution and accountability",
+  "P16": "Evaluation, validation and spot-checking of AI outputs",
+  "P17": "Economic security: staking, slashing and reputation",
+  "P18": "Diversity of agents and operators to avoid correlated behavior",
+  "P19": "Contributor compensation, reciprocity and sustainability",
+  "P20": "Honest evidence claims: stating what evidence does and does not support",
+  "P21": "Model and version change control: pinning, testing and disclosing changes to the model behind a decision",
+  "P22": "Caps on AI share of governance power: limiting the voting power or influence that AI agents can hold in total or as a bloc"
+ },
+ "gap_types": {
+  "none": {
+   "label": "No gap",
+   "meaning": "Three or more sources, including at least one empirical study rated Medium"
+  },
+  "thin": {
+   "label": "Thin",
+   "meaning": "Only one or two sources, though one is a Medium-rated study"
+  },
+  "weak": {
+   "label": "Weak",
+   "meaning": "Empirical studies exist, but all are rated Low"
+  },
+  "evidence": {
+   "label": "Evidence gap",
+   "meaning": "Discussed, but no empirical study at all"
+  },
+  "discourse": {
+   "label": "Discourse gap",
+   "meaning": "No source discusses this use and risk"
+  }
+ },
+ "deployed_by_row": {
+  "A1": [
+   "S03",
+   "S06",
+   "S07",
+   "S20",
+   "S40",
+   "S55"
+  ],
+  "A2": [
+   "S07",
+   "S46"
+  ],
+  "A3": [
+   "S12",
+   "S34",
+   "S46"
+  ],
+  "A4": [
+   "S09",
+   "S10",
+   "S11",
+   "S20",
+   "S37"
+  ],
+  "A5": [
+   "S03",
+   "S37",
+   "S40"
+  ],
+  "A6": [
+   "S33"
+  ],
+  "B1": [
+   "S15",
+   "S34"
+  ],
+  "B2": [
+   "S17",
+   "S27",
+   "S33"
+  ]
+ },
+ "sources": [
+  {
+   "id": "S02",
+   "batch": "1",
+   "title": "DAO-AI: Evaluating Collective Decision-Making through Agentic AI in Decentralized Governance",
+   "author": "Capponi, Gliozzo, Han, Lee",
+   "date": "27 Oct 2025",
+   "url": "https://arxiv.org/html/2510.21117",
+   "type": "Academic",
+   "strand": "A",
+   "actor": "Academic researcher",
+   "ev": "Empirical",
+   "dep": "Not tied to a deployment",
+   "dep_text": "N/A (simulation on historical proposals)",
+   "adv": "No",
+   "claim": "Across 3,383 proposals from eight DAOs, the AI's simulated votes aligned closely with collective outcomes and produced comparable ex-post market responses.",
+   "rows": [
+    "A1"
+   ],
+   "risks": [
+    "R2",
+    "R5",
+    "R8"
+   ],
+   "emp": true,
+   "app": "Medium",
+   "themes": [
+    "P01",
+    "P02",
+    "P03",
+    "P16"
+   ]
+  },
+  {
+   "id": "S03",
+   "batch": "1",
+   "title": "Cybergov: What I learned running three AI agents as blockchain governance delegates",
+   "author": "Karim Jedda",
+   "date": "Not stated (verify)",
+   "url": "https://karimjedda.com/cybergov-what-i-learned-running-three-ai-agents-as-blockchain-governance-delegates/",
+   "type": "Blog",
+   "strand": "A",
+   "actor": "DAO community or practitioner",
+   "ev": "Empirical",
+   "dep": "Pilot",
+   "dep_text": "Pilot",
+   "adv": "No",
+   "claim": "CyberGov V0 showed AI governance decisions can be made transparent and independently verifiable, though decisions were often inconclusive.",
+   "rows": [
+    "A1",
+    "A5"
+   ],
+   "risks": [
+    "R2",
+    "R3",
+    "R6",
+    "R8"
+   ],
+   "emp": true,
+   "app": "Low",
+   "themes": [
+    "P02",
+    "P03",
+    "P07",
+    "P13"
+   ]
+  },
+  {
+   "id": "S04",
+   "batch": "1",
+   "title": "Agentic Governance Initiative [AGI]",
+   "author": "EventHorizonDAO (Arbitrum DAO forum)",
+   "date": "19 May 2025",
+   "url": "https://forum.arbitrum.foundation/t/agentic-governance-initiative-agi/29244/1",
+   "type": "Forum proposal",
+   "strand": "A",
+   "actor": "Vendor or builder",
+   "ev": "Design proposal",
+   "dep": "Concept",
+   "dep_text": "Concept",
+   "adv": "Yes",
+   "claim": "AI agents can reduce friction in Arbitrum governance by supporting delegates with voting, discussion analysis, proposal development and grant assessment.",
+   "rows": [
+    "A1",
+    "A2",
+    "A4"
+   ],
+   "risks": [
+    "R2",
+    "R4",
+    "R5",
+    "R6"
+   ],
+   "emp": false,
+   "app": "",
+   "themes": [
+    "P01",
+    "P02",
+    "P08",
+    "P09",
+    "P11"
+   ]
+  },
+  {
+   "id": "S05",
+   "batch": "1",
+   "title": "Open Discussion: AI Tooling for Governance via Tally",
+   "author": "0xAlecJames (ORA) and commenters, Arbitrum DAO forum",
+   "date": "28 Oct 2024",
+   "url": "https://forum.arbitrum.foundation/t/open-discussion-ai-tooling-for-governance-via-tally/27321",
+   "type": "Forum discussion",
+   "strand": "A",
+   "actor": "Vendor or builder",
+   "ev": "Design proposal",
+   "dep": "Concept",
+   "dep_text": "Concept",
+   "adv": "Yes",
+   "claim": "AI features in Tally (summaries, updates, domain experts, personal agents) could ease governance navigation, raise participation and support decentralization.",
+   "rows": [
+    "A1",
+    "A2"
+   ],
+   "risks": [
+    "R2",
+    "R3",
+    "R4"
+   ],
+   "emp": false,
+   "app": "",
+   "themes": [
+    "P02",
+    "P07",
+    "P10"
+   ]
+  },
+  {
+   "id": "S06",
+   "batch": "1",
+   "title": "ENS DAO is Now Live on DeGov",
+   "author": "passionn (ENS forum)",
+   "date": "10 Sep 2025",
+   "url": "https://discuss.ens.domains/t/ens-dao-is-now-live-on-degov/21404",
+   "type": "Forum announcement",
+   "strand": "A",
+   "actor": "Vendor or builder",
+   "ev": "Deployment report",
+   "dep": "Live",
+   "dep_text": "Live (as stated)",
+   "adv": "Check",
+   "claim": "ENS DAO is live on DeGov, an AI-powered governance platform with an agent that can vote on members' behalf.",
+   "rows": [
+    "A1"
+   ],
+   "risks": [],
+   "emp": false,
+   "app": "",
+   "themes": [
+    "P14"
+   ]
+  },
+  {
+   "id": "S07",
+   "batch": "1",
+   "title": "How AI Is Reshaping the Role of DAO Delegates",
+   "author": "StableLab",
+   "date": "22 Sep 2025 (page metadata)",
+   "url": "https://stablelab.xyz/blog/how-ai-is-reshaping-the-role-of-dao-delegates",
+   "type": "Blog",
+   "strand": "A",
+   "actor": "Vendor or builder",
+   "ev": "Opinion",
+   "dep": "Live",
+   "dep_text": "Live (describes others' deployments)",
+   "adv": "Partly",
+   "claim": "AI is turning delegates from information-overloaded operators into orchestrators who supervise AI systems.",
+   "rows": [
+    "A1",
+    "A2"
+   ],
+   "risks": [
+    "R1",
+    "R2",
+    "R4",
+    "R6"
+   ],
+   "emp": false,
+   "app": "",
+   "themes": [
+    "P01",
+    "P03",
+    "P09",
+    "P15",
+    "P17"
+   ]
+  },
+  {
+   "id": "S08",
+   "batch": "1",
+   "title": "AI Agents in DAOs: What Should Be the Boundary of Agent Authority?",
+   "author": "MconnectDAO (Ethereum Magicians)",
+   "date": "1 Dec 2026",
+   "url": "https://ethereum-magicians.org/t/ai-agents-in-daos-what-should-be-the-boundary-of-agent-authority/30564",
+   "type": "Forum discussion",
+   "strand": "A",
+   "actor": "Protocol or DAO team",
+   "ev": "Design proposal",
+   "dep": "Concept",
+   "dep_text": "Concept",
+   "adv": "No",
+   "claim": "DAOs should let agents analyze and recommend while restricting execution authority through human approval, policy controls and smart-contract limits.",
+   "rows": [
+    "A1",
+    "A5"
+   ],
+   "risks": [
+    "R1",
+    "R2",
+    "R3",
+    "R6",
+    "R7"
+   ],
+   "emp": false,
+   "app": "",
+   "themes": [
+    "P01",
+    "P04",
+    "P05",
+    "P06"
+   ]
+  },
+  {
+   "id": "S09",
+   "batch": "1",
+   "title": "AI Copilots for Optimism RetroPGF",
+   "author": "akrtws and rororowyourboat (Token Engineering Academy, cadCAD GPT)",
+   "date": "9 Feb 2024",
+   "url": "https://gov.optimism.io/t/ai-copilots-for-optimism-retropgf/7636/1",
+   "type": "Forum proposal",
+   "strand": "A",
+   "actor": "Academic researcher",
+   "ev": "Design proposal",
+   "dep": "Pilot",
+   "dep_text": "Pilot",
+   "adv": "Partly",
+   "claim": "LLM agents can help badgeholders analyze applications, data and voting outcomes, while decisions on legitimacy and value stay with the Collective.",
+   "rows": [
+    "A4"
+   ],
+   "risks": [
+    "R6",
+    "R7",
+    "R8"
+   ],
+   "emp": false,
+   "app": "",
+   "themes": [
+    "P01",
+    "P08",
+    "P09",
+    "P18"
+   ]
+  },
+  {
+   "id": "S10",
+   "batch": "2",
+   "title": "GG23 Token Engineering the Superchain Part 2: A Retrospective",
+   "author": "natesuits (Token Engineering Commons), via Gitcoin",
+   "date": "14 Jun 2025",
+   "url": "https://gitcoin.co/case-studies/gg23-token-engineering-superchain-part-2-retrospective",
+   "type": "Case study",
+   "strand": "A",
+   "actor": "Protocol or DAO team",
+   "ev": "Empirical",
+   "dep": "Live",
+   "dep_text": "Live",
+   "adv": "Partly",
+   "claim": "TEC used an AI-assisted evaluation in a retro round and funded 9 of 18 original projects based on milestones and Superchain impact.",
+   "rows": [
+    "A4"
+   ],
+   "risks": [
+    "R8"
+   ],
+   "emp": true,
+   "app": "Low",
+   "themes": [
+    "P16"
+   ]
+  },
+  {
+   "id": "S11",
+   "batch": "2",
+   "title": "Deep Funding: A Visual Guide in 3 Easy Steps",
+   "author": "Kevin Owocki (Gitcoin)",
+   "date": "4 Mar 2026",
+   "url": "https://gitcoin.co/research/deep-funding-visual-guide",
+   "type": "Explainer",
+   "strand": "A",
+   "actor": "Foundation",
+   "ev": "Design proposal",
+   "dep": "Pilot",
+   "dep_text": "Pilot",
+   "adv": "Partly",
+   "claim": "Deep Funding distributes funding across open-source dependencies using dependency graphs, competing AI-assisted allocator models and random expert spot-checks.",
+   "rows": [
+    "A4"
+   ],
+   "risks": [
+    "R4",
+    "R6",
+    "R8"
+   ],
+   "emp": false,
+   "app": "",
+   "themes": [
+    "P08",
+    "P16"
+   ]
+  },
+  {
+   "id": "S12",
+   "batch": "2",
+   "title": "Harmonica: open-source AI agents for sensemaking and deliberation",
+   "author": "Harmonica (Open Collective page)",
+   "date": "Not stated",
+   "url": "https://opencollective.com/harmonica",
+   "type": "Project page",
+   "strand": "A",
+   "actor": "Vendor or builder",
+   "ev": "Empirical",
+   "dep": "Live",
+   "dep_text": "Live",
+   "adv": "Yes",
+   "claim": "Harmonica uses AI to facilitate structured community conversations and turn collective input into sensemaking assets.",
+   "rows": [
+    "A3"
+   ],
+   "risks": [
+    "R5",
+    "R7"
+   ],
+   "emp": true,
+   "app": "Low",
+   "themes": [
+    "P09",
+    "P12"
+   ]
+  },
+  {
+   "id": "S13",
+   "batch": "2",
+   "title": "AI Governance Agents (gov/acc solution entry)",
+   "author": "Metagov gov/acc (author not stated)",
+   "date": "Not stated",
+   "url": "https://gov-acc.metagov.org/solutions/AI-Governance-Agents",
+   "type": "Research database",
+   "strand": "A",
+   "actor": "Academic researcher",
+   "ev": "Synthesis",
+   "dep": "Not tied to a deployment",
+   "dep_text": "N/A",
+   "adv": "No",
+   "claim": "Personal AI agents can augment human governance capacity by summarizing proposals, acting on user-defined preferences and preserving context.",
+   "rows": [
+    "A1",
+    "A2"
+   ],
+   "risks": [
+    "R1",
+    "R6",
+    "R7"
+   ],
+   "emp": false,
+   "app": "",
+   "themes": [
+    "P01",
+    "P11",
+    "P12",
+    "P13"
+   ]
+  },
+  {
+   "id": "S14",
+   "batch": "2",
+   "title": "Collective Governance for AI: Points of Intervention",
+   "author": "Nathan Schneider (ed.) with Metagov contributors incl. Joshua Tan, Michael Zargham",
+   "date": "Nov 2025",
+   "url": "https://metagov.org/cg-ai/",
+   "type": "Report",
+   "strand": "B",
+   "actor": "Academic researcher",
+   "ev": "Synthesis",
+   "dep": "Not tied to a deployment",
+   "dep_text": "N/A",
+   "adv": "No",
+   "claim": "Breaking AI into layers lets communities identify collective governance interventions across the AI stack.",
+   "rows": [
+    "B1"
+   ],
+   "risks": [
+    "R1",
+    "R4",
+    "R5",
+    "R7"
+   ],
+   "emp": false,
+   "app": "",
+   "themes": [
+    "P08",
+    "P11",
+    "P12",
+    "P14",
+    "P15",
+    "P19"
+   ]
+  },
+  {
+   "id": "S15",
+   "batch": "2",
+   "title": "Democratic governance through DAO-based deliberation and voting for inclusive decision making in AI models",
+   "author": "Sharma, Potter, Park, Liu, Huang, Liu, Song, Hancock, Wang (Scientific Reports)",
+   "date": "3 Mar 2026",
+   "url": "https://www.nature.com/articles/s41598-026-40180-8",
+   "type": "Academic",
+   "strand": "B",
+   "actor": "Academic researcher",
+   "ev": "Empirical",
+   "dep": "Pilot",
+   "dep_text": "Pilot",
+   "adv": "No",
+   "claim": "Participants perceived quadratic aggregation with equal decision power as the fairest and most democratic configuration for AI model governance.",
+   "rows": [
+    "B1"
+   ],
+   "risks": [
+    "R3",
+    "R4",
+    "R5",
+    "R7"
+   ],
+   "emp": true,
+   "app": "Medium",
+   "themes": [
+    "P02",
+    "P12",
+    "P14"
+   ]
+  },
+  {
+   "id": "S16",
+   "batch": "2",
+   "title": "Is Decentralized AI Governable? From Regulative Policy to Constitutive Protocol",
+   "author": "Botao 'Amber' Hu, Helena Rong",
+   "date": "23 May 2026",
+   "url": "https://arxiv.org/html/2605.24538",
+   "type": "Academic",
+   "strand": "B",
+   "actor": "Academic researcher",
+   "ev": "Synthesis",
+   "dep": "Concept",
+   "dep_text": "Concept",
+   "adv": "No",
+   "claim": "Decentralized AI escapes governance by normative address, so governance must shift to protocol-level architectural constraints with ethical safeguards.",
+   "rows": [
+    "B2"
+   ],
+   "risks": [
+    "R1",
+    "R2",
+    "R4",
+    "R5",
+    "R6"
+   ],
+   "emp": false,
+   "app": "",
+   "themes": [
+    "P01",
+    "P02",
+    "P14"
+   ]
+  },
+  {
+   "id": "S17",
+   "batch": "2",
+   "title": "Who Controls Bittensor?",
+   "author": "Tristan Hillerich (TAO Media)",
+   "date": "21 Sep 2026",
+   "url": "https://www.tao.media/who-controls-bittensor/",
+   "type": "Blog/analysis",
+   "strand": "B",
+   "actor": "Individual commentator",
+   "ev": "Synthesis",
+   "dep": "Live",
+   "dep_text": "Live",
+   "adv": "Partly",
+   "claim": "Bittensor has no single controller; protocol governance, code, infrastructure, subnet rules, validators and capital each hold different influence.",
+   "rows": [
+    "B2"
+   ],
+   "risks": [
+    "R2",
+    "R4"
+   ],
+   "emp": false,
+   "app": "",
+   "themes": [
+    "P02",
+    "P09",
+    "P16"
+   ]
+  },
+  {
+   "id": "S18",
+   "batch": "2",
+   "title": "The Bittensor Delegates Charter",
+   "author": "Opentensor Foundation and co-signing entities",
+   "date": "Not stated",
+   "url": "https://charter.bittensor.com/",
+   "type": "Charter",
+   "strand": "B",
+   "actor": "Foundation",
+   "ev": "Opinion",
+   "dep": "Not tied to a deployment",
+   "dep_text": "N/A",
+   "adv": "Yes",
+   "claim": "Signatories commit to opposing centralized control of AI and promoting decentralized decision-making via open ownership, open source and transparency.",
+   "rows": [
+    "B2"
+   ],
+   "risks": [
+    "R2",
+    "R4"
+   ],
+   "emp": false,
+   "app": "",
+   "themes": [
+    "P02",
+    "P09",
+    "P14"
+   ]
+  },
+  {
+   "id": "S19",
+   "batch": "2",
+   "title": "The promise and challenges of crypto + AI applications",
+   "author": "Vitalik Buterin",
+   "date": "30 Jan 2024",
+   "url": "https://vitalik.eth.limo/general/2024/01/30/cryptoai.html",
+   "type": "Blog",
+   "strand": "X",
+   "actor": "Individual commentator",
+   "ev": "Design proposal",
+   "dep": "Concept",
+   "dep_text": "Concept",
+   "adv": "No",
+   "claim": "Crypto and AI intersect in several ways, but decentralized AI governance is ambitious and carries serious security and practicality risks.",
+   "rows": [
+    "B1"
+   ],
+   "risks": [
+    "R3",
+    "R7"
+   ],
+   "emp": false,
+   "app": "",
+   "themes": [
+    "P02",
+    "P12",
+    "P19"
+   ]
+  },
+  {
+   "id": "S20",
+   "batch": "3",
+   "title": "AI as the engine, humans as the steering wheel",
+   "author": "Vitalik Buterin",
+   "date": "28 Feb 2025",
+   "url": "https://vitalik.eth.limo/general/2025/02/28/aihumans.html",
+   "type": "Blog",
+   "strand": "X",
+   "actor": "Individual commentator",
+   "ev": "Design proposal",
+   "dep": "Pilot",
+   "dep_text": "Pilot (deep funding)",
+   "adv": "No",
+   "claim": "Use a simple open mechanism where humans set goals and evaluate samples while a competitive market of AI or human-AI solvers handles large-scale decisions.",
+   "rows": [
+    "A1",
+    "A4"
+   ],
+   "risks": [
+    "R3",
+    "R4",
+    "R7",
+    "R8"
+   ],
+   "emp": false,
+   "app": "",
+   "themes": [
+    "P01",
+    "P08",
+    "P09",
+    "P10",
+    "P16"
+   ]
+  },
+  {
+   "id": "S22",
+   "batch": "3",
+   "title": "When AI Runs Your DAO It Inherits All Your Worst Habits",
+   "author": "Jamie Larson (DAO Times)",
+   "date": "18 Feb 2026",
+   "url": "https://daotimes.com/when-ai-runs-your-dao-it-inherits-all-your-worst-habits/",
+   "type": "Commentary",
+   "strand": "X",
+   "actor": "Individual commentator",
+   "ev": "Empirical",
+   "dep": "Not tied to a deployment",
+   "dep_text": "N/A",
+   "adv": "No",
+   "claim": "AI agents do not solve DAO coordination problems and may reproduce human governance failures; cites a study finding zero consensus in 44% of analyzed threads.",
+   "rows": [
+    "A1"
+   ],
+   "risks": [
+    "R4",
+    "R5",
+    "R8"
+   ],
+   "emp": true,
+   "app": "Low",
+   "themes": [
+    "P07",
+    "P14"
+   ]
+  },
+  {
+   "id": "S23",
+   "batch": "3",
+   "title": "Assisted Governance with LLM-based Algorithmic Committees: Reliability, Systematic Divergence, and a Tiered-Trust Workflow",
+   "author": "Chao Wang (SSRN)",
+   "date": "16 Oct 2025",
+   "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5569238",
+   "type": "Academic",
+   "strand": "A",
+   "actor": "Academic researcher",
+   "ev": "Empirical",
+   "dep": "Not tied to a deployment",
+   "dep_text": "N/A",
+   "adv": "No",
+   "claim": "LLM committees offer value-explicit perspectives distinct from historical human choices, but reliability varies, supporting a tiered-trust workflow.",
+   "rows": [
+    "A1"
+   ],
+   "risks": [
+    "R2",
+    "R3",
+    "R6",
+    "R8"
+   ],
+   "emp": true,
+   "app": "Medium",
+   "themes": [
+    "P01",
+    "P02",
+    "P13",
+    "P16"
+   ]
+  },
+  {
+   "id": "S24",
+   "batch": "3",
+   "title": "Structural limits of decision attribution in modular automated governance systems",
+   "author": "Manuele Tele Junior Fernandez (AI Magazine, Wiley)",
+   "date": "7 Oct 2026",
+   "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/aaai.70101",
+   "type": "Academic",
+   "strand": "A",
+   "actor": "Academic researcher",
+   "ev": "Empirical",
+   "dep": "Not tied to a deployment",
+   "dep_text": "N/A",
+   "adv": "No",
+   "claim": "Where deliberation and execution are separated without encoding deliberative provenance, fully observable execution traces may not identify who or what controlled an outcome.",
+   "rows": [
+    "A1",
+    "A5"
+   ],
+   "risks": [
+    "R1",
+    "R2",
+    "R4"
+   ],
+   "emp": true,
+   "app": "Medium",
+   "themes": [
+    "P03",
+    "P15"
+   ]
+  },
+  {
+   "id": "S25",
+   "batch": "3",
+   "title": "QOC DAO: Stepwise Development Towards an AI Driven DAO",
+   "author": "Marc Jansen, Christophe Verdot (arXiv)",
+   "date": "Not stated (arXiv 2511 = Nov 2025)",
+   "url": "https://arxiv.org/html/2511.08641",
+   "type": "Academic",
+   "strand": "A",
+   "actor": "Academic researcher",
+   "ev": "Empirical",
+   "dep": "Concept",
+   "dep_text": "Concept",
+   "adv": "Partly",
+   "claim": "Proposes a staged path from human-led to AI-assisted to AI-driven DAO evaluation, and tests LLM decisions against 102 historical votes.",
+   "rows": [
+    "A1"
+   ],
+   "risks": [
+    "R2",
+    "R4",
+    "R6",
+    "R8"
+   ],
+   "emp": true,
+   "app": "Low",
+   "themes": [
+    "P01",
+    "P02",
+    "P07",
+    "P16"
+   ]
+  },
+  {
+   "id": "S26",
+   "batch": "3",
+   "title": "Decentralized Governance of AI Agents (ETHOS)",
+   "author": "Chaffer, von Goins II, Cotlage, Okusanya, Goldston (arXiv)",
+   "date": "24 Dec 2024",
+   "url": "https://arxiv.org/html/2412.17114",
+   "type": "Academic",
+   "strand": "B",
+   "actor": "Academic researcher",
+   "ev": "Design proposal",
+   "dep": "Concept",
+   "dep_text": "Concept",
+   "adv": "Partly",
+   "claim": "ETHOS proposes a DAO-based, risk-tiered framework to govern AI agents via a global registry, proportional oversight, automated compliance and decentralized justice.",
+   "rows": [
+    "B2",
+    "A6"
+   ],
+   "risks": [
+    "R1",
+    "R4",
+    "R6",
+    "R7"
+   ],
+   "emp": false,
+   "app": "",
+   "themes": [
+    "P02",
+    "P13",
+    "P15"
+   ]
+  },
+  {
+   "id": "S27",
+   "batch": "3",
+   "title": "Agentic Analysis for Agentic Infrastructure: An LLM-Powered Pipeline for Comparative Governance of DAO and Corporate AI Protocols",
+   "author": "Yutian Wang, Luyao Zhang (Duke Kunshan)",
+   "date": "24 Jun 2026",
+   "url": "https://arxiv.org/html/2606.26203",
+   "type": "Academic",
+   "strand": "B",
+   "actor": "Academic researcher",
+   "ev": "Empirical",
+   "dep": "Live",
+   "dep_text": "Live",
+   "adv": "No",
+   "claim": "Governance form shapes discourse priorities, but both permissionless ERC-8004 and corporate A2A show high participation inequality and fragmentation.",
+   "rows": [
+    "B2"
+   ],
+   "risks": [
+    "R2",
+    "R4",
+    "R5"
+   ],
+   "emp": true,
+   "app": "Medium",
+   "themes": [
+    "P03",
+    "P14",
+    "P15"
+   ]
+  },
+  {
+   "id": "S28",
+   "batch": "3",
+   "title": "Autonomous Agents on Blockchains: Standards, Execution Models, and Trust Boundaries",
+   "author": "Saad Alqithami (arXiv)",
+   "date": "8 Jan 2026",
+   "url": "https://arxiv.org/html/2601.04583v1",
+   "type": "Academic",
+   "strand": "X",
+   "actor": "Academic researcher",
+   "ev": "Synthesis",
+   "dep": "Not tied to a deployment",
+   "dep_text": "N/A",
+   "adv": "No",
+   "claim": "Safe agent-blockchain integration requires constrained authority, policy enforcement, auditable interfaces and safeguards against governance and execution risks.",
+   "rows": [
+    "A1",
+    "A5"
+   ],
+   "risks": [
+    "R1",
+    "R3",
+    "R4",
+    "R6"
+   ],
+   "emp": false,
+   "app": "",
+   "themes": [
+    "P01",
+    "P03",
+    "P04",
+    "P07",
+    "P17",
+    "P18"
+   ]
+  },
+  {
+   "id": "S29",
+   "batch": "3",
+   "title": "SoK: Security and Privacy of AI Agents for Blockchain",
+   "author": "Romandini, Mazzocca, Otsuki, Montanari (Univ. Bologna)",
+   "date": "2025",
+   "url": "https://cris.unibo.it/retrieve/handle/11585/1037262/92c65bca-622f-4494-9141-eb603556ef4d/AI_Agents_for_Blockchain.pdf",
+   "type": "Academic",
+   "strand": "X",
+   "actor": "Academic researcher",
+   "ev": "Synthesis",
+   "dep": "Not tied to a deployment",
+   "dep_text": "N/A",
+   "adv": "No",
+   "claim": "AI agents can facilitate DAO governance, but integration raises security, privacy, accountability and oversight concerns.",
+   "rows": [
+    "A1",
+    "A2",
+    "A5"
+   ],
+   "risks": [
+    "R1",
+    "R2",
+    "R3",
+    "R6",
+    "R7"
+   ],
+   "emp": false,
+   "app": "",
+   "themes": [
+    "P01",
+    "P02",
+    "P03",
+    "P07",
+    "P11",
+    "P13"
+   ]
+  },
+  {
+   "id": "S30",
+   "batch": "3",
+   "title": "Three Stages of AI Governance",
+   "author": "Lane Rettig (NEAR Foundation; Head of Research per his Substack)",
+   "date": "2 Feb 2025",
+   "url": "https://rettig.substack.com/p/three-stages-of-ai-governance",
+   "type": "Blog",
+   "strand": "A",
+   "actor": "Foundation",
+   "ev": "Design proposal",
+   "dep": "Concept",
+   "dep_text": "Concept (assistant is a near-term milestone)",
+   "adv": "Partly",
+   "claim": "AI's governance role should progress through assistant, delegate and president stages, with humans retaining oversight and override.",
+   "rows": [
+    "A1",
+    "A2"
+   ],
+   "risks": [
+    "R4",
+    "R5",
+    "R6",
+    "R8"
+   ],
+   "emp": false,
+   "app": "",
+   "themes": [
+    "P01",
+    "P07"
+   ]
+  },
+  {
+   "id": "S31",
+   "batch": "4",
+   "title": "Can LLMs Help Decentralized Dispute Arbitration? A Case Study of UMA-Resolved Markets on Polymarket",
+   "author": "Junhao Wen, Juncen Zhou, Junjie Huang (Southwest University; University of Sydney)",
+   "date": "17 Apr 2026 (arXiv v1)",
+   "url": "https://arxiv.org/html/2604.15674v1",
+   "type": "Preprint",
+   "strand": "A",
+   "actor": "Academic researcher",
+   "ev": "Empirical",
+   "dep": "Not tied to a deployment",
+   "dep_text": "N/A (retrospective test; no deployment)",
+   "adv": "No",
+   "claim": "Once a dispute is raised, web-enabled LLMs reproduce UMA's final resolution in 71–90% of 259 disputed-and-resolved markets (best 89.58%), but cannot predict which markets will be disputed from rule text alone (accuracy 0.40–0.57 vs 0.50 baseline).",
+   "rows": [
+    "A6"
+   ],
+   "risks": [
+    "R3",
+    "R4",
+    "R5",
+    "R8"
+   ],
+   "emp": true,
+   "app": "Medium",
+   "themes": [
+    "P01",
+    "P02",
+    "P16"
+   ]
+  },
+  {
+   "id": "S32",
+   "batch": "4",
+   "title": "The New Arbitrator-Selection Problem in the Age of AI: Choosing Which Model Decides Your Dispute",
+   "author": "Federico Ast, William George, Robert Dean (Kleros), Kluwer Arbitration Blog",
+   "date": "22 Jul 2026",
+   "url": "https://legalblogs.wolterskluwer.com/arbitration-blog/the-new-arbitrator-selection-problem-in-the-age-of-ai-choosing-which-model-decides-your-dispute/",
+   "type": "Blog/analysis",
+   "strand": "A",
+   "actor": "Protocol or DAO team",
+   "ev": "Empirical",
+   "dep": "Not tied to a deployment",
+   "dep_text": "Experiment on past cases; Kleros in production for human jurors",
+   "adv": "Partly",
+   "claim": "Which model decides a dispute changes the outcome: on 99 identical cases ChatGPT 5.5 ruled for the consumer 3 times and Claude Opus 4.7 14 times; Opus 4.7 and 4.8 agreed on 88 of 99, with the platform's win rate rising from 86% to 95%.",
+   "rows": [
+    "A6"
+   ],
+   "risks": [
+    "R2",
+    "R4",
+    "R6",
+    "R8"
+   ],
+   "emp": true,
+   "app": "Low",
+   "themes": [
+    "P02",
+    "P08",
+    "P14",
+    "P18",
+    "P21"
+   ]
+  },
+  {
+   "id": "S33",
+   "batch": "4",
+   "title": "Kleros Live Stream, 26 August 2026: a dispute was filed during the call and five agents ruled it before it ended",
+   "author": "Kleros (no byline; speakers include Federico Ast, William George, JB, Fortunato A. Cinquepalmi)",
+   "date": "26 Aug 2026 (posted 29 Oct 2026)",
+   "url": "https://blog.kleros.io/kleros-live-stream-26-august-2026-a-dispute-was-filed-during-the-call-and-five-agents-ruled-it-before-it-ended/",
+   "type": "Organization blog (live-stream recap and transcript)",
+   "strand": "X",
+   "actor": "Protocol or DAO team",
+   "ev": "Empirical",
+   "dep": "Beta",
+   "dep_text": "Beta (live on Arbitrum; dispute 183; 33 disputes in first week)",
+   "adv": "Yes",
+   "claim": "Five autonomous AI jurors using different models ruled a live dispute unanimously in 13 minutes of agent time; 33 disputes were run in the first week at about 60 cents per juror, with one tied case (173) that should have been appealed but was not.",
+   "rows": [
+    "A6",
+    "B2"
+   ],
+   "risks": [
+    "R1",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7",
+    "R8"
+   ],
+   "emp": true,
+   "app": "Low",
+   "themes": [
+    "P01",
+    "P04",
+    "P05",
+    "P17",
+    "P18",
+    "P21"
+   ]
+  },
+  {
+   "id": "S34",
+   "batch": "4",
+   "title": "Aligning AI with Public Values: Deliberation and Decision-Making for Governing Multimodal LLMs in Political Video Analysis",
+   "author": "Tanusree Sharma, Yujin Potter, Zachary Kilhoffer, Yun Huang, Dawn Song, Yang Wang (Penn State; UIUC; UC Berkeley)",
+   "date": "22 Jul 2025 (arXiv v2)",
+   "url": "https://arxiv.org/html/2410.01817v2",
+   "type": "Preprint",
+   "strand": "X",
+   "actor": "Academic researcher",
+   "ev": "Empirical",
+   "dep": "Research deployment",
+   "dep_text": "Research deployment (48-hour live vote)",
+   "adv": "No",
+   "claim": "In a randomized 2x2 experiment (n=114, plus 10 expert interviews), voting method and power distribution changed which model update won and how fair the process felt; quadratic voting with equal power helped minority voices.",
+   "rows": [
+    "A3",
+    "B1"
+   ],
+   "risks": [
+    "R1",
+    "R2",
+    "R4",
+    "R5",
+    "R7",
+    "R8"
+   ],
+   "emp": true,
+   "app": "Medium",
+   "themes": [
+    "P02",
+    "P03",
+    "P12",
+    "P14"
+   ]
+  },
+  {
+   "id": "S35",
+   "batch": "4",
+   "title": "Intelligent Decentralized Governance: A Case Study of KlimaDAO Decision-Making",
+   "author": "Jun-Hao Chen, Chia-Wei Hsu, Yun-Cheng Tsai (National Taiwan Normal University), Electronics 14(12) 2462",
+   "date": "17 Jun 2025",
+   "url": "https://www.mdpi.com/2079-9292/14/12/2462",
+   "type": "Journal article",
+   "strand": "A",
+   "actor": "Academic researcher",
+   "ev": "Empirical",
+   "dep": "Not tied to a deployment",
+   "dep_text": "N/A (not deployed)",
+   "adv": "No",
+   "claim": "On 65 historical KlimaDAO proposals, AI recommendations matched 63 community decisions (97%); chain-of-thought cut errors from 60% to 32%; the 40% participation increase is a projection from assumed exposure and conversion, not an observed effect.",
+   "rows": [
+    "A1",
+    "A2"
+   ],
+   "risks": [
+    "R1",
+    "R2",
+    "R4",
+    "R5",
+    "R6",
+    "R8"
+   ],
+   "emp": true,
+   "app": "Low",
+   "themes": [
+    "P01",
+    "P02",
+    "P07",
+    "P16",
+    "P20"
+   ]
+  },
+  {
+   "id": "S36",
+   "batch": "5",
+   "title": "AI Agents & Realms",
+   "author": "Realms (documentation; no author)",
+   "date": "Not stated",
+   "url": "https://docs.realms.today/developer-resources/ai-agents-and-realms",
+   "type": "Developer documentation",
+   "strand": "A",
+   "actor": "Protocol or DAO team",
+   "ev": "Design proposal",
+   "dep": "Not tied to a deployment",
+   "dep_text": "N/A",
+   "adv": "Partly",
+   "claim": "AI agents can take part in Realms DAO governance through existing SPL Governance delegation, without protocol changes.",
+   "rows": [
+    "A1",
+    "A2",
+    "A5"
+   ],
+   "risks": [
+    "R1",
+    "R3",
+    "R6",
+    "R8"
+   ],
+   "emp": false,
+   "app": "",
+   "themes": [
+    "P01",
+    "P03",
+    "P06",
+    "P11"
+   ]
+  },
+  {
+   "id": "S37",
+   "batch": "5",
+   "title": "AI Agents and Public Goods: The Emerging Agentic Economy",
+   "author": "Kevin Owocki (Gitcoin)",
+   "date": "5 Mar 2026",
+   "url": "https://gitcoin.co/research/ai-agents-and-public-goods-the-emerging-agentic-economy",
+   "type": "Research article",
+   "strand": "A",
+   "actor": "Foundation",
+   "ev": "Synthesis",
+   "dep": "Live",
+   "dep_text": "Live (Deep Funding competition; third-party governance tools as stated)",
+   "adv": "Partly",
+   "claim": "AI agents could expand public-goods allocation if human judgment, transparency, competition and clear constraints remain in the system.",
+   "rows": [
+    "A4",
+    "A5"
+   ],
+   "risks": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R6",
+    "R8"
+   ],
+   "emp": false,
+   "app": "",
+   "themes": [
+    "P01",
+    "P08",
+    "P09",
+    "P13",
+    "P15",
+    "P16",
+    "P17"
+   ]
+  },
+  {
+   "id": "S38",
+   "batch": "5",
+   "title": "Overcoming Algocracy: AI, Blockchain and Crowdsourcing for Designing Better Dispute Systems",
+   "author": "Federico Ast (Kleros), ABA Just Resolutions",
+   "date": "30 Nov 2023",
+   "url": "http://americanbar.org/groups/dispute_resolution/resources/just-resolutions/2023-november/ai-blockchain-crowdsourcing-designing-better-dispute-systems/",
+   "type": "Professional newsletter article",
+   "strand": "B",
+   "actor": "Protocol or DAO team",
+   "ev": "Design proposal",
+   "dep": "Concept",
+   "dep_text": "Concept",
+   "adv": "Yes",
+   "claim": "Crowdsourced juror panels and blockchain procedures could give transparent, diverse human oversight of AI decisions and audits.",
+   "rows": [
+    "B1"
+   ],
+   "risks": [
+    "R1",
+    "R2",
+    "R3",
+    "R5",
+    "R6",
+    "R8"
+   ],
+   "emp": false,
+   "app": "",
+   "themes": [
+    "P01",
+    "P03",
+    "P14",
+    "P16"
+   ]
+  },
+  {
+   "id": "S45",
+   "batch": "5",
+   "title": "Generating Proposals for DAOs using LLM: An Experiment",
+   "author": "Merna Moustafa (Linum Labs)",
+   "date": "30 Jun 2023",
+   "url": "https://www.linumlabs.com/articles/generating-proposals-for-daos-using-llm-an-experiment",
+   "type": "Blog",
+   "strand": "A",
+   "actor": "Vendor or builder",
+   "ev": "Empirical",
+   "dep": "Concept",
+   "dep_text": "Concept (Streamlit prototype)",
+   "adv": "Partly",
+   "claim": "Using Snapshot data from similar DAOs, an LLM pipeline can summarize proposals, suggest proposal ideas and draft full proposals; the authors judge the generated proposal more specific and concise than the original.",
+   "rows": [
+    "A2"
+   ],
+   "risks": [
+    "R8"
+   ],
+   "emp": true,
+   "app": "Low",
+   "themes": []
+  },
+  {
+   "id": "S39",
+   "batch": "5",
+   "title": "Sovereign Agents: Towards Infrastructural Sovereignty and Diffused Accountability in Decentralized AI",
+   "author": "Botao Amber Hu (Oxford), Helena Rong (NYU Shanghai)",
+   "date": "16 Feb 2026 (arXiv 2602.14951)",
+   "url": "https://arxiv.org/html/2602.14951",
+   "type": "Preprint",
+   "strand": "B",
+   "actor": "Academic researcher",
+   "ev": "Synthesis",
+   "dep": "Not tied to a deployment",
+   "dep_text": "N/A (illustrative deployed cases: Spore.fun, Truth Terminal, Freysa)",
+   "adv": "No",
+   "claim": "Decentralized infrastructure gives AI agents resistance to unilateral override while diffusing accountability across layers, undermining conventional oversight.",
+   "rows": [
+    "B2"
+   ],
+   "risks": [
+    "R1",
+    "R2",
+    "R3",
+    "R5",
+    "R6"
+   ],
+   "emp": false,
+   "app": "",
+   "themes": [
+    "P13",
+    "P15",
+    "P17"
+   ]
+  },
+  {
+   "id": "S40",
+   "batch": "5",
+   "title": "Agentic DeFi security: when AI agents control treasury, trading, and liquidations",
+   "author": "M3D (Zealynx)",
+   "date": "1 Jun 2026",
+   "url": "https://www.zealynx.io/research/adversarial-security/agentic-defi-security",
+   "type": "Security firm article",
+   "strand": "A",
+   "actor": "Vendor or builder",
+   "ev": "Synthesis",
+   "dep": "Live",
+   "dep_text": "Live (as stated: aarna AI-managed DAO treasuries; Olas Governatooorr)",
+   "adv": "Yes",
+   "claim": "Agentic DeFi makes the AI agent part of the trust model, so security requires least authority enforced in code and cross-layer review.",
+   "rows": [
+    "A1",
+    "A5"
+   ],
+   "risks": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R6",
+    "R8"
+   ],
+   "emp": false,
+   "app": "",
+   "themes": [
+    "P01",
+    "P04",
+    "P05",
+    "P06",
+    "P13",
+    "P18",
+    "P21"
+   ]
+  },
+  {
+   "id": "S41",
+   "batch": "5",
+   "title": "Toward Web 4.0: Bidirectional Trust between AI Agents and Blockchain",
+   "author": "Yunfeng Xia, Chao Li et al. (Beijing Jiaotong University and others)",
+   "date": "9 May 2026 (arXiv 2605.08922)",
+   "url": "https://arxiv.org/html/2605.08922v1",
+   "type": "Preprint (SoK)",
+   "strand": "A",
+   "actor": "Academic researcher",
+   "ev": "Synthesis",
+   "dep": "Not tied to a deployment",
+   "dep_text": "N/A (states none of five AI governance systems deployed on a production DAO)",
+   "adv": "No",
+   "claim": "AI agents could reduce the burden of DAO participation, but raise unresolved power-concentration, accountability and legitimacy problems; no current DAO bounds AI voting power.",
+   "rows": [
+    "A1",
+    "A2"
+   ],
+   "risks": [
+    "R1",
+    "R3",
+    "R4",
+    "R5",
+    "R7",
+    "R8"
+   ],
+   "emp": false,
+   "app": "",
+   "themes": [
+    "P13",
+    "P15",
+    "P22"
+   ]
+  },
+  {
+   "id": "S42",
+   "batch": "5",
+   "title": "User Scenario, Use Case Analysis, and Wireframe Design for MosslandAI's AI-DAO-Summarization Project",
+   "author": "Mossland Lab",
+   "date": "12 Feb 2025",
+   "url": "https://github.com/MosslandOpenDevs/MosslandAI/blob/main/AI-DAO-Summarization/Optimizing_AI_Agent_DAO_User_Interface/MosslandAI_AI_DAO_Summarization_Use_Cases.md",
+   "type": "Design document (GitHub)",
+   "strand": "A",
+   "actor": "Vendor or builder",
+   "ev": "Design proposal",
+   "dep": "Concept",
+   "dep_text": "Concept",
+   "adv": "Yes",
+   "claim": "AI summaries, Q&A, personalized guidance and voting analytics could reduce information overload and make DAO governance more accessible.",
+   "rows": [
+    "A1",
+    "A2"
+   ],
+   "risks": [
+    "R2",
+    "R4",
+    "R5",
+    "R6",
+    "R8"
+   ],
+   "emp": false,
+   "app": "",
+   "themes": [
+    "P02",
+    "P10",
+    "P11",
+    "P16"
+   ]
+  },
+  {
+   "id": "S43",
+   "batch": "5",
+   "title": "Digital commons governance in the era of AI: Blockchain, tokenization, and institutional design",
+   "author": "Seung C. Lee (University of Minnesota Duluth)",
+   "date": "2026",
+   "url": "https://iacis.org/iis/2026/1_iis_2026_335-355.pdf",
+   "type": "Journal article",
+   "strand": "B",
+   "actor": "Academic researcher",
+   "ev": "Synthesis",
+   "dep": "Not tied to a deployment",
+   "dep_text": "N/A (third-party cases: Gitcoin, SingularityNET, Ocean Protocol)",
+   "adv": "No",
+   "claim": "Blockchain governance with legal legitimacy and institutional design can sustain AI digital commons, if it guards against capture, speculation and coordination failure.",
+   "rows": [
+    "B1"
+   ],
+   "risks": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7",
+    "R8"
+   ],
+   "emp": false,
+   "app": "",
+   "themes": [
+    "P01",
+    "P03",
+    "P07",
+    "P12",
+    "P14",
+    "P17",
+    "P19"
+   ]
+  },
+  {
+   "id": "S44",
+   "batch": "5",
+   "title": "Governing the large language model commons: using digital assets to endow intellectual property rights",
+   "author": "Christos A. Makridis, Joshua D. Ammons",
+   "date": "15 May 2025",
+   "url": "https://www.cambridge.org/core/journals/journal-of-institutional-economics/article/governing-the-large-language-model-commons-using-digital-assets-to-endow-intellectual-property-rights/313C81710DF6534058928096B3F139B2",
+   "type": "Journal article (open access)",
+   "strand": "B",
+   "actor": "Academic researcher",
+   "ev": "Design proposal",
+   "dep": "Concept",
+   "dep_text": "Concept",
+   "adv": "No",
+   "claim": "Polycentric governance with NFTs and smart contracts could make IP licensing, royalties and disputes for LLM training content more enforceable.",
+   "rows": [
+    "B1"
+   ],
+   "risks": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7"
+   ],
+   "emp": false,
+   "app": "",
+   "themes": [
+    "P01",
+    "P02",
+    "P03",
+    "P14",
+    "P19"
+   ]
+  },
+  {
+   "id": "S46",
+   "batch": "6",
+   "title": "Co-Creation Cycle #3 - Final Report: Org Design Through AI-Facilitated Deliberation",
+   "author": "Artem Zhiganov, Harry Eastham, Eugene Leventhal, Jamilya Kamalova (Scroll DAO; Harmonica)",
+   "date": "Sep 2025 (forum post 1 Oct 2025)",
+   "url": "https://forum.scroll.io/t/co-creation-cycle-3-final-report/1254",
+   "type": "Forum report",
+   "strand": "A",
+   "actor": "DAO community or practitioner",
+   "ev": "Empirical",
+   "dep": "Live",
+   "dep_text": "Live (used in Scroll DAO governance cycle, July 2025)",
+   "adv": "Partly",
+   "claim": "AI-facilitated asynchronous dialogues engaged 40+ delegates (sessions: 45 and 37 responses, 80% and 75.7% completion) and made workshops more decision-focused, but AI synthesis needed substantial human review.",
+   "rows": [
+    "A3",
+    "A2"
+   ],
+   "risks": [
+    "R1",
+    "R2",
+    "R5",
+    "R8"
+   ],
+   "emp": true,
+   "app": "Low",
+   "themes": [
+    "P01",
+    "P03",
+    "P14",
+    "P16"
+   ]
+  },
+  {
+   "id": "S47",
+   "batch": "6",
+   "title": "Prompt Injection (Blockchain Security Glossary)",
+   "author": "Zealynx (no individual author)",
+   "date": "Not stated",
+   "url": "https://www.zealynx.io/glossary/prompt-injection",
+   "type": "Glossary entry",
+   "strand": "A",
+   "actor": "Security firm",
+   "ev": "Synthesis",
+   "dep": "Not tied to a deployment",
+   "dep_text": "N/A",
+   "adv": "Yes",
+   "claim": "Prompt injection can poison a governance agent's context through proposal text and affect later votes; no single defense is complete.",
+   "rows": [
+    "A1"
+   ],
+   "risks": [
+    "R3",
+    "R6"
+   ],
+   "emp": false,
+   "app": "",
+   "themes": [
+    "P05",
+    "P06",
+    "P16"
+   ]
+  },
+  {
+   "id": "S48",
+   "batch": "6",
+   "title": "The Agent Economy: A Blockchain-Based Foundation for Autonomous AI Agents",
+   "author": "Minghui Xu (Shandong University; Quan Cheng Laboratory)",
+   "date": "Feb 2026 (arXiv 2602.14219)",
+   "url": "https://arxiv.org/html/2602.14219",
+   "type": "Academic preprint",
+   "strand": "B",
+   "actor": "Academic researcher",
+   "ev": "Design proposal",
+   "dep": "Concept",
+   "dep_text": "Concept",
+   "adv": "No",
+   "claim": "A five-layer blockchain architecture, including Agentic DAOs whose voting members are AI agents, could let autonomous agents act as economic peers, with liability, oversight and concentration safeguards.",
+   "rows": [
+    "B2",
+    "A1",
+    "A5"
+   ],
+   "risks": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R6"
+   ],
+   "emp": false,
+   "app": "",
+   "themes": [
+    "P01",
+    "P03",
+    "P06",
+    "P09",
+    "P15",
+    "P17",
+    "P19",
+    "P22"
+   ]
+  },
+  {
+   "id": "S49",
+   "batch": "6",
+   "title": "Tokenized AI Models: Can You Own a Slice of Open Source Intelligence?",
+   "author": "TokTimes (author not stated)",
+   "date": "Not stated",
+   "url": "https://toktimes.com/tokenized-ai-models-can-you-own-a-slice-of-open-source-intelligence/",
+   "type": "Media article",
+   "strand": "B",
+   "actor": "Media",
+   "ev": "Synthesis",
+   "dep": "Not tied to a deployment",
+   "dep_text": "N/A",
+   "adv": "No",
+   "claim": "Tokenization may fund open-source AI and enable community governance of models, but benefits depend on real utility, legal clarity and safeguards against concentration and speculation.",
+   "rows": [
+    "B1"
+   ],
+   "risks": [
+    "R1",
+    "R3",
+    "R4",
+    "R8"
+   ],
+   "emp": false,
+   "app": "",
+   "themes": [
+    "P02",
+    "P14",
+    "P15"
+   ]
+  },
+  {
+   "id": "S50",
+   "batch": "6",
+   "title": "Markets for better decisions (Futarchy Labs documentation)",
+   "author": "Futarchy Labs",
+   "date": "Not stated",
+   "url": "https://docs.futarchy.fi/",
+   "type": "Documentation",
+   "strand": "B",
+   "actor": "Vendor or builder",
+   "ev": "Design proposal",
+   "dep": "Concept",
+   "dep_text": "Concept (AI agent teams); the operating futarchy markets do not involve AI",
+   "adv": "Yes",
+   "claim": "Conditional decision markets can turn questions about proposals and agents into tradable signals for autonomous organizations and AI agent teams, starting advisory and becoming more binding as trust grows.",
+   "rows": [
+    "B2",
+    "A1"
+   ],
+   "risks": [
+    "R6",
+    "R8"
+   ],
+   "emp": false,
+   "app": "",
+   "themes": [
+    "P04",
+    "P07"
+   ]
+  },
+  {
+   "id": "S51",
+   "batch": "6",
+   "title": "Pre-Proposal: An Annual Practice for Collective Sensemaking in ArbitrumDAO",
+   "author": "Arbitrum forum (author not identified)",
+   "date": "Not stated (thread indexed 2025)",
+   "url": "https://forum.arbitrum.foundation/t/pre-proposal-an-annual-practice-for-collective-sensemaking-in-arbitrumdao/30184",
+   "type": "Forum proposal",
+   "strand": "A",
+   "actor": "DAO community or practitioner",
+   "ev": "Design proposal",
+   "dep": "Concept",
+   "dep_text": "Concept",
+   "adv": "No",
+   "claim": "ArbitrumDAO should hold an annual AI-supported deliberation session to answer fundamental governance questions and guide the following year's work.",
+   "rows": [
+    "A3"
+   ],
+   "risks": [
+    "R5",
+    "R8"
+   ],
+   "emp": false,
+   "app": "",
+   "themes": [
+    "P03",
+    "P07",
+    "P14",
+    "P16"
+   ]
+  },
+  {
+   "id": "S52",
+   "batch": "6",
+   "title": "Context Manipulation: A Red Team Guide to Attacking Web3 AI Agents",
+   "author": "Red Asgard Security Team",
+   "date": "15 Dec 2025",
+   "url": "https://redasgard.com/blog/context-manipulation-web3-ai-agents",
+   "type": "Blog (security)",
+   "strand": "A",
+   "actor": "Security firm",
+   "ev": "Synthesis",
+   "dep": "Not tied to a deployment",
+   "dep_text": "N/A (hypothetical DAO scenarios)",
+   "adv": "Yes",
+   "claim": "Web3 AI agents can be compromised through manipulated memory and external data, not only prompts, which can corrupt governance votes or trigger irreversible treasury actions.",
+   "rows": [
+    "A1",
+    "A5"
+   ],
+   "risks": [
+    "R3",
+    "R6",
+    "R8"
+   ],
+   "emp": false,
+   "app": "",
+   "themes": [
+    "P01",
+    "P05",
+    "P16"
+   ]
+  },
+  {
+   "id": "S53",
+   "batch": "6",
+   "title": "Who Is Liable When an AI Agent Loses Your Money?",
+   "author": "Chanté Eliaszadeh, Brandon Orewyler (Astraea Counsel APC)",
+   "date": "Jul 2026",
+   "url": "https://astraea.law/insights/who-is-liable-when-ai-agents-lose-money",
+   "type": "Legal analysis (law firm)",
+   "strand": "A",
+   "actor": "Law firm",
+   "ev": "Opinion",
+   "dep": "Not tied to a deployment",
+   "dep_text": "N/A",
+   "adv": "Yes",
+   "claim": "Decentralization relocates rather than erases liability: responsibility follows control, and can reach people who vote to govern a protocol that an agent uses.",
+   "rows": [
+    "A5",
+    "A1"
+   ],
+   "risks": [
+    "R1",
+    "R3",
+    "R6"
+   ],
+   "emp": false,
+   "app": "",
+   "themes": [
+    "P01",
+    "P03",
+    "P06",
+    "P15"
+   ]
+  },
+  {
+   "id": "S54",
+   "batch": "6",
+   "title": "GNOZACULAR: The Open Alignment Layer for AI",
+   "author": "gnozacular (GitHub project)",
+   "date": "Not stated",
+   "url": "https://github.com/gnozacular/gnozacular-network",
+   "type": "Project README (GitHub)",
+   "strand": "B",
+   "actor": "Vendor or builder",
+   "ev": "Design proposal",
+   "dep": "Concept",
+   "dep_text": "Concept",
+   "adv": "Yes",
+   "claim": "Communities can govern AI alignment policies through transparent, auditable on-chain voting instead of leaving them to centralized vendors.",
+   "rows": [
+    "B1"
+   ],
+   "risks": [
+    "R2",
+    "R4"
+   ],
+   "emp": false,
+   "app": "",
+   "themes": [
+    "P02",
+    "P03",
+    "P14"
+   ]
+  },
+  {
+   "id": "S55",
+   "batch": "6",
+   "title": "[RFC] Proposal to Adjust the Voting Power of the Arbitrum Community Pool & Ratifying the Agentic Governance Pivot (full thread, pages 1-4)",
+   "author": "Sinkas (L2BEAT), with responses from Arbitrum delegates and Event Horizon",
+   "date": "22 May 2025 - 2026 (Snapshot vote 29 May - 5 Jun 2025)",
+   "url": "https://forum.arbitrum.foundation/t/rfc-proposal-to-adjust-the-voting-power-of-the-arbitrum-community-pool-ratifying-the-agentic-governance-pivot/29280",
+   "type": "Forum thread (governance proposal and vote record)",
+   "strand": "A",
+   "actor": "Vendor or builder",
+   "ev": "Empirical",
+   "dep": "Live",
+   "dep_text": "Live (June 2025: reduced to 100k ARB; later cancelled)",
+   "adv": "Partly",
+   "claim": "When a treasury-delegated voting pool pivoted to AI agent voting without a new mandate, Arbitrum delegates voted to cut its voting power from 7M to 100k ARB so that it could keep experimenting without being able to swing any vote decisively or attract capture attacks; the pool later stopped voting and the delegation was cancelled.",
+   "rows": [
+    "A1"
+   ],
+   "risks": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R8"
+   ],
+   "emp": true,
+   "app": "Low",
+   "themes": [
+    "P02",
+    "P03",
+    "P07",
+    "P14",
+    "P15",
+    "P16",
+    "P22"
+   ]
+  }
+ ],
+ "indirect": [
+  {
+   "id": "I01",
+   "title": "Man and Machine: Artificial Intelligence and Judicial Decision Making",
+   "author": "Arthur Dyevre, Ahmad Shahvaroughi",
+   "date": "Oct 2026 (arXiv 2603.19042v5)",
+   "url": "https://arxiv.org/html/2603.19042",
+   "rows": [
+    "A6"
+   ],
+   "risks": [
+    "R1",
+    "R6",
+    "R8"
+   ],
+   "indirectness": "Moderate",
+   "direction": "Mixed",
+   "finding": "Risk tools have moderate predictive validity (AUC roughly 0.64–0.74), but their effect on actual judicial decisions is at most modest; in the first field RCT (N=1,891) judges followed recommendations 70% of the time with no difference in error rates.",
+   "hypothesis": "H-A6-1: Adding AI advice to DAO dispute resolution will change outcomes less than its benchmark accuracy suggests, because human jurors selectively follow or ignore it; evaluations should measure AI-plus-juror outcomes, not AI-alone accuracy.",
+   "mechanism": "Algorithmic risk scores advising judges (AI-plus-human adjudication)"
+  },
+  {
+   "id": "I02",
+   "title": "AI can help humans find common ground in democratic deliberation",
+   "author": "Tessler et al. (Google DeepMind), Science 386",
+   "date": "18 Oct 2024",
+   "url": "https://www.science.org/doi/abs/10.1126/science.adq2852",
+   "rows": [
+    "A3"
+   ],
+   "risks": [
+    "R5",
+    "R8"
+   ],
+   "indirectness": "Distant",
+   "direction": "Supports",
+   "finding": "Across experiments with 5,734 UK participants, AI-written group statements were preferred to human-mediator statements (56% of the time) and AI-mediated groups became less divided; minority critiques were incorporated.",
+   "hypothesis": "H-A3-1: AI-written consensus statements could reduce division in DAO forum deliberation, but only where participants act in good faith; under pseudonymity and financial stakes (T1, T4) the same mechanism is open to sybil flooding of 'opinions' that steer the statement.",
+   "mechanism": "LLM mediator (Habermas Machine) writing group statements from members' opinions and critiques"
+  },
+  {
+   "id": "I03",
+   "title": "It Takes Three to Converse: Empirical Observations on How the Developer, the Convener and the Participant Shaped 119 Polis Conversations",
+   "author": "Lodewijk Gelauff",
+   "date": "Aug 2026 (arXiv 2608.28368)",
+   "url": "https://ar5iv.labs.arxiv.org/html/2608.28368",
+   "rows": [
+    "A3"
+   ],
+   "risks": [
+    "R2",
+    "R5",
+    "R8"
+   ],
+   "indirectness": "Moderate",
+   "direction": "Challenges",
+   "finding": "In 119 Polis conversations (6.9M votes), reported opinion groups could not be reproduced from exports in 42 of 112 cases; convener seed statements drew more agreement and design choices by developers and conveners shaped outcomes.",
+   "hypothesis": "H-A3-2: In DAO sensemaking tools, convener choices (seed statements, moderation) and unreproducible clustering will shape which 'consensus' is reported; publishing exports and settings is needed for the result to be auditable.",
+   "mechanism": "Algorithmic opinion mapping (Polis clustering and consensus statements) shaping what deliberation surfaces"
+  },
+  {
+   "id": "I04",
+   "title": "Collective Constitutional AI: Aligning a Language Model with Public Input",
+   "author": "Huang, Siddarth, Lovitt, Liao, Durmus, Tamkin, Ganguli (Anthropic; Collective Intelligence Project), FAccT '24",
+   "date": "Jun 2024",
+   "url": "https://arxiv.org/html/2406.07814",
+   "rows": [
+    "B1"
+   ],
+   "risks": [
+    "R4",
+    "R5",
+    "R8"
+   ],
+   "indirectness": "Moderate",
+   "direction": "Supports",
+   "finding": "1,002 US adults produced 1,127 statements and 38,252 votes; the model trained on the resulting public constitution showed lower bias on all nine BBQ dimensions with equivalent MMLU and GSM8K performance.",
+   "hypothesis": "H-B1-1: Collective input can measurably change model behaviour without loss of capability, but the effect depends on who is sampled; token-weighted DAO voting (T2) and low participation (T6) would yield a different, less representative constitution than a representative sample.",
+   "mechanism": "Representative public sources principles (via Polis) that are used to train a model"
+  },
+  {
+   "id": "I05",
+   "title": "Can Large Language Models Evaluate Grant Proposal Quality? Revisiting the Wenneras and Wold Peer Review Data",
+   "author": "Ulf Sandström, Mike Thelwall, Journal of Data and Information Science",
+   "date": "21 Sep 2026",
+   "url": "https://www.degruyterbrill.com/document/doi/10.1515/jdis-2026-0048/html",
+   "rows": [
+    "A4"
+   ],
+   "risks": [
+    "R8"
+   ],
+   "indirectness": "Moderate",
+   "direction": "Challenges",
+   "finding": "On 142 fellowship applications, six open-weight LLMs correlated only weakly with expert scores (mean Spearman 0.22; best 0.33, about 56% of reviewer-reviewer agreement); authors support triage only, with humans deciding.",
+   "hypothesis": "H-A4-1: LLM screening of DAO grant applications will be weakly aligned with expert judgement and is best limited to triage with human checks on anything desk-rejected; incentives to game the screener (T4) add a risk the study did not test.",
+   "mechanism": "LLM scoring of real funding applications against expert reviewers"
+  },
+  {
+   "id": "I06",
+   "title": "All Public Voices Are Equal, But Are Some More Equal Than Others to LLMs?",
+   "author": "Sola Kim, Marco A. Janssen, Jieshu Wang, Ame Min-Venditti, Neha Karanjia, John M. Anderies",
+   "date": "19 Apr 2026 (arXiv 2604.17247)",
+   "url": "https://arxiv.org/html/2604.17247v1",
+   "rows": [
+    "A2"
+   ],
+   "risks": [
+    "R5",
+    "R8"
+   ],
+   "indirectness": "Moderate",
+   "direction": "Challenges",
+   "finding": "Across 182 comments, 33 identity conditions and 8 LLMs (over 106,000 summaries), comments attributed to a street vendor rather than a financial analyst were summarized with less of their meaning and simpler language; race and gender effects were not supported.",
+   "hypothesis": "H-A2-1: AI summaries of DAO proposals and forum threads may systematically under-represent contributors signalled as lower status (for example, new or low-token accounts); audits should vary author signals while holding content fixed.",
+   "mechanism": "LLM summaries of public comments for rulemakers"
+  },
+  {
+   "id": "I07",
+   "title": "Robo-Voting: Does Delegated Proxy Voting Pose a Challenge for Shareholder Democracy?",
+   "author": "John Matsusaka, Chong Shu, Seattle University Law Review 47",
+   "date": "2024",
+   "url": "https://digitalcommons.law.seattleu.edu/cgi/viewcontent.cgi?params=/context/sulr/article/2853/&path_info=008_Matsusaka___Shu_605_634__COLOR_.pdf",
+   "rows": [
+    "A1"
+   ],
+   "risks": [
+    "R4",
+    "R5",
+    "R6"
+   ],
+   "indirectness": "Moderate",
+   "direction": "Mixed",
+   "finding": "Of 14,582 funds (2008–2021), 33% robo-voted in 2021 but controlled only about 1.5–2% of votes; ISS robo-voters were pivotal in 138 elections with no significant effect on firm value.",
+   "hypothesis": "H-A1-1: Delegation of DAO votes to AI agents is likely to be common among small holders but concentrated influence will depend on stake size; where AI-delegated stake is pivotal, a few agent providers gain 'kingmaker' power (compare S01, S17).",
+   "mechanism": "Funds mechanically following a proxy advisor's voting recommendations (full delegation)"
+  },
+  {
+   "id": "I08",
+   "title": "Staff Report on Algorithmic Trading in U.S. Capital Markets",
+   "author": "U.S. Securities and Exchange Commission staff",
+   "date": "5 Aug 2020",
+   "url": "https://www.sec.gov/files/algo_trading_report_2020.pdf",
+   "rows": [
+    "A5"
+   ],
+   "risks": [
+    "R3",
+    "R6",
+    "R8"
+   ],
+   "indirectness": "Close",
+   "direction": "Mixed",
+   "finding": "Algorithmic trading improves liquidity in normal conditions but can amplify stress; reviewed studies find limit-up/limit-down bands and circuit breakers reduce extreme moves at some cost to price efficiency (1,475 halts on 18 Mar 2020 vs a median of about 10).",
+   "hypothesis": "H-A5-1: Hard execution limits and pauses for DAO treasury agents (P06) should reduce extreme losses but will bind most often in stress, when many agents may halt together; limits must be designed for correlated triggering.",
+   "mechanism": "Automated execution within mandated pre-trade risk controls, kill switches and market-wide pauses"
+  },
+  {
+   "id": "I09",
+   "title": "A holistic analysis of web-based public key infrastructure failures: comparing experts' perceptions and real-world incidents",
+   "author": "Hilda Hadan, Nicolas Serrano, L Jean Camp, Journal of Cybersecurity 7(1)",
+   "date": "20 Dec 2021",
+   "url": "https://academic.oup.com/cybersecurity/article/7/1/tyab025/6470936",
+   "rows": [
+    "B2"
+   ],
+   "risks": [
+    "R1",
+    "R3",
+    "R4"
+   ],
+   "indirectness": "Close",
+   "direction": "Challenges",
+   "finding": "Of 557 PKI incidents (2001–2020), the leading cause was CAs misreading or ignoring the rules (111); the top 15 root CAs caused 52% of incidents and only 53% of problematic CAs ever self-disclosed one.",
+   "hypothesis": "H-B2-1: Agent identity and reputation registries such as ERC-8004 will fail mainly through issuer non-compliance rather than cryptographic breaks; public incident logs, self-reporting rules and credible removal are needed, as in WebPKI.",
+   "mechanism": "Multi-party trust registry (CA/Browser Forum and root programs) governing who is trusted to certify identities"
+  },
+  {
+   "id": "I10",
+   "title": "The Brief and Wondrous Life of Open Models",
+   "author": "Madiha Zahrah Choksi, Ilan Mandel, Sebastian Benthall, FAccT '25",
+   "date": "23 Jun 2025",
+   "url": "https://dl.acm.org/doi/full/10.1145/3715275.3732206",
+   "rows": [
+    "B1"
+   ],
+   "risks": [
+    "R1",
+    "R5"
+   ],
+   "indirectness": "Moderate",
+   "direction": "Challenges",
+   "finding": "Only 8.5% of 1,122,334 Hugging Face models had any community interaction; mean activity lasted 43 days and large communities declined, so few models sustain the community that governance would need.",
+   "hypothesis": "H-B1-2: DAOs formed to govern a single AI model may lose participation as models are quickly superseded; governance attached to longer-lived assets (datasets, model families, registries) is more likely to persist.",
+   "mechanism": "Community governance of open models through repository discussion, licences and access gates"
+  }
+ ],
+ "cells": [
+  {
+   "id": "A1R1",
+   "row": "A1",
+   "risk": "R1",
+   "n": 13,
+   "n_emp": 3,
+   "n_med": 1,
+   "n_adv": 5,
+   "gap": "none",
+   "flag": false,
+   "std": "partial",
+   "sources": [
+    "S07",
+    "S08",
+    "S13",
+    "S24",
+    "S28",
+    "S29",
+    "S35",
+    "S36",
+    "S40",
+    "S41",
+    "S48",
+    "S53",
+    "S55"
+   ],
+   "empirical": [
+    "S24",
+    "S35",
+    "S55"
+   ],
+   "indirect": [],
+   "rank": null
+  },
+  {
+   "id": "A1R2",
+   "row": "A1",
+   "risk": "R2",
+   "n": 15,
+   "n_emp": 7,
+   "n_med": 3,
+   "n_adv": 7,
+   "gap": "none",
+   "flag": false,
+   "std": "partial",
+   "sources": [
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S07",
+    "S08",
+    "S23",
+    "S24",
+    "S25",
+    "S29",
+    "S35",
+    "S40",
+    "S42",
+    "S48",
+    "S55"
+   ],
+   "empirical": [
+    "S02",
+    "S03",
+    "S23",
+    "S24",
+    "S25",
+    "S35",
+    "S55"
+   ],
+   "indirect": [],
+   "rank": null
+  },
+  {
+   "id": "A1R3",
+   "row": "A1",
+   "risk": "R3",
+   "n": 15,
+   "n_emp": 3,
+   "n_med": 1,
+   "n_adv": 7,
+   "gap": "none",
+   "flag": false,
+   "std": "partial",
+   "sources": [
+    "S03",
+    "S05",
+    "S08",
+    "S20",
+    "S23",
+    "S28",
+    "S29",
+    "S36",
+    "S40",
+    "S41",
+    "S47",
+    "S48",
+    "S52",
+    "S53",
+    "S55"
+   ],
+   "empirical": [
+    "S03",
+    "S23",
+    "S55"
+   ],
+   "indirect": [],
+   "rank": null
+  },
+  {
+   "id": "A1R4",
+   "row": "A1",
+   "risk": "R4",
+   "n": 15,
+   "n_emp": 5,
+   "n_med": 1,
+   "n_adv": 8,
+   "gap": "none",
+   "flag": false,
+   "std": "gap",
+   "sources": [
+    "S04",
+    "S05",
+    "S07",
+    "S20",
+    "S22",
+    "S24",
+    "S25",
+    "S28",
+    "S30",
+    "S35",
+    "S40",
+    "S41",
+    "S42",
+    "S48",
+    "S55"
+   ],
+   "empirical": [
+    "S22",
+    "S24",
+    "S25",
+    "S35",
+    "S55"
+   ],
+   "indirect": [
+    "I07"
+   ],
+   "rank": null
+  },
+  {
+   "id": "A1R5",
+   "row": "A1",
+   "risk": "R5",
+   "n": 8,
+   "n_emp": 4,
+   "n_med": 1,
+   "n_adv": 4,
+   "gap": "none",
+   "flag": false,
+   "std": "gap",
+   "sources": [
+    "S02",
+    "S04",
+    "S22",
+    "S30",
+    "S35",
+    "S41",
+    "S42",
+    "S55"
+   ],
+   "empirical": [
+    "S02",
+    "S22",
+    "S35",
+    "S55"
+   ],
+   "indirect": [
+    "I07"
+   ],
+   "rank": null
+  },
+  {
+   "id": "A1R6",
+   "row": "A1",
+   "risk": "R6",
+   "n": 19,
+   "n_emp": 4,
+   "n_med": 1,
+   "n_adv": 11,
+   "gap": "none",
+   "flag": false,
+   "std": "gap",
+   "sources": [
+    "S03",
+    "S04",
+    "S07",
+    "S08",
+    "S13",
+    "S23",
+    "S25",
+    "S28",
+    "S29",
+    "S30",
+    "S35",
+    "S36",
+    "S40",
+    "S42",
+    "S47",
+    "S48",
+    "S50",
+    "S52",
+    "S53"
+   ],
+   "empirical": [
+    "S03",
+    "S23",
+    "S25",
+    "S35"
+   ],
+   "indirect": [
+    "I07"
+   ],
+   "rank": null
+  },
+  {
+   "id": "A1R7",
+   "row": "A1",
+   "risk": "R7",
+   "n": 5,
+   "n_emp": 0,
+   "n_med": 0,
+   "n_adv": 0,
+   "gap": "evidence",
+   "flag": false,
+   "std": "gap",
+   "sources": [
+    "S08",
+    "S13",
+    "S20",
+    "S29",
+    "S41"
+   ],
+   "empirical": [],
+   "indirect": [],
+   "rank": 6
+  },
+  {
+   "id": "A1R8",
+   "row": "A1",
+   "risk": "R8",
+   "n": 15,
+   "n_emp": 7,
+   "n_med": 2,
+   "n_adv": 8,
+   "gap": "none",
+   "flag": false,
+   "std": "partial",
+   "sources": [
+    "S02",
+    "S03",
+    "S20",
+    "S22",
+    "S23",
+    "S25",
+    "S30",
+    "S35",
+    "S36",
+    "S40",
+    "S41",
+    "S42",
+    "S50",
+    "S52",
+    "S55"
+   ],
+   "empirical": [
+    "S02",
+    "S03",
+    "S22",
+    "S23",
+    "S25",
+    "S35",
+    "S55"
+   ],
+   "indirect": [],
+   "rank": null
+  },
+  {
+   "id": "A2R1",
+   "row": "A2",
+   "risk": "R1",
+   "n": 7,
+   "n_emp": 2,
+   "n_med": 0,
+   "n_adv": 3,
+   "gap": "weak",
+   "flag": false,
+   "std": "gap",
+   "sources": [
+    "S07",
+    "S13",
+    "S29",
+    "S35",
+    "S36",
+    "S41",
+    "S46"
+   ],
+   "empirical": [
+    "S35",
+    "S46"
+   ],
+   "indirect": [],
+   "rank": 26
+  },
+  {
+   "id": "A2R2",
+   "row": "A2",
+   "risk": "R2",
+   "n": 7,
+   "n_emp": 2,
+   "n_med": 0,
+   "n_adv": 5,
+   "gap": "weak",
+   "flag": false,
+   "std": "gap",
+   "sources": [
+    "S04",
+    "S05",
+    "S07",
+    "S29",
+    "S35",
+    "S42",
+    "S46"
+   ],
+   "empirical": [
+    "S35",
+    "S46"
+   ],
+   "indirect": [],
+   "rank": 32
+  },
+  {
+   "id": "A2R3",
+   "row": "A2",
+   "risk": "R3",
+   "n": 4,
+   "n_emp": 0,
+   "n_med": 0,
+   "n_adv": 2,
+   "gap": "evidence",
+   "flag": false,
+   "std": "gap",
+   "sources": [
+    "S05",
+    "S29",
+    "S36",
+    "S41"
+   ],
+   "empirical": [],
+   "indirect": [],
+   "rank": 15
+  },
+  {
+   "id": "A2R4",
+   "row": "A2",
+   "risk": "R4",
+   "n": 7,
+   "n_emp": 1,
+   "n_med": 0,
+   "n_adv": 5,
+   "gap": "weak",
+   "flag": false,
+   "std": "gap",
+   "sources": [
+    "S04",
+    "S05",
+    "S07",
+    "S30",
+    "S35",
+    "S41",
+    "S42"
+   ],
+   "empirical": [
+    "S35"
+   ],
+   "indirect": [],
+   "rank": 27
+  },
+  {
+   "id": "A2R5",
+   "row": "A2",
+   "risk": "R5",
+   "n": 6,
+   "n_emp": 2,
+   "n_med": 0,
+   "n_adv": 4,
+   "gap": "weak",
+   "flag": true,
+   "std": "gap",
+   "sources": [
+    "S04",
+    "S30",
+    "S35",
+    "S41",
+    "S42",
+    "S46"
+   ],
+   "empirical": [
+    "S35",
+    "S46"
+   ],
+   "indirect": [
+    "I06"
+   ],
+   "rank": 31
+  },
+  {
+   "id": "A2R6",
+   "row": "A2",
+   "risk": "R6",
+   "n": 8,
+   "n_emp": 1,
+   "n_med": 0,
+   "n_adv": 5,
+   "gap": "weak",
+   "flag": false,
+   "std": "gap",
+   "sources": [
+    "S04",
+    "S07",
+    "S13",
+    "S29",
+    "S30",
+    "S35",
+    "S36",
+    "S42"
+   ],
+   "empirical": [
+    "S35"
+   ],
+   "indirect": [],
+   "rank": 28
+  },
+  {
+   "id": "A2R7",
+   "row": "A2",
+   "risk": "R7",
+   "n": 3,
+   "n_emp": 0,
+   "n_med": 0,
+   "n_adv": 0,
+   "gap": "evidence",
+   "flag": false,
+   "std": "gap",
+   "sources": [
+    "S13",
+    "S29",
+    "S41"
+   ],
+   "empirical": [],
+   "indirect": [],
+   "rank": 29
+  },
+  {
+   "id": "A2R8",
+   "row": "A2",
+   "risk": "R8",
+   "n": 7,
+   "n_emp": 3,
+   "n_med": 0,
+   "n_adv": 5,
+   "gap": "weak",
+   "flag": true,
+   "std": "gap",
+   "sources": [
+    "S30",
+    "S35",
+    "S36",
+    "S45",
+    "S41",
+    "S42",
+    "S46"
+   ],
+   "empirical": [
+    "S35",
+    "S45",
+    "S46"
+   ],
+   "indirect": [
+    "I06"
+   ],
+   "rank": 23
+  },
+  {
+   "id": "A3R1",
+   "row": "A3",
+   "risk": "R1",
+   "n": 2,
+   "n_emp": 2,
+   "n_med": 1,
+   "n_adv": 1,
+   "gap": "thin",
+   "flag": false,
+   "std": "gap",
+   "sources": [
+    "S34",
+    "S46"
+   ],
+   "empirical": [
+    "S34",
+    "S46"
+   ],
+   "indirect": [],
+   "rank": 33
+  },
+  {
+   "id": "A3R2",
+   "row": "A3",
+   "risk": "R2",
+   "n": 2,
+   "n_emp": 2,
+   "n_med": 1,
+   "n_adv": 1,
+   "gap": "thin",
+   "flag": false,
+   "std": "gap",
+   "sources": [
+    "S34",
+    "S46"
+   ],
+   "empirical": [
+    "S34",
+    "S46"
+   ],
+   "indirect": [
+    "I03"
+   ],
+   "rank": 38
+  },
+  {
+   "id": "A3R3",
+   "row": "A3",
+   "risk": "R3",
+   "n": 0,
+   "n_emp": 0,
+   "n_med": 0,
+   "n_adv": 0,
+   "gap": "discourse",
+   "flag": false,
+   "std": "gap",
+   "sources": [],
+   "empirical": [],
+   "indirect": [],
+   "rank": 16
+  },
+  {
+   "id": "A3R4",
+   "row": "A3",
+   "risk": "R4",
+   "n": 1,
+   "n_emp": 1,
+   "n_med": 1,
+   "n_adv": 0,
+   "gap": "thin",
+   "flag": false,
+   "std": "gap",
+   "sources": [
+    "S34"
+   ],
+   "empirical": [
+    "S34"
+   ],
+   "indirect": [],
+   "rank": 34
+  },
+  {
+   "id": "A3R5",
+   "row": "A3",
+   "risk": "R5",
+   "n": 4,
+   "n_emp": 3,
+   "n_med": 1,
+   "n_adv": 2,
+   "gap": "none",
+   "flag": false,
+   "std": "gap",
+   "sources": [
+    "S12",
+    "S34",
+    "S46",
+    "S51"
+   ],
+   "empirical": [
+    "S12",
+    "S34",
+    "S46"
+   ],
+   "indirect": [
+    "I02",
+    "I03"
+   ],
+   "rank": null
+  },
+  {
+   "id": "A3R6",
+   "row": "A3",
+   "risk": "R6",
+   "n": 0,
+   "n_emp": 0,
+   "n_med": 0,
+   "n_adv": 0,
+   "gap": "discourse",
+   "flag": false,
+   "std": "gap",
+   "sources": [],
+   "empirical": [],
+   "indirect": [],
+   "rank": 17
+  },
+  {
+   "id": "A3R7",
+   "row": "A3",
+   "risk": "R7",
+   "n": 2,
+   "n_emp": 2,
+   "n_med": 1,
+   "n_adv": 1,
+   "gap": "thin",
+   "flag": false,
+   "std": "gap",
+   "sources": [
+    "S12",
+    "S34"
+   ],
+   "empirical": [
+    "S12",
+    "S34"
+   ],
+   "indirect": [],
+   "rank": 39
+  },
+  {
+   "id": "A3R8",
+   "row": "A3",
+   "risk": "R8",
+   "n": 3,
+   "n_emp": 2,
+   "n_med": 1,
+   "n_adv": 1,
+   "gap": "none",
+   "flag": false,
+   "std": "gap",
+   "sources": [
+    "S34",
+    "S46",
+    "S51"
+   ],
+   "empirical": [
+    "S34",
+    "S46"
+   ],
+   "indirect": [
+    "I02",
+    "I03"
+   ],
+   "rank": null
+  },
+  {
+   "id": "A4R1",
+   "row": "A4",
+   "risk": "R1",
+   "n": 1,
+   "n_emp": 0,
+   "n_med": 0,
+   "n_adv": 1,
+   "gap": "evidence",
+   "flag": false,
+   "std": "gap",
+   "sources": [
+    "S37"
+   ],
+   "empirical": [],
+   "indirect": [],
+   "rank": 1
+  },
+  {
+   "id": "A4R2",
+   "row": "A4",
+   "risk": "R2",
+   "n": 2,
+   "n_emp": 0,
+   "n_med": 0,
+   "n_adv": 2,
+   "gap": "evidence",
+   "flag": false,
+   "std": "gap",
+   "sources": [
+    "S04",
+    "S37"
+   ],
+   "empirical": [],
+   "indirect": [],
+   "rank": 7
+  },
+  {
+   "id": "A4R3",
+   "row": "A4",
+   "risk": "R3",
+   "n": 2,
+   "n_emp": 0,
+   "n_med": 0,
+   "n_adv": 1,
+   "gap": "evidence",
+   "flag": false,
+   "std": "gap",
+   "sources": [
+    "S20",
+    "S37"
+   ],
+   "empirical": [],
+   "indirect": [],
+   "rank": 2
+  },
+  {
+   "id": "A4R4",
+   "row": "A4",
+   "risk": "R4",
+   "n": 4,
+   "n_emp": 0,
+   "n_med": 0,
+   "n_adv": 3,
+   "gap": "evidence",
+   "flag": false,
+   "std": "gap",
+   "sources": [
+    "S04",
+    "S11",
+    "S20",
+    "S37"
+   ],
+   "empirical": [],
+   "indirect": [],
+   "rank": 3
+  },
+  {
+   "id": "A4R5",
+   "row": "A4",
+   "risk": "R5",
+   "n": 1,
+   "n_emp": 0,
+   "n_med": 0,
+   "n_adv": 1,
+   "gap": "evidence",
+   "flag": false,
+   "std": "gap",
+   "sources": [
+    "S04"
+   ],
+   "empirical": [],
+   "indirect": [],
+   "rank": 8
+  },
+  {
+   "id": "A4R6",
+   "row": "A4",
+   "risk": "R6",
+   "n": 4,
+   "n_emp": 0,
+   "n_med": 0,
+   "n_adv": 4,
+   "gap": "evidence",
+   "flag": false,
+   "std": "gap",
+   "sources": [
+    "S04",
+    "S09",
+    "S11",
+    "S37"
+   ],
+   "empirical": [],
+   "indirect": [],
+   "rank": 4
+  },
+  {
+   "id": "A4R7",
+   "row": "A4",
+   "risk": "R7",
+   "n": 2,
+   "n_emp": 0,
+   "n_med": 0,
+   "n_adv": 1,
+   "gap": "evidence",
+   "flag": false,
+   "std": "gap",
+   "sources": [
+    "S09",
+    "S20"
+   ],
+   "empirical": [],
+   "indirect": [],
+   "rank": 9
+  },
+  {
+   "id": "A4R8",
+   "row": "A4",
+   "risk": "R8",
+   "n": 5,
+   "n_emp": 1,
+   "n_med": 0,
+   "n_adv": 4,
+   "gap": "weak",
+   "flag": true,
+   "std": "gap",
+   "sources": [
+    "S09",
+    "S10",
+    "S11",
+    "S20",
+    "S37"
+   ],
+   "empirical": [
+    "S10"
+   ],
+   "indirect": [
+    "I05"
+   ],
+   "rank": 5
+  },
+  {
+   "id": "A5R1",
+   "row": "A5",
+   "risk": "R1",
+   "n": 9,
+   "n_emp": 1,
+   "n_med": 1,
+   "n_adv": 4,
+   "gap": "none",
+   "flag": false,
+   "std": "partial",
+   "sources": [
+    "S08",
+    "S24",
+    "S28",
+    "S29",
+    "S36",
+    "S37",
+    "S40",
+    "S48",
+    "S53"
+   ],
+   "empirical": [
+    "S24"
+   ],
+   "indirect": [],
+   "rank": null
+  },
+  {
+   "id": "A5R2",
+   "row": "A5",
+   "risk": "R2",
+   "n": 7,
+   "n_emp": 2,
+   "n_med": 1,
+   "n_adv": 2,
+   "gap": "none",
+   "flag": false,
+   "std": "partial",
+   "sources": [
+    "S03",
+    "S08",
+    "S24",
+    "S29",
+    "S37",
+    "S40",
+    "S48"
+   ],
+   "empirical": [
+    "S03",
+    "S24"
+   ],
+   "indirect": [],
+   "rank": null
+  },
+  {
+   "id": "A5R3",
+   "row": "A5",
+   "risk": "R3",
+   "n": 10,
+   "n_emp": 1,
+   "n_med": 0,
+   "n_adv": 5,
+   "gap": "weak",
+   "flag": true,
+   "std": "partial",
+   "sources": [
+    "S03",
+    "S08",
+    "S28",
+    "S29",
+    "S36",
+    "S37",
+    "S40",
+    "S48",
+    "S52",
+    "S53"
+   ],
+   "empirical": [
+    "S03"
+   ],
+   "indirect": [
+    "I08"
+   ],
+   "rank": 11
+  },
+  {
+   "id": "A5R4",
+   "row": "A5",
+   "risk": "R4",
+   "n": 5,
+   "n_emp": 1,
+   "n_med": 1,
+   "n_adv": 2,
+   "gap": "none",
+   "flag": false,
+   "std": "gap",
+   "sources": [
+    "S24",
+    "S28",
+    "S37",
+    "S40",
+    "S48"
+   ],
+   "empirical": [
+    "S24"
+   ],
+   "indirect": [],
+   "rank": null
+  },
+  {
+   "id": "A5R5",
+   "row": "A5",
+   "risk": "R5",
+   "n": 0,
+   "n_emp": 0,
+   "n_med": 0,
+   "n_adv": 0,
+   "gap": "discourse",
+   "flag": false,
+   "std": "gap",
+   "sources": [],
+   "empirical": [],
+   "indirect": [],
+   "rank": 18
+  },
+  {
+   "id": "A5R6",
+   "row": "A5",
+   "risk": "R6",
+   "n": 10,
+   "n_emp": 1,
+   "n_med": 0,
+   "n_adv": 5,
+   "gap": "weak",
+   "flag": true,
+   "std": "gap",
+   "sources": [
+    "S03",
+    "S08",
+    "S28",
+    "S29",
+    "S36",
+    "S37",
+    "S40",
+    "S48",
+    "S52",
+    "S53"
+   ],
+   "empirical": [
+    "S03"
+   ],
+   "indirect": [
+    "I08"
+   ],
+   "rank": 10
+  },
+  {
+   "id": "A5R7",
+   "row": "A5",
+   "risk": "R7",
+   "n": 2,
+   "n_emp": 0,
+   "n_med": 0,
+   "n_adv": 0,
+   "gap": "evidence",
+   "flag": false,
+   "std": "gap",
+   "sources": [
+    "S08",
+    "S29"
+   ],
+   "empirical": [],
+   "indirect": [],
+   "rank": 19
+  },
+  {
+   "id": "A5R8",
+   "row": "A5",
+   "risk": "R8",
+   "n": 5,
+   "n_emp": 1,
+   "n_med": 0,
+   "n_adv": 4,
+   "gap": "weak",
+   "flag": true,
+   "std": "partial",
+   "sources": [
+    "S03",
+    "S36",
+    "S37",
+    "S40",
+    "S52"
+   ],
+   "empirical": [
+    "S03"
+   ],
+   "indirect": [
+    "I08"
+   ],
+   "rank": 12
+  },
+  {
+   "id": "A6R1",
+   "row": "A6",
+   "risk": "R1",
+   "n": 2,
+   "n_emp": 1,
+   "n_med": 0,
+   "n_adv": 2,
+   "gap": "weak",
+   "flag": true,
+   "std": "gap",
+   "sources": [
+    "S26",
+    "S33"
+   ],
+   "empirical": [
+    "S33"
+   ],
+   "indirect": [
+    "I01"
+   ],
+   "rank": 24
+  },
+  {
+   "id": "A6R2",
+   "row": "A6",
+   "risk": "R2",
+   "n": 1,
+   "n_emp": 1,
+   "n_med": 0,
+   "n_adv": 1,
+   "gap": "weak",
+   "flag": false,
+   "std": "gap",
+   "sources": [
+    "S32"
+   ],
+   "empirical": [
+    "S32"
+   ],
+   "indirect": [],
+   "rank": 35
+  },
+  {
+   "id": "A6R3",
+   "row": "A6",
+   "risk": "R3",
+   "n": 2,
+   "n_emp": 2,
+   "n_med": 1,
+   "n_adv": 1,
+   "gap": "thin",
+   "flag": false,
+   "std": "gap",
+   "sources": [
+    "S31",
+    "S33"
+   ],
+   "empirical": [
+    "S31",
+    "S33"
+   ],
+   "indirect": [],
+   "rank": 36
+  },
+  {
+   "id": "A6R4",
+   "row": "A6",
+   "risk": "R4",
+   "n": 4,
+   "n_emp": 3,
+   "n_med": 1,
+   "n_adv": 3,
+   "gap": "none",
+   "flag": false,
+   "std": "gap",
+   "sources": [
+    "S26",
+    "S31",
+    "S32",
+    "S33"
+   ],
+   "empirical": [
+    "S31",
+    "S32",
+    "S33"
+   ],
+   "indirect": [],
+   "rank": null
+  },
+  {
+   "id": "A6R5",
+   "row": "A6",
+   "risk": "R5",
+   "n": 2,
+   "n_emp": 2,
+   "n_med": 1,
+   "n_adv": 1,
+   "gap": "thin",
+   "flag": false,
+   "std": "gap",
+   "sources": [
+    "S31",
+    "S33"
+   ],
+   "empirical": [
+    "S31",
+    "S33"
+   ],
+   "indirect": [],
+   "rank": 40
+  },
+  {
+   "id": "A6R6",
+   "row": "A6",
+   "risk": "R6",
+   "n": 3,
+   "n_emp": 2,
+   "n_med": 0,
+   "n_adv": 3,
+   "gap": "weak",
+   "flag": true,
+   "std": "gap",
+   "sources": [
+    "S26",
+    "S32",
+    "S33"
+   ],
+   "empirical": [
+    "S32",
+    "S33"
+   ],
+   "indirect": [
+    "I01"
+   ],
+   "rank": 25
+  },
+  {
+   "id": "A6R7",
+   "row": "A6",
+   "risk": "R7",
+   "n": 2,
+   "n_emp": 1,
+   "n_med": 0,
+   "n_adv": 2,
+   "gap": "weak",
+   "flag": false,
+   "std": "gap",
+   "sources": [
+    "S26",
+    "S33"
+   ],
+   "empirical": [
+    "S33"
+   ],
+   "indirect": [],
+   "rank": 37
+  },
+  {
+   "id": "A6R8",
+   "row": "A6",
+   "risk": "R8",
+   "n": 3,
+   "n_emp": 3,
+   "n_med": 1,
+   "n_adv": 2,
+   "gap": "none",
+   "flag": false,
+   "std": "gap",
+   "sources": [
+    "S31",
+    "S32",
+    "S33"
+   ],
+   "empirical": [
+    "S31",
+    "S32",
+    "S33"
+   ],
+   "indirect": [
+    "I01"
+   ],
+   "rank": null
+  },
+  {
+   "id": "B1R1",
+   "row": "B1",
+   "risk": "R1",
+   "n": 6,
+   "n_emp": 1,
+   "n_med": 1,
+   "n_adv": 1,
+   "gap": "none",
+   "flag": false,
+   "std": "gap",
+   "sources": [
+    "S14",
+    "S34",
+    "S38",
+    "S43",
+    "S44",
+    "S49"
+   ],
+   "empirical": [
+    "S34"
+   ],
+   "indirect": [
+    "I10"
+   ],
+   "rank": null
+  },
+  {
+   "id": "B1R2",
+   "row": "B1",
+   "risk": "R2",
+   "n": 5,
+   "n_emp": 1,
+   "n_med": 1,
+   "n_adv": 2,
+   "gap": "none",
+   "flag": false,
+   "std": "gap",
+   "sources": [
+    "S34",
+    "S38",
+    "S43",
+    "S44",
+    "S54"
+   ],
+   "empirical": [
+    "S34"
+   ],
+   "indirect": [],
+   "rank": null
+  },
+  {
+   "id": "B1R3",
+   "row": "B1",
+   "risk": "R3",
+   "n": 6,
+   "n_emp": 1,
+   "n_med": 1,
+   "n_adv": 1,
+   "gap": "none",
+   "flag": false,
+   "std": "gap",
+   "sources": [
+    "S15",
+    "S19",
+    "S38",
+    "S43",
+    "S44",
+    "S49"
+   ],
+   "empirical": [
+    "S15"
+   ],
+   "indirect": [],
+   "rank": null
+  },
+  {
+   "id": "B1R4",
+   "row": "B1",
+   "risk": "R4",
+   "n": 7,
+   "n_emp": 2,
+   "n_med": 2,
+   "n_adv": 1,
+   "gap": "none",
+   "flag": false,
+   "std": "gap",
+   "sources": [
+    "S14",
+    "S15",
+    "S34",
+    "S43",
+    "S44",
+    "S49",
+    "S54"
+   ],
+   "empirical": [
+    "S15",
+    "S34"
+   ],
+   "indirect": [
+    "I04"
+   ],
+   "rank": null
+  },
+  {
+   "id": "B1R5",
+   "row": "B1",
+   "risk": "R5",
+   "n": 6,
+   "n_emp": 2,
+   "n_med": 2,
+   "n_adv": 1,
+   "gap": "none",
+   "flag": false,
+   "std": "gap",
+   "sources": [
+    "S14",
+    "S15",
+    "S34",
+    "S38",
+    "S43",
+    "S44"
+   ],
+   "empirical": [
+    "S15",
+    "S34"
+   ],
+   "indirect": [
+    "I04",
+    "I10"
+   ],
+   "rank": null
+  },
+  {
+   "id": "B1R6",
+   "row": "B1",
+   "risk": "R6",
+   "n": 3,
+   "n_emp": 0,
+   "n_med": 0,
+   "n_adv": 1,
+   "gap": "evidence",
+   "flag": false,
+   "std": "gap",
+   "sources": [
+    "S38",
+    "S43",
+    "S44"
+   ],
+   "empirical": [],
+   "indirect": [],
+   "rank": 20
+  },
+  {
+   "id": "B1R7",
+   "row": "B1",
+   "risk": "R7",
+   "n": 6,
+   "n_emp": 2,
+   "n_med": 2,
+   "n_adv": 0,
+   "gap": "none",
+   "flag": false,
+   "std": "gap",
+   "sources": [
+    "S14",
+    "S15",
+    "S19",
+    "S34",
+    "S43",
+    "S44"
+   ],
+   "empirical": [
+    "S15",
+    "S34"
+   ],
+   "indirect": [],
+   "rank": null
+  },
+  {
+   "id": "B1R8",
+   "row": "B1",
+   "risk": "R8",
+   "n": 4,
+   "n_emp": 1,
+   "n_med": 1,
+   "n_adv": 1,
+   "gap": "none",
+   "flag": false,
+   "std": "gap",
+   "sources": [
+    "S34",
+    "S38",
+    "S43",
+    "S49"
+   ],
+   "empirical": [
+    "S34"
+   ],
+   "indirect": [
+    "I04"
+   ],
+   "rank": null
+  },
+  {
+   "id": "B2R1",
+   "row": "B2",
+   "risk": "R1",
+   "n": 5,
+   "n_emp": 1,
+   "n_med": 0,
+   "n_adv": 2,
+   "gap": "weak",
+   "flag": true,
+   "std": "partial",
+   "sources": [
+    "S16",
+    "S26",
+    "S33",
+    "S39",
+    "S48"
+   ],
+   "empirical": [
+    "S33"
+   ],
+   "indirect": [
+    "I09"
+   ],
+   "rank": 13
+  },
+  {
+   "id": "B2R2",
+   "row": "B2",
+   "risk": "R2",
+   "n": 6,
+   "n_emp": 1,
+   "n_med": 1,
+   "n_adv": 2,
+   "gap": "none",
+   "flag": false,
+   "std": "partial",
+   "sources": [
+    "S16",
+    "S17",
+    "S18",
+    "S27",
+    "S39",
+    "S48"
+   ],
+   "empirical": [
+    "S27"
+   ],
+   "indirect": [],
+   "rank": null
+  },
+  {
+   "id": "B2R3",
+   "row": "B2",
+   "risk": "R3",
+   "n": 3,
+   "n_emp": 1,
+   "n_med": 0,
+   "n_adv": 1,
+   "gap": "weak",
+   "flag": true,
+   "std": "partial",
+   "sources": [
+    "S33",
+    "S39",
+    "S48"
+   ],
+   "empirical": [
+    "S33"
+   ],
+   "indirect": [
+    "I09"
+   ],
+   "rank": 14
+  },
+  {
+   "id": "B2R4",
+   "row": "B2",
+   "risk": "R4",
+   "n": 7,
+   "n_emp": 2,
+   "n_med": 1,
+   "n_adv": 4,
+   "gap": "none",
+   "flag": false,
+   "std": "gap",
+   "sources": [
+    "S16",
+    "S17",
+    "S18",
+    "S26",
+    "S27",
+    "S33",
+    "S48"
+   ],
+   "empirical": [
+    "S27",
+    "S33"
+   ],
+   "indirect": [
+    "I09"
+   ],
+   "rank": null
+  },
+  {
+   "id": "B2R5",
+   "row": "B2",
+   "risk": "R5",
+   "n": 4,
+   "n_emp": 2,
+   "n_med": 1,
+   "n_adv": 1,
+   "gap": "none",
+   "flag": false,
+   "std": "gap",
+   "sources": [
+    "S16",
+    "S27",
+    "S33",
+    "S39"
+   ],
+   "empirical": [
+    "S27",
+    "S33"
+   ],
+   "indirect": [],
+   "rank": null
+  },
+  {
+   "id": "B2R6",
+   "row": "B2",
+   "risk": "R6",
+   "n": 6,
+   "n_emp": 1,
+   "n_med": 0,
+   "n_adv": 3,
+   "gap": "weak",
+   "flag": false,
+   "std": "gap",
+   "sources": [
+    "S16",
+    "S26",
+    "S33",
+    "S39",
+    "S48",
+    "S50"
+   ],
+   "empirical": [
+    "S33"
+   ],
+   "indirect": [],
+   "rank": 21
+  },
+  {
+   "id": "B2R7",
+   "row": "B2",
+   "risk": "R7",
+   "n": 2,
+   "n_emp": 1,
+   "n_med": 0,
+   "n_adv": 2,
+   "gap": "weak",
+   "flag": false,
+   "std": "gap",
+   "sources": [
+    "S26",
+    "S33"
+   ],
+   "empirical": [
+    "S33"
+   ],
+   "indirect": [],
+   "rank": 30
+  },
+  {
+   "id": "B2R8",
+   "row": "B2",
+   "risk": "R8",
+   "n": 2,
+   "n_emp": 1,
+   "n_med": 0,
+   "n_adv": 2,
+   "gap": "weak",
+   "flag": false,
+   "std": "partial",
+   "sources": [
+    "S33",
+    "S50"
+   ],
+   "empirical": [
+    "S33"
+   ],
+   "indirect": [],
+   "rank": 22
+  }
+ ],
+ "ranking": [
+  {
+   "cell": "A4R1",
+   "gap": "evidence",
+   "prevalence": "H",
+   "severity": "H",
+   "depth": "H",
+   "total": 9,
+   "flag": false,
+   "std": "gap",
+   "rank": 1
+  },
+  {
+   "cell": "A4R3",
+   "gap": "evidence",
+   "prevalence": "H",
+   "severity": "H",
+   "depth": "H",
+   "total": 9,
+   "flag": false,
+   "std": "gap",
+   "rank": 2
+  },
+  {
+   "cell": "A4R4",
+   "gap": "evidence",
+   "prevalence": "H",
+   "severity": "H",
+   "depth": "H",
+   "total": 9,
+   "flag": false,
+   "std": "gap",
+   "rank": 3
+  },
+  {
+   "cell": "A4R6",
+   "gap": "evidence",
+   "prevalence": "H",
+   "severity": "H",
+   "depth": "H",
+   "total": 9,
+   "flag": false,
+   "std": "gap",
+   "rank": 4
+  },
+  {
+   "cell": "A4R8",
+   "gap": "weak",
+   "prevalence": "H",
+   "severity": "H",
+   "depth": "M",
+   "total": 8,
+   "flag": true,
+   "std": "gap",
+   "rank": 5
+  },
+  {
+   "cell": "A1R7",
+   "gap": "evidence",
+   "prevalence": "H",
+   "severity": "M",
+   "depth": "H",
+   "total": 8,
+   "flag": false,
+   "std": "gap",
+   "rank": 6
+  },
+  {
+   "cell": "A4R2",
+   "gap": "evidence",
+   "prevalence": "H",
+   "severity": "M",
+   "depth": "H",
+   "total": 8,
+   "flag": false,
+   "std": "gap",
+   "rank": 7
+  },
+  {
+   "cell": "A4R5",
+   "gap": "evidence",
+   "prevalence": "H",
+   "severity": "M",
+   "depth": "H",
+   "total": 8,
+   "flag": false,
+   "std": "gap",
+   "rank": 8
+  },
+  {
+   "cell": "A4R7",
+   "gap": "evidence",
+   "prevalence": "H",
+   "severity": "M",
+   "depth": "H",
+   "total": 8,
+   "flag": false,
+   "std": "gap",
+   "rank": 9
+  },
+  {
+   "cell": "A5R6",
+   "gap": "weak",
+   "prevalence": "M",
+   "severity": "H",
+   "depth": "M",
+   "total": 7,
+   "flag": true,
+   "std": "gap",
+   "rank": 10
+  },
+  {
+   "cell": "A5R3",
+   "gap": "weak",
+   "prevalence": "M",
+   "severity": "H",
+   "depth": "M",
+   "total": 7,
+   "flag": true,
+   "std": "partial",
+   "rank": 11
+  },
+  {
+   "cell": "A5R8",
+   "gap": "weak",
+   "prevalence": "M",
+   "severity": "H",
+   "depth": "M",
+   "total": 7,
+   "flag": true,
+   "std": "partial",
+   "rank": 12
+  },
+  {
+   "cell": "B2R1",
+   "gap": "weak",
+   "prevalence": "M",
+   "severity": "H",
+   "depth": "M",
+   "total": 7,
+   "flag": true,
+   "std": "partial",
+   "rank": 13
+  },
+  {
+   "cell": "B2R3",
+   "gap": "weak",
+   "prevalence": "M",
+   "severity": "H",
+   "depth": "M",
+   "total": 7,
+   "flag": true,
+   "std": "partial",
+   "rank": 14
+  },
+  {
+   "cell": "A2R3",
+   "gap": "evidence",
+   "prevalence": "M",
+   "severity": "M",
+   "depth": "H",
+   "total": 7,
+   "flag": false,
+   "std": "gap",
+   "rank": 15
+  },
+  {
+   "cell": "A3R3",
+   "gap": "discourse",
+   "prevalence": "M",
+   "severity": "M",
+   "depth": "H",
+   "total": 7,
+   "flag": false,
+   "std": "gap",
+   "rank": 16
+  },
+  {
+   "cell": "A3R6",
+   "gap": "discourse",
+   "prevalence": "M",
+   "severity": "M",
+   "depth": "H",
+   "total": 7,
+   "flag": false,
+   "std": "gap",
+   "rank": 17
+  },
+  {
+   "cell": "A5R5",
+   "gap": "discourse",
+   "prevalence": "M",
+   "severity": "M",
+   "depth": "H",
+   "total": 7,
+   "flag": false,
+   "std": "gap",
+   "rank": 18
+  },
+  {
+   "cell": "A5R7",
+   "gap": "evidence",
+   "prevalence": "M",
+   "severity": "M",
+   "depth": "H",
+   "total": 7,
+   "flag": false,
+   "std": "gap",
+   "rank": 19
+  },
+  {
+   "cell": "B1R6",
+   "gap": "evidence",
+   "prevalence": "M",
+   "severity": "M",
+   "depth": "H",
+   "total": 7,
+   "flag": false,
+   "std": "gap",
+   "rank": 20
+  },
+  {
+   "cell": "B2R6",
+   "gap": "weak",
+   "prevalence": "M",
+   "severity": "H",
+   "depth": "M",
+   "total": 7,
+   "flag": false,
+   "std": "gap",
+   "rank": 21
+  },
+  {
+   "cell": "B2R8",
+   "gap": "weak",
+   "prevalence": "M",
+   "severity": "H",
+   "depth": "M",
+   "total": 7,
+   "flag": false,
+   "std": "partial",
+   "rank": 22
+  },
+  {
+   "cell": "A2R8",
+   "gap": "weak",
+   "prevalence": "M",
+   "severity": "M",
+   "depth": "M",
+   "total": 6,
+   "flag": true,
+   "std": "gap",
+   "rank": 23
+  },
+  {
+   "cell": "A6R1",
+   "gap": "weak",
+   "prevalence": "L",
+   "severity": "H",
+   "depth": "M",
+   "total": 6,
+   "flag": true,
+   "std": "gap",
+   "rank": 24
+  },
+  {
+   "cell": "A6R6",
+   "gap": "weak",
+   "prevalence": "L",
+   "severity": "H",
+   "depth": "M",
+   "total": 6,
+   "flag": true,
+   "std": "gap",
+   "rank": 25
+  },
+  {
+   "cell": "A2R1",
+   "gap": "weak",
+   "prevalence": "M",
+   "severity": "M",
+   "depth": "M",
+   "total": 6,
+   "flag": false,
+   "std": "gap",
+   "rank": 26
+  },
+  {
+   "cell": "A2R4",
+   "gap": "weak",
+   "prevalence": "M",
+   "severity": "M",
+   "depth": "M",
+   "total": 6,
+   "flag": false,
+   "std": "gap",
+   "rank": 27
+  },
+  {
+   "cell": "A2R6",
+   "gap": "weak",
+   "prevalence": "M",
+   "severity": "M",
+   "depth": "M",
+   "total": 6,
+   "flag": false,
+   "std": "gap",
+   "rank": 28
+  },
+  {
+   "cell": "A2R7",
+   "gap": "evidence",
+   "prevalence": "M",
+   "severity": "L",
+   "depth": "H",
+   "total": 6,
+   "flag": false,
+   "std": "gap",
+   "rank": 29
+  },
+  {
+   "cell": "B2R7",
+   "gap": "weak",
+   "prevalence": "M",
+   "severity": "M",
+   "depth": "M",
+   "total": 6,
+   "flag": false,
+   "std": "gap",
+   "rank": 30
+  },
+  {
+   "cell": "A2R5",
+   "gap": "weak",
+   "prevalence": "M",
+   "severity": "L",
+   "depth": "M",
+   "total": 5,
+   "flag": true,
+   "std": "gap",
+   "rank": 31
+  },
+  {
+   "cell": "A2R2",
+   "gap": "weak",
+   "prevalence": "M",
+   "severity": "L",
+   "depth": "M",
+   "total": 5,
+   "flag": false,
+   "std": "gap",
+   "rank": 32
+  },
+  {
+   "cell": "A3R1",
+   "gap": "thin",
+   "prevalence": "M",
+   "severity": "M",
+   "depth": "L",
+   "total": 5,
+   "flag": false,
+   "std": "gap",
+   "rank": 33
+  },
+  {
+   "cell": "A3R4",
+   "gap": "thin",
+   "prevalence": "M",
+   "severity": "M",
+   "depth": "L",
+   "total": 5,
+   "flag": false,
+   "std": "gap",
+   "rank": 34
+  },
+  {
+   "cell": "A6R2",
+   "gap": "weak",
+   "prevalence": "L",
+   "severity": "M",
+   "depth": "M",
+   "total": 5,
+   "flag": false,
+   "std": "gap",
+   "rank": 35
+  },
+  {
+   "cell": "A6R3",
+   "gap": "thin",
+   "prevalence": "L",
+   "severity": "H",
+   "depth": "L",
+   "total": 5,
+   "flag": false,
+   "std": "gap",
+   "rank": 36
+  },
+  {
+   "cell": "A6R7",
+   "gap": "weak",
+   "prevalence": "L",
+   "severity": "M",
+   "depth": "M",
+   "total": 5,
+   "flag": false,
+   "std": "gap",
+   "rank": 37
+  },
+  {
+   "cell": "A3R2",
+   "gap": "thin",
+   "prevalence": "M",
+   "severity": "L",
+   "depth": "L",
+   "total": 4,
+   "flag": false,
+   "std": "gap",
+   "rank": 38
+  },
+  {
+   "cell": "A3R7",
+   "gap": "thin",
+   "prevalence": "M",
+   "severity": "L",
+   "depth": "L",
+   "total": 4,
+   "flag": false,
+   "std": "gap",
+   "rank": 39
+  },
+  {
+   "cell": "A6R5",
+   "gap": "thin",
+   "prevalence": "L",
+   "severity": "M",
+   "depth": "L",
+   "total": 4,
+   "flag": false,
+   "std": "gap",
+   "rank": 40
+  }
+ ],
+ "standards": [
+  {
+   "id": "STD-ERC8004",
+   "type": "Agent standard (draft)",
+   "mentions_ai": "Yes (agents)",
+   "values": {
+    "R1": "Partly",
+    "R2": "Partly",
+    "R3": "Partly",
+    "R4": "No",
+    "R5": "No",
+    "R6": "No",
+    "R7": "No",
+    "R8": "Partly"
+   },
+   "rows": "B2; also A1 and A5 where agents act",
+   "note": "Coded in batch 3; incentives and slashing out of scope"
+  },
+  {
+   "id": "STD-EIP4824",
+   "type": "DAO standard (draft)",
+   "mentions_ai": "No",
+   "values": {
+    "R1": "Partly",
+    "R2": "Partly",
+    "R3": "Partly",
+    "R4": "Partly",
+    "R5": "Partly",
+    "R6": "No",
+    "R7": "No",
+    "R8": "Partly"
+   },
+   "rows": "A1, A2, A5 (proposal and execution legibility)",
+   "note": "Could carry AI-use disclosures in daoURI metadata, but does not today"
+  },
+  {
+   "id": "STD-COALA",
+   "type": "DAO law (model)",
+   "mentions_ai": "No",
+   "values": {
+    "R1": "Yes",
+    "R2": "Yes",
+    "R3": "Partly",
+    "R4": "Partly",
+    "R5": "Partly",
+    "R6": "Partly",
+    "R7": "Partly",
+    "R8": "Partly"
+   },
+   "rows": "All A rows (entity, liability, voting)",
+   "note": "Proxies (Art. 9) is the closest hook for AI delegates. Re-coded 6 Dec 2026 from full text (PDF font encoding decoded locally): R2 Partly to Yes; R7 No to Partly."
+  },
+  {
+   "id": "STD-DUNA",
+   "type": "DAO law (enacted)",
+   "mentions_ai": "No (permits 'reasonable algorithmic means')",
+   "values": {
+    "R1": "Yes",
+    "R2": "Partly",
+    "R3": "Partly",
+    "R4": "Partly",
+    "R5": "Partly",
+    "R6": "Partly",
+    "R7": "Partly",
+    "R8": "Partly"
+   },
+   "rows": "All A rows; A5 (automated execution)",
+   "note": "Legally permits algorithmic decision-making without setting oversight rules"
+  },
+  {
+   "id": "STD-NIST600-1",
+   "type": "General AI framework (final, voluntary)",
+   "mentions_ai": "Yes (generative AI; agents only as a threat)",
+   "values": {
+    "R1": "Yes",
+    "R2": "Yes",
+    "R3": "Yes",
+    "R4": "Partly",
+    "R5": "Partly",
+    "R6": "Yes",
+    "R7": "Yes",
+    "R8": "Yes"
+   },
+   "rows": "All rows, but written for single organizations",
+   "note": "Addresses the AI risks but not who in a DAO holds the duties"
+  },
+  {
+   "id": "STD-OECD",
+   "type": "General AI framework (intergovernmental principles)",
+   "mentions_ai": "Yes (AI systems; not agents)",
+   "values": {
+    "R1": "Yes",
+    "R2": "Yes",
+    "R3": "Yes",
+    "R4": "Partly",
+    "R5": "Partly",
+    "R6": "Yes",
+    "R7": "Yes",
+    "R8": "Partly"
+   },
+   "rows": "All rows, as principles",
+   "note": "Accountability 'based on their roles' leaves open who the AI actor is in a DAO"
+  },
+  {
+   "id": "STD-EUAIA",
+   "type": "AI regulation (EU), primary text",
+   "mentions_ai": "Yes (AI systems and GPAI; autonomy in recital 12; agents not named)",
+   "values": {
+    "R1": "Yes",
+    "R2": "Yes",
+    "R3": "Yes",
+    "R4": "Partly",
+    "R5": "Partly",
+    "R6": "Yes",
+    "R7": "Yes",
+    "R8": "Yes"
+   },
+   "rows": "All rows if a DAO is a provider or deployer; untested",
+   "note": "Art. 13(1): 'High-risk AI systems shall be designed and developed in such a way as to ensure that their operation is sufficiently transparent to enable deployers to interpret a system's output and use it appropriately.' Who is the deployer in a DAO is unresolved"
+  },
+  {
+   "id": "STD-ISO42001",
+   "type": "Management system standard",
+   "mentions_ai": "Yes (AI generally)",
+   "values": {
+    "R1": "Partly",
+    "R2": "Yes, general",
+    "R3": "Partly",
+    "R4": "No",
+    "R5": "No",
+    "R6": "No",
+    "R7": "No",
+    "R8": "Partly"
+   },
+   "rows": "All rows, as organizational process",
+   "note": "Full text not read; assumes a managing organization"
+  }
+ ]
+}

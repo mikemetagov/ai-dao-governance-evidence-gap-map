@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this evidence gap map, please cite it as below."
+title: "AI and DAO Governance Evidence Gap Map"
+version: "0.3"
+date-released: "2026-12-06"
+type: dataset
+authors:
+  - family-names: Cooper
+    given-names: Michael
+    affiliation: Metagov
+license: CC-BY-4.0
+keywords:
+  - evidence gap map
+  - DAO governance
+  - artificial intelligence
+  - AI governance
+  - standards

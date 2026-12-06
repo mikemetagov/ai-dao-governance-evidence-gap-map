@@ -1,0 +1,17 @@
+Row,Mechanism statement,Comparison setting,C1,C2,C3,C4,C5,Total,Transfer limits,Priority slot
+A1,AI casts or recommends votes for people who delegate their judgement to it,E1. Proxy advisors and automated voting in shareholder meetings,2,2,2,1,1,8,"T1, T2, T6",7
+A1,,E2. Reliance on automated recommendations (automation bias and algorithm aversion),1,2,2,0,1,6,"T1, T4, T6",—
+A2,AI drafts or summarizes proposals and discussion for voters,E3. AI summarization of public comments in regulatory consultation,2,2,1,2,1,8,"T1, T6",6
+A2,,E4. AI summarization of legislation and policy documents,2,2,1,0,1,6,"T4, T6",—
+A3,AI facilitates deliberation and finds common ground,E5. AI-mediated deliberation and citizens' assemblies,2,2,1,0,1,6,"T1, T4",2
+A3,,E6. Online consultation and opinion-mapping platforms,2,2,1,1,1,7,"T1, T6",3
+A4,"AI screens, scores or ranks funding applications",E7. AI in research peer review and grant screening,2,2,1,1,1,7,"T2, T4",5
+A4,,E8. Reliability of LLMs used as evaluators (LLM-as-judge),2,2,1,1,0,6,"T4, T5",—
+A5,"AI executes payments, trades or operations within set limits",E9. Algorithmic trading and pre-trade risk controls,2,2,2,2,2,10,"T3, T5",8
+A5,,E10. Automation in financial internal controls,2,2,1,1,1,7,"T3, T4",—
+A6,AI assists or decides in disputes between participants,E11. AI in courts and arbitration (decision support and risk assessment),2,1,2,1,2,8,"T1, T5",1
+A6,,E12. Online dispute resolution platforms,2,1,1,1,1,6,"T1, T5",—
+B1,A community collectively governs an AI model or its data,E13. Public input processes on AI behaviour and policy,2,2,2,0,1,7,"T2, T6",4
+B1,,E14. Community governance of open models and datasets,2,2,1,1,1,7,"T2, T5",10
+B2,"A decentralized body sets rules, identity and trust for AI agents",E15. Trust registries and certificate authority governance,2,2,2,2,2,10,"T1, T2",9
+B2,,E16. Internet and open-source standards bodies,2,2,1,1,1,7,"T2, T6",—

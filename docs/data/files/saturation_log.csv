@@ -1,0 +1,41 @@
+Order,Source,Batch,New principle themes,Cumulative themes,New map cells,Cumulative cells (of 64),Run of sources with no new theme
+1,S01,1,"P01, P05, P15, P16, P20",5,4,4,(initial sample)
+2,S02,1,"P02, P03",7,3,7,(initial sample)
+3,S03,1,"P07, P13",9,4,11,(initial sample)
+4,S04,1,"P08, P09, P11",12,8,19,(initial sample)
+5,S05,1,P10,13,1,20,(initial sample)
+6,S06,1,P14,14,0,20,(initial sample)
+7,S07,1,P17,15,1,21,(initial sample)
+8,S08,1,"P04, P06",17,3,24,(initial sample)
+9,S09,1,P18,18,2,26,(initial sample)
+10,S10,2,none,18,0,26,(initial sample)
+11,S11,2,none,18,0,26,2
+12,S12,2,P12,19,2,28,0
+13,S13,2,none,19,1,29,1
+14,S14,2,P19,20,4,33,0
+15,S15,2,none,20,1,34,1
+16,S16,2,none,20,5,39,2
+17,S17,2,none,20,0,39,3
+18,S18,2,none,20,0,39,4
+19,S19,2,none,20,0,39,5
+20,S20,3,none,20,1,40,6
+21,S21,3,none,20,3,43,7
+22,S22,3,none,20,0,43,8
+23,S23,3,none,20,0,43,9
+24,S24,3,none,20,1,44,10
+25,S25,3,none,20,0,44,11
+26,S26,3,none,20,5,49,12
+27,S27,3,none,20,0,49,13
+28,S28,3,none,20,0,49,14
+29,S29,3,none,20,0,49,15
+30,S30,3,none,20,1,50,16
+31,S31,4,none,20,3,53,17
+32,S32,4,P21 (draft: model and version change control),21,1,54,0
+33,S33,4,none,21,2,56,1
+34,S34,4,none,21,5,61,2
+35,S35,4,none,21,0,61,3
+Note,"Themes were drafted by the research agent during coding, which may make saturation appear earlier than it is. Bias check pending (protocol Section 6.5, item 6). After batch 4 (35 sources): 21 themes; Chao1 estimate 21.2 (1 theme seen once, 3 seen twice). Batch 4 was a targeted gap check for thin rows A3 and A6, not a continuation of the saturation sample; the new theme P21 came from the new A6 (dispute) material and is pending Principal Researcher approval for the codebook.",,,,,,
+Test 6 Dec 2026,"After partial-text exclusion (S01, S21): 33 direct sources",,21 themes observed (P20 now first appears at S35),"Chao1 21.5 (2 themes seen once, 4 twice)",,59 of 64 cells,Run length 0: FAIL (needs 5)
+Test 6 Dec 2026,After batch 5 (untargeted; S36-S44): 42 direct sources,5,New: P22 candidate (S41),22 themes incl. candidate P22,"Chao1 23.0 (bias-corrected; 2 themes seen once, 0 twice)",61 of 64 cells,Run length 3 (S42-S44): FAIL (needs 5); would be 9 (PASS) if P22 is folded into an existing theme
+Test 6 Dec 2026,After batch 6 (untargeted; S46-S54) and full-text recovery (S45): 52 direct sources,6,None,22 themes (P22 approved as new theme),"Chao1 23.0 (bias-corrected; 2 themes seen once: P20, P22; 0 twice)",61 of 64 cells,Run length 13 (S42-S54): PASS (needs 5)
+Final 6 Dec 2026,"After S55 (X03 recovered), S48 recoded P22, S41 P22 confirmed, S01 and S21 dropped: 53 direct sources",6,None,22 themes,"Chao1 22.0 (bias-corrected; 1 theme seen once: P20; 0 twice); P22 now in 3 sources (S41, S48, S55)",61 of 64 cells,Run length 14 (S42-S55): PASS
