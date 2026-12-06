@@ -23,6 +23,10 @@ proto = convert(sys.argv[1], "Download: [PDF](files/Research-Design-and-Protocol
 
 rep = convert(sys.argv[2], "Download: [PDF](files/Results-Report_v0.3.pdf) · [Word](files/Results-Report_v0.3.docx) · Ask a question about this report with [Ask the Report](../ask/report.md).\n\n")
 rep = rep.replace("# AI and DAO Governance Evidence Gap Map: Results Report: Version 0.3, December 2026", "# Results Report\n\n**AI and DAO Governance Evidence Gap Map. Version 0.3, December 2026**")
+U = "https://mikemetagov.github.io/ai-dao-governance-evidence-gap-map/"
+rep = rep.replace(" **Website:** [interactive map, Ask the Map and Ask the Report](" + U + ").", "")
+for a, b in [(U + "protocol/", "../protocol/index.md"), (U + "data/files/", "../data/files/"), (U + "data/", "../data/index.md")]:
+    rep = rep.replace(a, b)
 rep = rep.replace("https://docs.google.com/document/d/1Nvh-q1QgCHcNh-JuzJKqj-e8V6iN_mOYyV_GBoi9Cj4/edit", "../protocol/index.md")
 rep = rep.replace("[Source inventory and coding sheet](https://docs.google.com/spreadsheets/d/1VIRhc9GHsfp8VMI87thWtdssxA3D2ERqqrzha6x7HHQ/edit)", "[Source inventory and coding data](../data/index.md)")
 rep = rep.replace("refer to rows in that sheet", "refer to rows in those files")

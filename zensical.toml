@@ -6,6 +6,7 @@ extra_css = ["assets/css/site.css"]
 extra_javascript = ["assets/js/egm.js", "assets/js/ask.js"]
 nav = [
   { "Home" = "index.md" },
+  { "Protocol" = "protocol/index.md" },
   { "Evidence map" = [
       { "Explore the map" = "map/index.md" },
       { "How to read the map" = "map/how-to-read.md" },
@@ -16,8 +17,9 @@ nav = [
       { "How to use Ask" = "ask/how-to-use.md" },
   ] },
   { "Results report" = "report/index.md" },
-  { "Protocol" = "protocol/index.md" },
   { "Data" = "data/index.md" },
+  { "Methods" = "methods/index.md" },
+  { "Gates and decisions" = "gates/index.md" },
   { "Changelog" = "changelog.md" },
 ]
 

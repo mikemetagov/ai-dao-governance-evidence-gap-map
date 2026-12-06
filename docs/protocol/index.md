@@ -611,6 +611,7 @@ Decisions recorded by the Principal Researcher:
 47. The gap-type labels used on the grid and in the results report (No gap, Thin, Weak, Evidence gap, Discourse gap) are approved for public use.
 48. The bias check (Section 6.5, item 6) is complete: the Principal Researcher re-coded five sources without reference to the theme list and agreed with the codes; no new themes were found, so the saturation test is not reopened.
 49. Results report v0.3 is approved. A repository and website are set up as private until the Principal Researcher approves publication.
+50. Publication is approved: the repository and website are made public, with the site served on GitHub Pages. The public site links to the published data files, not to the working inventory sheet. The downloadable report links to the public site rather than to working drafts.
 
 ## Annex D. Comparison settings (approved at gate G3a)
 
