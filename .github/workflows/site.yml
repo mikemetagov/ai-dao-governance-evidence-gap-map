@@ -1,5 +1,5 @@
 # Checks the data, runs the Ask tests and builds the site on every push and pull request.
-# Deployment to GitHub Pages runs only on pushes to main, and only works once the repository
+# Deployment to GitHub Pages runs on pushes to main and manual runs, and only works while the repository
 # is public (or on a paid plan) and Pages is set to deploy from GitHub Actions.
 name: Check data, test and build site
 on:
@@ -36,7 +36,7 @@ jobs:
         with:
           path: site
   deploy:
-    if: github.event_name == 'push' && github.event.repository.private == false
+    if: github.event_name != 'pull_request' && github.event.repository.private == false
     needs: build
     runs-on: ubuntu-latest
     environment:
