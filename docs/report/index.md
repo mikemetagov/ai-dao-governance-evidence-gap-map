@@ -17,7 +17,7 @@ Download: [PDF](files/Results-Report_v0.3.pdf) · [Word](files/Results-Report_v0
 
 1. **AI is already used in DAO governance, mostly in voting, grants and disputes.** Of 53 sources, 17 describe AI that is live, piloted, in beta or in a research deployment. Examples include AI agents that vote for token holders, AI copilots for grant reviewers, AI-facilitated community dialogues and an AI juror court.
 2. **Evidence lags behind use.** Only 18 of 53 sources are empirical studies, none is rated High quality and 11 are rated Low. Most studies check whether AI agrees with past human decisions; none shows whether AI makes governance better.
-3. **Grant allocation is the largest gap.** Five sources describe live or pilot AI use in grants and funding, but only one weak study tests it. Grants take nine of the ten top-priority gaps.
+3. **Grant allocation is the largest gap.** Five sources describe live or pilot AI use in grants and funding, but only one weak study tests it. Grants take eight of the ten top-priority gaps.
 4. **The first real test of limits on AI voting power has happened.** In 2025, Arbitrum delegates cut an AI-agent voting pool from 7 million to 100,000 ARB, so that it could not decide any vote, after the pool switched to AI voting without a new mandate.
 5. **People agree on two principles: humans keep the final say, and AI decisions must be transparent.** These appear in 26 and 22 sources from up to eight kinds of authors. Practical rules (spending limits, model change control, caps on AI voting power) are proposed in a handful of sources, often by parties that sell services.
 6. **No DAO standard addresses AI, and AI standards do not fit DAOs.** Of 64 map cells, 52 have no relevant DAO or agent standard. General AI frameworks assume an identifiable organization that deploys the AI, which a DAO often lacks.
@@ -310,7 +310,7 @@ Top 20 of 40 ranked cells. Flag = studies from other fields bear on the cell but
 | 19 | A5R7: Treasury and execution × Privacy | Evidence gap | M | M | H | 7 |  |
 | 20 | B1R6: Collective governance of AI × Loss of oversight | Evidence gap | M | M | H | 7 |  |
 
-**Reading the ranking.** Grant allocation (A4) takes nine of the top ten places because it combines live and pilot use, decisions that move money and almost no evidence. Treasury oversight (A5×R6) completes the top ten; the rest of treasury and execution, agent networks (B2) and the empty deliberation cells follow.
+**Reading the ranking.** Grant allocation (A4) takes eight of the top ten places because it combines live and pilot use, decisions that move money and almost no evidence. Voting and delegation privacy (A1×R7) and treasury oversight (A5×R6) complete the top ten; the rest of treasury and execution, agent networks (B2) and the empty deliberation cells follow.
 
 ### Annex B. Saturation [M1]
 

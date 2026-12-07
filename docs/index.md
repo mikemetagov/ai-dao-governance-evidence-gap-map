@@ -37,7 +37,7 @@ hide:
   <div class="lp-stats">
     <div><strong>17 of 53</strong><span>sources describe AI that is live, piloted, in beta or in a research deployment</span></div>
     <div><strong>18 of 53</strong><span>sources are empirical studies; none is rated High quality and 11 are rated Low</span></div>
-    <div><strong>9 of 10</strong><span>top-priority gaps are in grants and funding, where AI is in use but barely tested</span></div>
+    <div><strong>8 of 10</strong><span>top-priority gaps are in grants and funding, where AI is in use but barely tested</span></div>
     <div><strong>52 of 64</strong><span>map cells have no relevant DAO or agent standard</span></div>
   </div>
   <figure class="lp-figure">

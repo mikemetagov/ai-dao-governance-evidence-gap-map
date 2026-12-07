@@ -2,6 +2,8 @@
 
 ## Version 0.3, December 2026
 
+- Correction, 7 December 2026: grants and funding take eight of the ten top-priority gaps, not nine. The other two are A1 × R7 (voting and delegation privacy) and A5 × R6 (treasury oversight). The report, its downloads and the landing page are updated.
+
 - First public release: landing page, interactive map, how-to-read guide, Ask the Map, Ask the Report, how-to-use guide, methods and gates pages.
 - The downloadable report links to this site rather than to working drafts.
 - Results report version 0.3 and research design and protocol version 0.10.
