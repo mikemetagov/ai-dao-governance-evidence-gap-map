@@ -66,7 +66,7 @@
    "All RQs"
   ],
   "anchor": "key-findings-at-a-glance-all-rqs",
-  "text": "**Grant allocation is the largest gap.** Five sources describe live or pilot AI use in grants and funding, but only one weak study tests it. Grants take eight of the ten top-priority gaps."
+  "text": "**Grant allocation is the largest gap.** Six sources describe live or pilot AI use in grants and funding, but only two weak studies test it (both rated Low). Grants take six of the ten top-priority gaps."
  },
  {
   "id": 10,
@@ -534,7 +534,7 @@
    "All RQs"
   ],
   "anchor": "31-the-map",
-  "text": "**A1 × R8, voting and decision quality (green, 15 sources, 7 tested).** Fifteen sources discuss whether AI voting leads to good decisions, and seven test it, two with Medium quality. This looks well covered, but Section 4.1 shows what the tests measure: mostly whether AI agrees with how humans voted in the past, which is not the same as better decisions. Green means \"studied\", not \"settled\"."
+  "text": "**A1 × R8, voting and decision quality (green, 16 sources, 7 tested).** Sixteen sources discuss whether AI voting leads to good decisions, and seven test it, two with Medium quality. This looks well covered, but Section 4.1 shows what the tests measure: mostly whether AI agrees with how humans voted in the past, which is not the same as better decisions. Green means \"studied\", not \"settled\"."
  },
  {
   "id": 62,
@@ -597,7 +597,7 @@
    "RQ1"
   ],
   "anchor": "41-uses-of-ai-in-dao-governance-rq1",
-  "text": "**AI appears in all six DAO governance uses, but unevenly.** Voting and delegation (A1) dominates with 27 of 53 sources and most of the empirical work. Drafting and summarizing (A2) has 12 sources, treasury and execution (A5) 11, grants (A4) 6, disputes (A6) 4 and deliberation (A3) 4."
+  "text": "**AI appears in all six DAO governance uses, but unevenly.** Voting and delegation (A1) dominates with 26 of 53 sources and most of the empirical work. Drafting and summarizing (A2) has 12 sources, treasury and execution (A5) 10, grants (A4) 7, disputes (A6) 4 and deliberation (A3) 4."
  },
  {
   "id": 69,
@@ -669,7 +669,7 @@
    "RQ1"
   ],
   "anchor": "41-uses-of-ai-in-dao-governance-rq1",
-  "text": "**Grant allocation (A4) is the clearest case of use running ahead of evidence.** Five A4 sources describe live or pilot use (S09, S10, S11, S20, S37), yet the only empirical source is a Low-rated practitioner review of one grants round (S10)."
+  "text": "**Grant allocation (A4) is the clearest case of use running ahead of evidence.** Six A4 sources describe live or pilot use (S03, S09, S10, S11, S20, S37), yet the only empirical sources are two Low-rated practitioner accounts: a review of one grants round (S10) and a three-week test of AI delegates voting on treasury funding requests (S03)."
  },
  {
   "id": 77,
@@ -723,7 +723,7 @@
    "RQ2"
   ],
   "anchor": "42-daos-and-decentralized-mechanisms-governing-ai-rq2",
-  "text": "**There are two distinct strands.** Collective governance of AI (B1, 9 sources) covers communities governing AI models, data and alignment rules (S14, S15, S19, S34, S38, S43, S44, S49, S54). Decentralized AI networks and agents (B2, 9 sources) covers rules for open networks of agents and the models they run, including agent standards (S16, S17, S18, S26, S27, S33, S39, S48, S50)."
+  "text": "**There are two distinct strands.** Collective governance of AI (B1, 9 sources) covers communities governing AI models, data and alignment rules (S14, S15, S19, S34, S38, S43, S44, S49, S54). Decentralized AI networks and agents (B2, 11 sources) covers rules for open networks of agents and the models they run, including agent standards (S16, S17, S18, S26, S27, S33, S39, S41, S48, S50, S53)."
  },
  {
   "id": 83,
@@ -777,7 +777,7 @@
    "RQ3"
   ],
   "anchor": "43-governance-risks-and-strength-of-evidence-rq3",
-  "text": "**Capture, loss of oversight and decision quality are the most often named risks.** Capture (R4) is named in 32 of 53 sources, loss of oversight (R6) in 30, decision quality (R8) in 29 and opacity (R2) in 28. Accountability (R1) and security (R3) are named in 25 each, legitimacy (R5) in 22 and privacy (R7) in 15."
+  "text": "**Capture, decision quality and loss of oversight are the most often named risks.** Capture (R4) is named in 32 of 53 sources, decision quality (R8) in 31, loss of oversight (R6) in 29 and opacity (R2) in 28. Accountability (R1) and security (R3) are named in 25 each, legitimacy (R5) in 22 and privacy (R7) in 15."
  },
  {
   "id": 89,
@@ -804,7 +804,7 @@
    "RQ3"
   ],
   "anchor": "43-governance-risks-and-strength-of-evidence-rq3",
-  "text": "**Empirical evidence is concentrated in voting (A1).** A1 has empirical studies in every column except privacy, and three of them are rated Medium (S02, S23, S24). Grant allocation (A4) has one Low-rated study across all eight risks."
+  "text": "**Empirical evidence is concentrated in voting (A1).** A1 has empirical studies in every column except privacy, and three of them are rated Medium (S02, S23, S24). Grant allocation (A4) has two Low-rated studies (S03, S10) across all eight risks, and four of its eight cells have none."
  },
  {
   "id": 92,
@@ -813,7 +813,7 @@
    "RQ3"
   ],
   "anchor": "43-governance-risks-and-strength-of-evidence-rq3",
-  "text": "**Many cells depend on sources with an interest in the result.** Twenty-eight of 53 sources carry an advocacy flag (13 Yes, 14 Partly, 1 to check). Without them, covered cells fall from 61 to 51, and ten cells lose all their empirical evidence, mostly in disputes (A6) and agent networks (B2). No Medium-rated study is lost, so what is lost is self-reported or vendor material (Annex C)."
+  "text": "**Many cells depend on sources with an interest in the result.** Twenty-eight of 53 sources carry an advocacy flag (13 Yes, 14 Partly, 1 to check). Without them, covered cells fall from 61 to 54, and nine cells lose all their empirical evidence, mostly in disputes (A6) and agent networks (B2). No Medium-rated study is lost, so what is lost is self-reported or vendor material (Annex C)."
  },
  {
   "id": 93,
@@ -957,7 +957,7 @@
    "M1"
   ],
   "anchor": "46-is-the-sample-sufficient-m1",
-  "text": "**The priority ranking is stable.** Removing the final batch of 10 sources leaves the ten highest-priority gaps unchanged. Eight of 40 scores change by one point, all in drafting and summarizing (A2) because S46 adds a live use, and the rank correlation between the two rankings is 0.98. Removing both expansion batches (20 sources) changes the gap type of 9 cells but keeps 9 of the top 10."
+  "text": "**The priority ranking is stable.** Removing the final batch of 10 sources leaves the ten highest-priority gaps unchanged. Eight of 40 scores change by one point, all in drafting and summarizing (A2) because S46 adds a live use, and the rank correlation between the two rankings is 0.98. Removing both expansion batches (20 sources) changes the gap type of 10 cells but keeps 9 of the top 10."
  },
  {
   "id": 109,
@@ -1020,7 +1020,7 @@
    "All RQs"
   ],
   "anchor": "5-limitations-all-rqs",
-  "text": "**Weak evidence base.** No study is rated High. Most empirical studies are single cases, self-reported or tests against past decisions. Ten cells lose all their empirical evidence when advocacy-flagged sources are removed."
+  "text": "**Weak evidence base.** No study is rated High. Most empirical studies are single cases, self-reported or tests against past decisions. Nine cells lose all their empirical evidence when advocacy-flagged sources are removed."
  },
  {
   "id": 116,
@@ -1363,7 +1363,7 @@
    "RQ5"
   ],
   "anchor": "annex-a-gap-ranking-rq3-rq5",
-  "text": "| 2 | A4R3: Grants and funding × Security and manipulation | Evidence gap | H | H | H | 9 |  |"
+  "text": "| 2 | A4R4: Grants and funding × Capture | Evidence gap | H | H | H | 9 |  |"
  },
  {
   "id": 153,
@@ -1373,7 +1373,7 @@
    "RQ5"
   ],
   "anchor": "annex-a-gap-ranking-rq3-rq5",
-  "text": "| 3 | A4R4: Grants and funding × Capture | Evidence gap | H | H | H | 9 |  |"
+  "text": "| 3 | A4R8: Grants and funding × Decision quality | Weak | H | H | M | 8 | Yes |"
  },
  {
   "id": 154,
@@ -1383,7 +1383,7 @@
    "RQ5"
   ],
   "anchor": "annex-a-gap-ranking-rq3-rq5",
-  "text": "| 4 | A4R6: Grants and funding × Loss of oversight | Evidence gap | H | H | H | 9 |  |"
+  "text": "| 4 | A5R6: Treasury and execution × Loss of oversight | Evidence gap | M | H | H | 8 | Yes |"
  },
  {
   "id": 155,
@@ -1393,7 +1393,7 @@
    "RQ5"
   ],
   "anchor": "annex-a-gap-ranking-rq3-rq5",
-  "text": "| 5 | A4R8: Grants and funding × Decision quality | Weak | H | H | M | 8 | Yes |"
+  "text": "| 5 | A5R3: Treasury and execution × Security and manipulation | Evidence gap | M | H | H | 8 | Yes |"
  },
  {
   "id": 156,
@@ -1403,7 +1403,7 @@
    "RQ5"
   ],
   "anchor": "annex-a-gap-ranking-rq3-rq5",
-  "text": "| 6 | A1R7: Voting and delegation × Privacy | Evidence gap | H | M | H | 8 |  |"
+  "text": "| 6 | A5R8: Treasury and execution × Decision quality | Evidence gap | M | H | H | 8 | Yes |"
  },
  {
   "id": 157,
@@ -1413,7 +1413,7 @@
    "RQ5"
   ],
   "anchor": "annex-a-gap-ranking-rq3-rq5",
-  "text": "| 7 | A4R2: Grants and funding × Opacity | Evidence gap | H | M | H | 8 |  |"
+  "text": "| 7 | A1R7: Voting and delegation × Privacy | Evidence gap | H | M | H | 8 |  |"
  },
  {
   "id": 158,
@@ -1423,7 +1423,7 @@
    "RQ5"
   ],
   "anchor": "annex-a-gap-ranking-rq3-rq5",
-  "text": "| 8 | A4R5: Grants and funding × Legitimacy | Evidence gap | H | M | H | 8 |  |"
+  "text": "| 8 | A4R3: Grants and funding × Security and manipulation | Weak | H | H | M | 8 |  |"
  },
  {
   "id": 159,
@@ -1433,7 +1433,7 @@
    "RQ5"
   ],
   "anchor": "annex-a-gap-ranking-rq3-rq5",
-  "text": "| 9 | A4R7: Grants and funding × Privacy | Evidence gap | H | M | H | 8 |  |"
+  "text": "| 9 | A4R5: Grants and funding × Legitimacy | Evidence gap | H | M | H | 8 |  |"
  },
  {
   "id": 160,
@@ -1443,7 +1443,7 @@
    "RQ5"
   ],
   "anchor": "annex-a-gap-ranking-rq3-rq5",
-  "text": "| 10 | A5R6: Treasury and execution × Loss of oversight | Weak | M | H | M | 7 | Yes |"
+  "text": "| 10 | A4R6: Grants and funding × Loss of oversight | Weak | H | H | M | 8 |  |"
  },
  {
   "id": 161,
@@ -1453,7 +1453,7 @@
    "RQ5"
   ],
   "anchor": "annex-a-gap-ranking-rq3-rq5",
-  "text": "| 11 | A5R3: Treasury and execution × Security and manipulation | Weak | M | H | M | 7 | Yes |"
+  "text": "| 11 | A4R7: Grants and funding × Privacy | Evidence gap | H | M | H | 8 |  |"
  },
  {
   "id": 162,
@@ -1463,7 +1463,7 @@
    "RQ5"
   ],
   "anchor": "annex-a-gap-ranking-rq3-rq5",
-  "text": "| 12 | A5R8: Treasury and execution × Decision quality | Weak | M | H | M | 7 | Yes |"
+  "text": "| 12 | B2R1: Decentralized AI networks and agents × Accountability | Weak | M | H | M | 7 | Yes |"
  },
  {
   "id": 163,
@@ -1473,7 +1473,7 @@
    "RQ5"
   ],
   "anchor": "annex-a-gap-ranking-rq3-rq5",
-  "text": "| 13 | B2R1: Decentralized AI networks and agents × Accountability | Weak | M | H | M | 7 | Yes |"
+  "text": "| 13 | B2R3: Decentralized AI networks and agents × Security and manipulation | Weak | M | H | M | 7 | Yes |"
  },
  {
   "id": 164,
@@ -1483,7 +1483,7 @@
    "RQ5"
   ],
   "anchor": "annex-a-gap-ranking-rq3-rq5",
-  "text": "| 14 | B2R3: Decentralized AI networks and agents × Security and manipulation | Weak | M | H | M | 7 | Yes |"
+  "text": "| 14 | A2R3: Drafting and summarizing × Security and manipulation | Evidence gap | M | M | H | 7 |  |"
  },
  {
   "id": 165,
@@ -1493,7 +1493,7 @@
    "RQ5"
   ],
   "anchor": "annex-a-gap-ranking-rq3-rq5",
-  "text": "| 15 | A2R3: Drafting and summarizing × Security and manipulation | Evidence gap | M | M | H | 7 |  |"
+  "text": "| 15 | A3R3: Deliberation × Security and manipulation | Discourse gap | M | M | H | 7 |  |"
  },
  {
   "id": 166,
@@ -1503,7 +1503,7 @@
    "RQ5"
   ],
   "anchor": "annex-a-gap-ranking-rq3-rq5",
-  "text": "| 16 | A3R3: Deliberation × Security and manipulation | Discourse gap | M | M | H | 7 |  |"
+  "text": "| 16 | A3R6: Deliberation × Loss of oversight | Discourse gap | M | M | H | 7 |  |"
  },
  {
   "id": 167,
@@ -1513,7 +1513,7 @@
    "RQ5"
   ],
   "anchor": "annex-a-gap-ranking-rq3-rq5",
-  "text": "| 17 | A3R6: Deliberation × Loss of oversight | Discourse gap | M | M | H | 7 |  |"
+  "text": "| 17 | A4R2: Grants and funding × Opacity | Weak | H | M | M | 7 |  |"
  },
  {
   "id": 168,
@@ -1553,7 +1553,7 @@
    "RQ5"
   ],
   "anchor": "annex-a-gap-ranking-rq3-rq5",
-  "text": "**Reading the ranking.** Grant allocation (A4) takes eight of the top ten places because it combines live and pilot use, decisions that move money and almost no evidence. Voting and delegation privacy (A1×R7) and treasury oversight (A5×R6) complete the top ten; the rest of treasury and execution, agent networks (B2) and the empty deliberation cells follow."
+  "text": "**Reading the ranking.** Grant allocation (A4) takes six of the top ten places because it combines live and pilot use, decisions that move money and almost no evidence. Treasury and execution (A5) takes three (oversight, security and decision quality), and voting and delegation privacy (A1×R7) completes the ten. Places 3 to 11 all score 8, so the line between ten and eleven is set by the tie-break rules; A4×R7 is eleventh. The rest of treasury and execution, agent networks (B2) and the empty deliberation cells follow."
  },
  {
   "id": 172,
@@ -1670,7 +1670,7 @@
    "RQ3"
   ],
   "anchor": "annex-c-sensitivity-analyses-rq3",
-  "text": "| Without advocacy-flagged sources (28; 25 remain) | 51 | 10 (A4×R8; A6×R1, R2, R6, R7; B2×R1, R3, R6, R7, R8) | None | Dispute and agent-network findings are fragile; 18 gap types change; 6 of the top 10 stay |"
+  "text": "| Without advocacy-flagged sources (28; 25 remain) | 54 | 9 (A6×R1, R2, R6, R7; B2×R1, R3, R6, R7, R8) | None | Dispute and agent-network findings are fragile; 16 gap types change; 6 of the top 10 stay |"
  },
  {
   "id": 185,
@@ -1697,7 +1697,7 @@
    "RQ3"
   ],
   "anchor": "annex-c-sensitivity-analyses-rq3",
-  "text": "| Without both expansion batches (33 sources) | — | — | None | 9 gap types change; 9 of the top 10 stay |"
+  "text": "| Without both expansion batches (33 sources) | — | — | None | 10 gap types change; 9 of the top 10 stay |"
  },
  {
   "id": 188,

@@ -134,6 +134,7 @@
    "S46"
   ],
   "A4": [
+   "S03",
    "S09",
    "S10",
    "S11",
@@ -141,7 +142,6 @@
    "S37"
   ],
   "A5": [
-   "S03",
    "S37",
    "S40"
   ],
@@ -208,7 +208,7 @@
    "claim": "CyberGov V0 showed AI governance decisions can be made transparent and independently verifiable, though decisions were often inconclusive.",
    "rows": [
     "A1",
-    "A5"
+    "A4"
    ],
    "risks": [
     "R2",
@@ -341,7 +341,8 @@
     "R1",
     "R2",
     "R4",
-    "R6"
+    "R6",
+    "R8"
    ],
    "emp": false,
    "app": "",
@@ -1462,13 +1463,15 @@
    "claim": "AI agents could reduce the burden of DAO participation, but raise unresolved power-concentration, accountability and legitimacy problems; no current DAO bounds AI voting power.",
    "rows": [
     "A1",
-    "A2"
+    "A2",
+    "B2"
    ],
    "risks": [
     "R1",
     "R3",
     "R4",
     "R5",
+    "R6",
     "R7",
     "R8"
    ],
@@ -1579,8 +1582,8 @@
     "R3",
     "R4",
     "R5",
-    "R6",
-    "R7"
+    "R7",
+    "R8"
    ],
    "emp": false,
    "app": "",
@@ -1645,8 +1648,7 @@
     "A1"
    ],
    "risks": [
-    "R3",
-    "R6"
+    "R3"
    ],
    "emp": false,
    "app": "",
@@ -1838,7 +1840,7 @@
    "claim": "Decentralization relocates rather than erases liability: responsibility follows control, and can reach people who vote to govern a protocol that an agent uses.",
    "rows": [
     "A5",
-    "A1"
+    "B2"
    ],
    "risks": [
     "R1",
@@ -2125,10 +2127,10 @@
    "id": "A1R1",
    "row": "A1",
    "risk": "R1",
-   "n": 13,
+   "n": 12,
    "n_emp": 3,
    "n_med": 1,
-   "n_adv": 5,
+   "n_adv": 4,
    "gap": "none",
    "flag": false,
    "std": "partial",
@@ -2144,7 +2146,6 @@
     "S40",
     "S41",
     "S48",
-    "S53",
     "S55"
    ],
    "empirical": [
@@ -2199,10 +2200,10 @@
    "id": "A1R3",
    "row": "A1",
    "risk": "R3",
-   "n": 15,
+   "n": 14,
    "n_emp": 3,
    "n_med": 1,
-   "n_adv": 7,
+   "n_adv": 6,
    "gap": "none",
    "flag": false,
    "std": "partial",
@@ -2220,7 +2221,6 @@
     "S47",
     "S48",
     "S52",
-    "S53",
     "S55"
    ],
    "empirical": [
@@ -2307,10 +2307,10 @@
    "id": "A1R6",
    "row": "A1",
    "risk": "R6",
-   "n": 19,
+   "n": 18,
    "n_emp": 4,
    "n_med": 1,
-   "n_adv": 11,
+   "n_adv": 9,
    "gap": "none",
    "flag": false,
    "std": "gap",
@@ -2328,12 +2328,11 @@
     "S35",
     "S36",
     "S40",
+    "S41",
     "S42",
-    "S47",
     "S48",
     "S50",
-    "S52",
-    "S53"
+    "S52"
    ],
    "empirical": [
     "S03",
@@ -2366,22 +2365,23 @@
    ],
    "empirical": [],
    "indirect": [],
-   "rank": 6
+   "rank": 7
   },
   {
    "id": "A1R8",
    "row": "A1",
    "risk": "R8",
-   "n": 15,
+   "n": 16,
    "n_emp": 7,
    "n_med": 2,
-   "n_adv": 8,
+   "n_adv": 9,
    "gap": "none",
    "flag": false,
    "std": "partial",
    "sources": [
     "S02",
     "S03",
+    "S07",
     "S20",
     "S22",
     "S23",
@@ -2481,7 +2481,7 @@
    ],
    "empirical": [],
    "indirect": [],
-   "rank": 15
+   "rank": 14
   },
   {
    "id": "A2R4",
@@ -2541,7 +2541,7 @@
    "id": "A2R6",
    "row": "A2",
    "risk": "R6",
-   "n": 8,
+   "n": 9,
    "n_emp": 1,
    "n_med": 0,
    "n_adv": 5,
@@ -2556,6 +2556,7 @@
     "S30",
     "S35",
     "S36",
+    "S41",
     "S42"
    ],
    "empirical": [
@@ -2588,14 +2589,15 @@
    "id": "A2R8",
    "row": "A2",
    "risk": "R8",
-   "n": 7,
+   "n": 8,
    "n_emp": 3,
    "n_med": 0,
-   "n_adv": 5,
+   "n_adv": 6,
    "gap": "weak",
    "flag": true,
    "std": "gap",
    "sources": [
+    "S07",
     "S30",
     "S35",
     "S36",
@@ -2674,7 +2676,7 @@
    "sources": [],
    "empirical": [],
    "indirect": [],
-   "rank": 16
+   "rank": 15
   },
   {
    "id": "A3R4",
@@ -2738,7 +2740,7 @@
    "sources": [],
    "empirical": [],
    "indirect": [],
-   "rank": 17
+   "rank": 16
   },
   {
    "id": "A3R7",
@@ -2810,39 +2812,45 @@
    "id": "A4R2",
    "row": "A4",
    "risk": "R2",
-   "n": 2,
-   "n_emp": 0,
+   "n": 3,
+   "n_emp": 1,
    "n_med": 0,
    "n_adv": 2,
-   "gap": "evidence",
+   "gap": "weak",
    "flag": false,
    "std": "gap",
    "sources": [
+    "S03",
     "S04",
     "S37"
    ],
-   "empirical": [],
+   "empirical": [
+    "S03"
+   ],
    "indirect": [],
-   "rank": 7
+   "rank": 17
   },
   {
    "id": "A4R3",
    "row": "A4",
    "risk": "R3",
-   "n": 2,
-   "n_emp": 0,
+   "n": 3,
+   "n_emp": 1,
    "n_med": 0,
    "n_adv": 1,
-   "gap": "evidence",
+   "gap": "weak",
    "flag": false,
    "std": "gap",
    "sources": [
+    "S03",
     "S20",
     "S37"
    ],
-   "empirical": [],
+   "empirical": [
+    "S03"
+   ],
    "indirect": [],
-   "rank": 2
+   "rank": 8
   },
   {
    "id": "A4R4",
@@ -2863,7 +2871,7 @@
    ],
    "empirical": [],
    "indirect": [],
-   "rank": 3
+   "rank": 2
   },
   {
    "id": "A4R5",
@@ -2881,28 +2889,31 @@
    ],
    "empirical": [],
    "indirect": [],
-   "rank": 8
+   "rank": 9
   },
   {
    "id": "A4R6",
    "row": "A4",
    "risk": "R6",
-   "n": 4,
-   "n_emp": 0,
+   "n": 5,
+   "n_emp": 1,
    "n_med": 0,
    "n_adv": 4,
-   "gap": "evidence",
+   "gap": "weak",
    "flag": false,
    "std": "gap",
    "sources": [
+    "S03",
     "S04",
     "S09",
     "S11",
     "S37"
    ],
-   "empirical": [],
+   "empirical": [
+    "S03"
+   ],
    "indirect": [],
-   "rank": 4
+   "rank": 10
   },
   {
    "id": "A4R7",
@@ -2921,20 +2932,21 @@
    ],
    "empirical": [],
    "indirect": [],
-   "rank": 9
+   "rank": 11
   },
   {
    "id": "A4R8",
    "row": "A4",
    "risk": "R8",
-   "n": 5,
-   "n_emp": 1,
+   "n": 6,
+   "n_emp": 2,
    "n_med": 0,
    "n_adv": 4,
    "gap": "weak",
    "flag": true,
    "std": "gap",
    "sources": [
+    "S03",
     "S09",
     "S10",
     "S11",
@@ -2942,12 +2954,13 @@
     "S37"
    ],
    "empirical": [
+    "S03",
     "S10"
    ],
    "indirect": [
     "I05"
    ],
-   "rank": 5
+   "rank": 3
   },
   {
    "id": "A5R1",
@@ -2981,15 +2994,14 @@
    "id": "A5R2",
    "row": "A5",
    "risk": "R2",
-   "n": 7,
-   "n_emp": 2,
+   "n": 6,
+   "n_emp": 1,
    "n_med": 1,
    "n_adv": 2,
    "gap": "none",
    "flag": false,
    "std": "partial",
    "sources": [
-    "S03",
     "S08",
     "S24",
     "S29",
@@ -2998,7 +3010,6 @@
     "S48"
    ],
    "empirical": [
-    "S03",
     "S24"
    ],
    "indirect": [],
@@ -3008,15 +3019,14 @@
    "id": "A5R3",
    "row": "A5",
    "risk": "R3",
-   "n": 10,
-   "n_emp": 1,
+   "n": 9,
+   "n_emp": 0,
    "n_med": 0,
    "n_adv": 5,
-   "gap": "weak",
+   "gap": "evidence",
    "flag": true,
    "std": "partial",
    "sources": [
-    "S03",
     "S08",
     "S28",
     "S29",
@@ -3027,13 +3037,11 @@
     "S52",
     "S53"
    ],
-   "empirical": [
-    "S03"
-   ],
+   "empirical": [],
    "indirect": [
     "I08"
    ],
-   "rank": 11
+   "rank": 5
   },
   {
    "id": "A5R4",
@@ -3079,15 +3087,14 @@
    "id": "A5R6",
    "row": "A5",
    "risk": "R6",
-   "n": 10,
-   "n_emp": 1,
+   "n": 9,
+   "n_emp": 0,
    "n_med": 0,
    "n_adv": 5,
-   "gap": "weak",
+   "gap": "evidence",
    "flag": true,
    "std": "gap",
    "sources": [
-    "S03",
     "S08",
     "S28",
     "S29",
@@ -3098,13 +3105,11 @@
     "S52",
     "S53"
    ],
-   "empirical": [
-    "S03"
-   ],
+   "empirical": [],
    "indirect": [
     "I08"
    ],
-   "rank": 10
+   "rank": 4
   },
   {
    "id": "A5R7",
@@ -3129,27 +3134,24 @@
    "id": "A5R8",
    "row": "A5",
    "risk": "R8",
-   "n": 5,
-   "n_emp": 1,
+   "n": 4,
+   "n_emp": 0,
    "n_med": 0,
    "n_adv": 4,
-   "gap": "weak",
+   "gap": "evidence",
    "flag": true,
    "std": "partial",
    "sources": [
-    "S03",
     "S36",
     "S37",
     "S40",
     "S52"
    ],
-   "empirical": [
-    "S03"
-   ],
+   "empirical": [],
    "indirect": [
     "I08"
    ],
-   "rank": 12
+   "rank": 6
   },
   {
    "id": "A6R1",
@@ -3473,7 +3475,7 @@
    "id": "B1R6",
    "row": "B1",
    "risk": "R6",
-   "n": 3,
+   "n": 2,
    "n_emp": 0,
    "n_med": 0,
    "n_adv": 1,
@@ -3482,8 +3484,7 @@
    "std": "gap",
    "sources": [
     "S38",
-    "S43",
-    "S44"
+    "S43"
    ],
    "empirical": [],
    "indirect": [],
@@ -3519,7 +3520,7 @@
    "id": "B1R8",
    "row": "B1",
    "risk": "R8",
-   "n": 4,
+   "n": 5,
    "n_emp": 1,
    "n_med": 1,
    "n_adv": 1,
@@ -3530,6 +3531,7 @@
     "S34",
     "S38",
     "S43",
+    "S44",
     "S49"
    ],
    "empirical": [
@@ -3544,10 +3546,10 @@
    "id": "B2R1",
    "row": "B2",
    "risk": "R1",
-   "n": 5,
+   "n": 7,
    "n_emp": 1,
    "n_med": 0,
-   "n_adv": 2,
+   "n_adv": 3,
    "gap": "weak",
    "flag": true,
    "std": "partial",
@@ -3556,7 +3558,9 @@
     "S26",
     "S33",
     "S39",
-    "S48"
+    "S41",
+    "S48",
+    "S53"
    ],
    "empirical": [
     "S33"
@@ -3564,7 +3568,7 @@
    "indirect": [
     "I09"
    ],
-   "rank": 13
+   "rank": 12
   },
   {
    "id": "B2R2",
@@ -3595,17 +3599,19 @@
    "id": "B2R3",
    "row": "B2",
    "risk": "R3",
-   "n": 3,
+   "n": 5,
    "n_emp": 1,
    "n_med": 0,
-   "n_adv": 1,
+   "n_adv": 2,
    "gap": "weak",
    "flag": true,
    "std": "partial",
    "sources": [
     "S33",
     "S39",
-    "S48"
+    "S41",
+    "S48",
+    "S53"
    ],
    "empirical": [
     "S33"
@@ -3613,13 +3619,13 @@
    "indirect": [
     "I09"
    ],
-   "rank": 14
+   "rank": 13
   },
   {
    "id": "B2R4",
    "row": "B2",
    "risk": "R4",
-   "n": 7,
+   "n": 8,
    "n_emp": 2,
    "n_med": 1,
    "n_adv": 4,
@@ -3633,6 +3639,7 @@
     "S26",
     "S27",
     "S33",
+    "S41",
     "S48"
    ],
    "empirical": [
@@ -3648,7 +3655,7 @@
    "id": "B2R5",
    "row": "B2",
    "risk": "R5",
-   "n": 4,
+   "n": 5,
    "n_emp": 2,
    "n_med": 1,
    "n_adv": 1,
@@ -3659,7 +3666,8 @@
     "S16",
     "S27",
     "S33",
-    "S39"
+    "S39",
+    "S41"
    ],
    "empirical": [
     "S27",
@@ -3672,10 +3680,10 @@
    "id": "B2R6",
    "row": "B2",
    "risk": "R6",
-   "n": 6,
+   "n": 8,
    "n_emp": 1,
    "n_med": 0,
-   "n_adv": 3,
+   "n_adv": 4,
    "gap": "weak",
    "flag": false,
    "std": "gap",
@@ -3684,8 +3692,10 @@
     "S26",
     "S33",
     "S39",
+    "S41",
     "S48",
-    "S50"
+    "S50",
+    "S53"
    ],
    "empirical": [
     "S33"
@@ -3697,7 +3707,7 @@
    "id": "B2R7",
    "row": "B2",
    "risk": "R7",
-   "n": 2,
+   "n": 3,
    "n_emp": 1,
    "n_med": 0,
    "n_adv": 2,
@@ -3706,7 +3716,8 @@
    "std": "gap",
    "sources": [
     "S26",
-    "S33"
+    "S33",
+    "S41"
    ],
    "empirical": [
     "S33"
@@ -3718,7 +3729,7 @@
    "id": "B2R8",
    "row": "B2",
    "risk": "R8",
-   "n": 2,
+   "n": 3,
    "n_emp": 1,
    "n_med": 0,
    "n_adv": 2,
@@ -3727,6 +3738,7 @@
    "std": "partial",
    "sources": [
     "S33",
+    "S41",
     "S50"
    ],
    "empirical": [
@@ -3749,7 +3761,7 @@
    "rank": 1
   },
   {
-   "cell": "A4R3",
+   "cell": "A4R4",
    "gap": "evidence",
    "prevalence": "H",
    "severity": "H",
@@ -3760,28 +3772,6 @@
    "rank": 2
   },
   {
-   "cell": "A4R4",
-   "gap": "evidence",
-   "prevalence": "H",
-   "severity": "H",
-   "depth": "H",
-   "total": 9,
-   "flag": false,
-   "std": "gap",
-   "rank": 3
-  },
-  {
-   "cell": "A4R6",
-   "gap": "evidence",
-   "prevalence": "H",
-   "severity": "H",
-   "depth": "H",
-   "total": 9,
-   "flag": false,
-   "std": "gap",
-   "rank": 4
-  },
-  {
    "cell": "A4R8",
    "gap": "weak",
    "prevalence": "H",
@@ -3790,7 +3780,40 @@
    "total": 8,
    "flag": true,
    "std": "gap",
+   "rank": 3
+  },
+  {
+   "cell": "A5R6",
+   "gap": "evidence",
+   "prevalence": "M",
+   "severity": "H",
+   "depth": "H",
+   "total": 8,
+   "flag": true,
+   "std": "gap",
+   "rank": 4
+  },
+  {
+   "cell": "A5R3",
+   "gap": "evidence",
+   "prevalence": "M",
+   "severity": "H",
+   "depth": "H",
+   "total": 8,
+   "flag": true,
+   "std": "partial",
    "rank": 5
+  },
+  {
+   "cell": "A5R8",
+   "gap": "evidence",
+   "prevalence": "M",
+   "severity": "H",
+   "depth": "H",
+   "total": 8,
+   "flag": true,
+   "std": "partial",
+   "rank": 6
   },
   {
    "cell": "A1R7",
@@ -3801,18 +3824,18 @@
    "total": 8,
    "flag": false,
    "std": "gap",
-   "rank": 6
+   "rank": 7
   },
   {
-   "cell": "A4R2",
-   "gap": "evidence",
+   "cell": "A4R3",
+   "gap": "weak",
    "prevalence": "H",
-   "severity": "M",
-   "depth": "H",
+   "severity": "H",
+   "depth": "M",
    "total": 8,
    "flag": false,
    "std": "gap",
-   "rank": 7
+   "rank": 8
   },
   {
    "cell": "A4R5",
@@ -3823,7 +3846,18 @@
    "total": 8,
    "flag": false,
    "std": "gap",
-   "rank": 8
+   "rank": 9
+  },
+  {
+   "cell": "A4R6",
+   "gap": "weak",
+   "prevalence": "H",
+   "severity": "H",
+   "depth": "M",
+   "total": 8,
+   "flag": false,
+   "std": "gap",
+   "rank": 10
   },
   {
    "cell": "A4R7",
@@ -3834,40 +3868,7 @@
    "total": 8,
    "flag": false,
    "std": "gap",
-   "rank": 9
-  },
-  {
-   "cell": "A5R6",
-   "gap": "weak",
-   "prevalence": "M",
-   "severity": "H",
-   "depth": "M",
-   "total": 7,
-   "flag": true,
-   "std": "gap",
-   "rank": 10
-  },
-  {
-   "cell": "A5R3",
-   "gap": "weak",
-   "prevalence": "M",
-   "severity": "H",
-   "depth": "M",
-   "total": 7,
-   "flag": true,
-   "std": "partial",
    "rank": 11
-  },
-  {
-   "cell": "A5R8",
-   "gap": "weak",
-   "prevalence": "M",
-   "severity": "H",
-   "depth": "M",
-   "total": 7,
-   "flag": true,
-   "std": "partial",
-   "rank": 12
   },
   {
    "cell": "B2R1",
@@ -3878,7 +3879,7 @@
    "total": 7,
    "flag": true,
    "std": "partial",
-   "rank": 13
+   "rank": 12
   },
   {
    "cell": "B2R3",
@@ -3889,7 +3890,7 @@
    "total": 7,
    "flag": true,
    "std": "partial",
-   "rank": 14
+   "rank": 13
   },
   {
    "cell": "A2R3",
@@ -3900,7 +3901,7 @@
    "total": 7,
    "flag": false,
    "std": "gap",
-   "rank": 15
+   "rank": 14
   },
   {
    "cell": "A3R3",
@@ -3911,7 +3912,7 @@
    "total": 7,
    "flag": false,
    "std": "gap",
-   "rank": 16
+   "rank": 15
   },
   {
    "cell": "A3R6",
@@ -3919,6 +3920,17 @@
    "prevalence": "M",
    "severity": "M",
    "depth": "H",
+   "total": 7,
+   "flag": false,
+   "std": "gap",
+   "rank": 16
+  },
+  {
+   "cell": "A4R2",
+   "gap": "weak",
+   "prevalence": "H",
+   "severity": "M",
+   "depth": "M",
    "total": 7,
    "flag": false,
    "std": "gap",

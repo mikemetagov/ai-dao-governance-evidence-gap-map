@@ -612,6 +612,7 @@ Decisions recorded by the Principal Researcher:
 48. The bias check (Section 6.5, item 6) is complete: the Principal Researcher re-coded five sources without reference to the theme list and agreed with the codes; no new themes were found, so the saturation test is not reopened.
 49. Results report v0.3 is approved. A repository and website are set up as private until the Principal Researcher approves publication.
 50. Publication is approved: the repository and website are made public, with the site served on GitHub Pages. The public site links to the published data files, not to the working inventory sheet. The downloadable report links to the public site rather than to working drafts.
+51. After an independent second-coder check of 15 sources (seed 20261207), disagreements on B2, R6, R8 and deployment status were adjudicated by re-reading the sources. Six sources were recoded: S03 (A5 replaced by A4), S07 (R8 added), S41 (B2 and R6 added), S44 (R6 removed, R8 added), S47 (R6 removed) and S53 (A1 removed, B2 added). Deployment codes were left as stated. The remaining 38 sources have not had a second coder. [Draft entry: Principal Researcher to approve.]
 
 ## Annex D. Comparison settings (approved at gate G3a)
 

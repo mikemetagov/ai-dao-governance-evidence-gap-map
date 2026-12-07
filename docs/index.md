@@ -37,11 +37,11 @@ hide:
   <div class="lp-stats">
     <div><strong>17 of 53</strong><span>sources describe AI that is live, piloted, in beta or in a research deployment</span></div>
     <div><strong>18 of 53</strong><span>sources are empirical studies; none is rated High quality and 11 are rated Low</span></div>
-    <div><strong>8 of 10</strong><span>top-priority gaps are in grants and funding, where AI is in use but barely tested</span></div>
+    <div><strong>6 of 10</strong><span>top-priority gaps are in grants and funding, where AI is in use but barely tested</span></div>
     <div><strong>52 of 64</strong><span>map cells have no relevant DAO or agent standard</span></div>
   </div>
   <figure class="lp-figure">
-    <a href="map/"><img src="assets/img/egm-grid.png" alt="Evidence gap map grid of eight uses of AI by eight governance risks. Grants and funding is mostly red (discussed but never tested); voting and delegation is mostly green (studied)." loading="lazy"></a>
+    <a href="map/"><img src="assets/img/egm-grid.png" alt="Evidence gap map grid of eight uses of AI by eight governance risks. Grants and funding is red or orange throughout (never tested, or tested only weakly); voting and delegation is mostly green (studied)." loading="lazy"></a>
     <figcaption>Where is there evidence, and how strong is it? Each cell is one use of AI crossed with one risk; the colour shows the type of gap. <a href="map/how-to-read/">How to read the map</a> · <a href="map/">Explore the interactive map</a></figcaption>
   </figure>
   <p class="lp-notice"><strong>What this means:</strong> there is broad agreement that humans should keep the final say and that AI decisions must be transparent, but almost no tested evidence on how to make either work in practice. Rules written now should be treated as provisional and tested as they are used.</p>

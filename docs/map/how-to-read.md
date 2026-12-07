@@ -61,7 +61,7 @@ Priority borders and exclamation marks apply to the full map only, so they are h
 
 ## Two worked examples
 
-- **A1 × R8, voting and decision quality (green, 15 sources, 7 tested).** Fifteen sources discuss whether AI voting leads to good decisions, and seven test it, two with Medium quality. This looks well covered, but most tests measure whether AI agrees with how humans voted in the past, which is not the same as better decisions. Green means "studied", not "settled".
+- **A1 × R8, voting and decision quality (green, 16 sources, 7 tested).** Sixteen sources discuss whether AI voting leads to good decisions, and seven test it, two with Medium quality. This looks well covered, but most tests measure whether AI agrees with how humans voted in the past, which is not the same as better decisions. Green means "studied", not "settled".
 - **A4 × R1, grants and accountability (red, 1 source, 0 tested, top-10 border).** Only one source discusses who is responsible when AI helps decide who gets a grant, and no study tests it, although several grant programmes already use AI. This combination of real use, high stakes and no evidence is what puts it at the top of the priority list.
 
 ## What the map cannot show

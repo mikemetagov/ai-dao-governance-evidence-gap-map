@@ -15,7 +15,7 @@ const all = (a) => a.text + " " + a.items.join(" ");
 const cases = [
   ["Which gaps matter most?", "top", "A4 Grants and funding × R1"],
   ["top 5 priority gaps", "top", "5."],
-  ["A5R6", "cell", "ranks 10 of 40"],
+  ["A5R6", "cell", "ranks 4 of 40"],
   ["a4 x r1", "cell", "Evidence gap"],
   ["What do we know about AI reviewing grants and accountability?", "cell", "A4 Grants and funding × R1"],
   ["AI juror security", "cell", "A6 Disputes × R3"],
@@ -53,7 +53,7 @@ for (const [q, intent, expect] of cases) {
 for (const c of d.cells) { const a = m(c.id); ok(`cell ${c.id}`, a.text.includes(`${c.n} source`) && a.intent === "cell"); }
 // Top-10 matches the published ranking
 const top = m("top gaps").items;
-ok("top10 order", ["A4R1","A4R3","A4R4","A4R6","A4R8","A1R7","A4R2","A4R5","A4R7","A5R6"].every((id, i) => top[i].includes(`${id.slice(0,2)} `) && top[i].includes(`× ${id.slice(2)} `)));
+ok("top10 order", ["A4R1","A4R4","A4R8","A5R6","A5R3","A5R8","A1R7","A4R3","A4R5","A4R6"].every((id, i) => top[i].includes(`${id.slice(0,2)} `) && top[i].includes(`× ${id.slice(2)} `)));
 
 // Ask the Report
 const rcases = [

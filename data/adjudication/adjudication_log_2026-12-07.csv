@@ -1,0 +1,58 @@
+ID,field,code,repo_original,second_coder,final,changed,source_check,reason
+S03,rows,A4,out,in,in,yes,re-read 7 Dec 2026,Agents evaluated treasury funding requests as investments and voted on them; this is evaluation and allocation of funding.
+S03,rows,A5,in,out,out,yes,re-read 7 Dec 2026,Agents voted; the source describes no execution of transfers.
+S03,risks,R6,in,out,in,no,re-read 7 Dec 2026,"Agents voted with no human review in V0; human review is proposed for V1, so oversight is discussed in relation to the use."
+S07,rows,B2,out,in,out,no,re-read 7 Dec 2026,"Names tools and calls for governance of agents, but no agent standards or agent-network governance."
+S07,risks,R6,in,out,in,no,re-read 7 Dec 2026,Agents acting with minimal human involvement and delegates needing to supervise AI behaviour; discussed in relation to the use.
+S07,risks,R8,out,in,in,yes,re-read 7 Dec 2026,"Judgment, bias, misinterpretation and black-box reasoning are discussed at length."
+S08,rows,A2,out,in,out,no,not re-read,"Outside the adjudication scope (not B2, R6, R8 or deployment) and not judged clearly wrong; thread not re-read."
+S08,risks,R4,out,in,out,no,not re-read,Outside the adjudication scope; not re-read.
+S08,risks,R7,in,out,in,no,not re-read,Outside the adjudication scope; second coder says privacy appears only in one table cell. Possible removal; left for Michael.
+S11,risks,R3,out,in,out,no,re-read 7 Dec 2026,Source does not discuss manipulation or security of the AI allocators.
+S11,risks,R6,in,out,in,no,re-read 7 Dec 2026,Expert jury spot-checks and selects allocator models: human review is discussed substantively (override not stated).
+S22,rows,A3,out,in,out,no,not re-read,Outside the adjudication scope; borderline (study of AI-generated discussion threads); not re-read.
+S24,rows,A3,out,in,out,no,re-read 7 Dec 2026,Outside the adjudication scope; not re-read beyond abstract-level check.
+S24,risks,R8,out,in,out,no,re-read 7 Dec 2026,"Paper reports label distributions and attribution limits, not accuracy or reliability against ground truth."
+S40,rows,A1,in,out,in,no,re-read 7 Dec 2026,Source says Olas Governatooorr delegates governance proposals autonomously.
+S40,rows,B2,out,in,out,no,re-read 7 Dec 2026,ERC-8004 is described as a security standard; the source does not address governance of agent networks.
+S40,risks,R1,in,out,in,no,re-read 7 Dec 2026,"Borderline: source discusses auditability, not accountability by name. Left unchanged; not clearly wrong."
+S40,risks,R4,in,out,in,no,re-read 7 Dec 2026,"Borderline: monoculture and correlated behaviour are discussed, capture is not named. Left unchanged; not clearly wrong."
+S41,rows,A2,in,out,in,no,re-read 7 Dec 2026,AgentDAO-style proposal generation is discussed (section 5.3.2).
+S41,rows,A5,out,in,out,no,re-read 7 Dec 2026,"Permissioned execution is covered for agents generally, not DAO treasury execution."
+S41,rows,B2,out,in,in,yes,re-read 7 Dec 2026,"Agent standards (ERC-8004, ERC-8126, ERC-7857) and agent-chain trust are core to the paper."
+S41,risks,R2,out,in,out,no,re-read 7 Dec 2026,"Opacity of an agent model is mentioned once, in passing."
+S41,risks,R6,out,in,in,yes,re-read 7 Dec 2026,"Bounded permissions for agents and a proposed bound on AI voting power (sections 4.2, 5.3)."
+S44,risks,R1,in,out,in,no,re-read 7 Dec 2026,"Enforcement, audits, sanctions and panels are discussed substantively."
+S44,risks,R2,in,out,in,no,re-read 7 Dec 2026,Transparency mechanisms and on-chain records are discussed substantively.
+S44,risks,R6,in,out,out,yes,re-read 7 Dec 2026,Human oversight is mentioned in passing only.
+S44,risks,R8,out,in,in,yes,re-read 7 Dec 2026,"Arbitration quality (lay jurors, bias in crowd decisions) and AI bias are discussed substantively."
+S47,rows,A2,out,in,out,no,re-read 7 Dec 2026,Document summarization appears only as a non-DAO example.
+S47,rows,A5,out,in,out,no,re-read 7 Dec 2026,Treasury execution is not discussed.
+S47,risks,R6,in,out,out,yes,re-read 7 Dec 2026,"Manipulated proposal evaluation and voting are discussed, but not loss of human oversight or unbounded authority."
+S47,risks,R7,out,in,out,no,re-read 7 Dec 2026,Privacy examples are not tied to DAO voting agents.
+S52,risks,R2,out,in,out,no,re-read 7 Dec 2026,"Stealth and detection difficulty are discussed, not explainability or auditability."
+S52,risks,R8,in,out,in,no,re-read 7 Dec 2026,Poisoned memory producing wrong votes and transfers is discussed substantively.
+S53,rows,A1,in,out,out,yes,re-read 7 Dec 2026,"Article discusses human token holders and agent deployers, not AI voting or delegation."
+S53,rows,B2,out,in,in,yes,re-read 7 Dec 2026,"Liability, authorization and payment-standard rules for AI agents as such. Judgment call."
+S53,risks,R2,out,in,out,no,re-read 7 Dec 2026,Logging is recommended but opacity is not framed as a risk.
+S53,risks,R5,out,in,out,no,re-read 7 Dec 2026,Consent is discussed; legitimacy is not framed as a risk.
+S55,risks,R6,out,in,out,no,partly re-read,Page 1 of the thread shows transparency concerns but no explicit oversight discussion; pages 2 to 4 were not re-read. Unresolved.
+S07,deployment,,Live,Not tied,Live,no,re-read 7 Dec 2026,"Describes named tools as operating; recorded as stated (protocol 7.1). Sensitivity: unaudited, secondary mention."
+S08,deployment,,Concept,Not tied,Concept,no,not re-read,"Protocol values are live, pilot, concept, not applicable; 13 of 17 other design proposals are coded Concept."
+S24,deployment,,Not tied to a deployment,Research deployment,Not tied to a deployment,no,re-read 7 Dec 2026,Compound 532 and ENS 6.28 are human DAO executions used as illustrations; the LLM work is a lab experiment.
+S40,deployment,,Live,Not tied,Live,no,re-read 7 Dec 2026,"Source states aarna runs AI-managed DAO treasuries and Olas Governatooorr delegates autonomously; vendor-reported, recorded as stated."
+S45,deployment,,Concept,Research deployment,Concept,no,not re-read,Streamlit prototype with no DAO deployment; coder could not render the images.
+S22,deployment,,Not tied to a deployment,Not tied,Not tied to a deployment,no,n/a,Vocabulary difference only; counted as a disagreement by error in the first comparison.
+S41,deployment,,Not tied to a deployment,Not tied,Not tied to a deployment,no,n/a,Vocabulary difference only; source states no system is deployed.
+S47,deployment,,Not tied to a deployment,Not tied,Not tied to a deployment,no,n/a,Vocabulary difference only.
+S52,deployment,,Not tied to a deployment,Not tied,Not tied to a deployment,no,n/a,Vocabulary difference only.
+S53,deployment,,Not tied to a deployment,Not tied,Not tied to a deployment,no,n/a,Vocabulary difference only.
+S03,appraisal,,Low,Medium,Low,no,n/a,Not adjudicated (outside scope): author-built 22-proposal pilot; Low kept on independence and sample size.
+S55,appraisal,,Low,Medium,Low,no,n/a,Not adjudicated (outside scope).
+S24,appraisal,,Medium,High,Medium,no,n/a,"Not adjudicated; re-read shows a sole independent author, 500 statements from a political-veracity proxy and two illustrative DAO cases, so Medium is kept; no source in the map is rated High."
+S53,evidence_status,,Opinion,Synthesis,Opinion,no,n/a,"Not adjudicated (outside scope); the article synthesizes cases and statutes, so Synthesis is arguable."
+S03,advocacy,,No,Partly,No,no,n/a,Not adjudicated (outside scope).
+S45,advocacy,,Partly,Yes,Partly,no,n/a,Not adjudicated.
+S47,advocacy,,Yes,Partly,Yes,no,n/a,Not adjudicated.
+S52,advocacy,,Yes,Partly,Yes,no,n/a,Not adjudicated.
+S53,advocacy,,Yes,Partly,Yes,no,n/a,Not adjudicated.

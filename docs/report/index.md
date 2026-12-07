@@ -17,7 +17,7 @@ Download: [PDF](files/Results-Report_v0.3.pdf) · [Word](files/Results-Report_v0
 
 1. **AI is already used in DAO governance, mostly in voting, grants and disputes.** Of 53 sources, 17 describe AI that is live, piloted, in beta or in a research deployment. Examples include AI agents that vote for token holders, AI copilots for grant reviewers, AI-facilitated community dialogues and an AI juror court.
 2. **Evidence lags behind use.** Only 18 of 53 sources are empirical studies, none is rated High quality and 11 are rated Low. Most studies check whether AI agrees with past human decisions; none shows whether AI makes governance better.
-3. **Grant allocation is the largest gap.** Five sources describe live or pilot AI use in grants and funding, but only one weak study tests it. Grants take eight of the ten top-priority gaps.
+3. **Grant allocation is the largest gap.** Six sources describe live or pilot AI use in grants and funding, but only two weak studies test it (both rated Low). Grants take six of the ten top-priority gaps.
 4. **The first real test of limits on AI voting power has happened.** In 2025, Arbitrum delegates cut an AI-agent voting pool from 7 million to 100,000 ARB, so that it could not decide any vote, after the pool switched to AI voting without a new mandate.
 5. **People agree on two principles: humans keep the final say, and AI decisions must be transparent.** These appear in 26 and 22 sources from up to eight kinds of authors. Practical rules (spending limits, model change control, caps on AI voting power) are proposed in a handful of sources, often by parties that sell services.
 6. **No DAO standard addresses AI, and AI standards do not fit DAOs.** Of 64 map cells, 52 have no relevant DAO or agent standard. General AI frameworks assume an identifiable organization that deploys the AI, which a DAO often lacks.
@@ -109,7 +109,7 @@ A black border marks the ten highest-priority gaps (Annex A). An exclamation mar
 
 **Two worked examples.**
 
-- **A1 × R8, voting and decision quality (green, 15 sources, 7 tested).** Fifteen sources discuss whether AI voting leads to good decisions, and seven test it, two with Medium quality. This looks well covered, but Section 4.1 shows what the tests measure: mostly whether AI agrees with how humans voted in the past, which is not the same as better decisions. Green means "studied", not "settled".
+- **A1 × R8, voting and decision quality (green, 16 sources, 7 tested).** Sixteen sources discuss whether AI voting leads to good decisions, and seven test it, two with Medium quality. This looks well covered, but Section 4.1 shows what the tests measure: mostly whether AI agrees with how humans voted in the past, which is not the same as better decisions. Green means "studied", not "settled".
 - **A4 × R1, grants and accountability (red, 1 source, 0 tested, top-10 border).** Only one source discusses who is responsible when AI helps decide who gets a grant, and no study tests it, although several grant programmes already use AI. This combination of real use, high stakes and no evidence is what puts it at the top of the priority list.
 
 **What the map cannot show.** It counts what has been written, not what is happening in all DAOs. A cell with many sources is not necessarily a cell with a problem, and an empty cell may reflect where people write (Section 5).
@@ -127,7 +127,7 @@ A black border marks the ten highest-priority gaps (Annex A). An exclamation mar
 
 #### Findings
 
-1. **AI appears in all six DAO governance uses, but unevenly.** Voting and delegation (A1) dominates with 27 of 53 sources and most of the empirical work. Drafting and summarizing (A2) has 12 sources, treasury and execution (A5) 11, grants (A4) 6, disputes (A6) 4 and deliberation (A3) 4.
+1. **AI appears in all six DAO governance uses, but unevenly.** Voting and delegation (A1) dominates with 26 of 53 sources and most of the empirical work. Drafting and summarizing (A2) has 12 sources, treasury and execution (A5) 10, grants (A4) 7, disputes (A6) 4 and deliberation (A3) 4.
 2. **Use is real but early.** Of the 53 sources, 10 describe live use, 5 pilots, 1 a beta and 1 a research deployment; 16 are concepts and 20 are not tied to any deployment. Live or piloted examples include:
     - an AI agent that votes for members on ENS DAO through DeGov (S06; this deployment report carries an advocacy flag still to be checked);
     - AI-assisted review in a Gitcoin grants round run by Token Engineering Commons (S10) and AI copilots for Optimism's retroactive funding reviewers (S09);
@@ -135,7 +135,7 @@ A black border marks the ten highest-priority gaps (Annex A). An exclamation mar
     - CyberGov's three AI governance agents (S03);
     - AI-facilitated community dialogues in Scroll DAO, which engaged more than 40 delegates with completion rates of 80% and 75.7%, though the AI's summaries needed substantial human review (S46; Low rating, and a co-author is affiliated with Metagov);
     - Kleros's AI juror court in beta (S33).
-3. **Grant allocation (A4) is the clearest case of use running ahead of evidence.** Five A4 sources describe live or pilot use (S09, S10, S11, S20, S37), yet the only empirical source is a Low-rated practitioner review of one grants round (S10).
+3. **Grant allocation (A4) is the clearest case of use running ahead of evidence.** Six A4 sources describe live or pilot use (S03, S09, S10, S11, S20, S37), yet the only empirical sources are two Low-rated practitioner accounts: a review of one grants round (S10) and a three-week test of AI delegates voting on treasury funding requests (S03).
 4. **The first live test of limits on AI voting power has happened in Arbitrum.** A pool of 7 million ARB in voting power, delegated from the DAO's treasury, switched to voting through AI agents without a new mandate. Delegates objected that the mandate had changed without consent, that the agents' logic was opaque, and that it was unclear who controlled the 187 active agents, where about 18 human voters had taken part before. One delegate wrote: "We don't have a clear understanding of how these agents make decisions, what values guide them, or where to see their voting record." They voted to cut the pool to 100,000 ARB, an amount that "would not put them in a position to swing any vote decisively"; the pool later stopped voting and the delegation was cancelled (S55; [Arbitrum forum](https://forum.arbitrum.foundation/t/rfc-proposal-to-adjust-the-voting-power-of-the-arbitrum-community-pool-ratifying-the-agentic-governance-pivot/29280); Low rating, as a single case).
 5. **Most empirical work measures agreement with past human decisions.** Six studies test AI against historical votes or rulings: 3,383 proposals from eight DAOs (S02), 508 Nouns DAO proposals (S23), 102 PowerDAO votes (S25), 259 disputed UMA prediction markets (S31), 99 consumer disputes previously handled by Kleros (S32) and 65 KlimaDAO proposals (S35). They report high agreement (for example, 97% in S35 and 71% to 90% in S31). But agreeing with past outcomes is not the same as making better decisions, and none of these studies observes how AI advice changes what voters or jurors actually do.
 6. **The strongest evidence is on control and attribution, not accuracy.** S24 (Medium) shows that when deliberation is separated from execution without a record of who decided what, outcomes cannot be attributed to anyone, even when every transaction is visible.
@@ -149,7 +149,7 @@ AI in DAO governance is past the idea stage in voting, grants, deliberation and 
 
 #### Findings
 
-1. **There are two distinct strands.** Collective governance of AI (B1, 9 sources) covers communities governing AI models, data and alignment rules (S14, S15, S19, S34, S38, S43, S44, S49, S54). Decentralized AI networks and agents (B2, 9 sources) covers rules for open networks of agents and the models they run, including agent standards (S16, S17, S18, S26, S27, S33, S39, S48, S50).
+1. **There are two distinct strands.** Collective governance of AI (B1, 9 sources) covers communities governing AI models, data and alignment rules (S14, S15, S19, S34, S38, S43, S44, S49, S54). Decentralized AI networks and agents (B2, 11 sources) covers rules for open networks of agents and the models they run, including agent standards (S16, S17, S18, S26, S27, S33, S39, S41, S48, S50, S53).
 2. **B1 has the best experimental evidence in the map.** Two related studies of the Inclusive.AI platform (S15, 177 participants voting on a text-to-image model; S34, 114 participants voting on a political video model in a randomized experiment) find that the voting method and the distribution of voting power change which model update wins and how fair the process feels. Quadratic voting and equal voting power were seen as fairest and helped minority views. The samples differ, and they are treated as two sources from one research programme.
 3. **Recent B1 sources are mostly designs for "AI commons".** Proposals cover community ownership and governance of AI as digital commons (S43, S44), tokenized AI models (S49) and on-chain voting on AI alignment rules (S54). None is tested, and S54 promotes its own protocol.
 4. **B2 is mostly analysis and stated commitments.** Studies of Bittensor, a decentralized AI network, find no single controller, with influence spread across protocol governance, validators, subnets and capital (S17); a delegates' charter commits signatories to oppose centralized control (S18, advocacy-flagged). One empirical study finds high participation inequality both in the open ERC-8004 discussion and in a corporate agent-protocol process (S27, Medium).
@@ -163,11 +163,11 @@ Community governance of AI is better tested in small, designed experiments (B1) 
 
 #### Findings
 
-1. **Capture, loss of oversight and decision quality are the most often named risks.** Capture (R4) is named in 32 of 53 sources, loss of oversight (R6) in 30, decision quality (R8) in 29 and opacity (R2) in 28. Accountability (R1) and security (R3) are named in 25 each, legitimacy (R5) in 22 and privacy (R7) in 15.
+1. **Capture, decision quality and loss of oversight are the most often named risks.** Capture (R4) is named in 32 of 53 sources, decision quality (R8) in 31, loss of oversight (R6) in 29 and opacity (R2) in 28. Accountability (R1) and security (R3) are named in 25 each, legitimacy (R5) in 22 and privacy (R7) in 15.
 2. **Coverage is broad but shallow.** 61 of 64 cells have at least one source. Three are empty: deliberation × security (A3×R3), deliberation × oversight (A3×R6) and treasury × legitimacy (A5×R5).
 3. **Most cells lack adequate evidence.** Of 64 cells, 12 are evidence gaps (no empirical study), 19 have only Low-rated studies, 6 are thin, 3 are discourse gaps and 24 have no gap.
-4. **Empirical evidence is concentrated in voting (A1).** A1 has empirical studies in every column except privacy, and three of them are rated Medium (S02, S23, S24). Grant allocation (A4) has one Low-rated study across all eight risks.
-5. **Many cells depend on sources with an interest in the result.** Twenty-eight of 53 sources carry an advocacy flag (13 Yes, 14 Partly, 1 to check). Without them, covered cells fall from 61 to 51, and ten cells lose all their empirical evidence, mostly in disputes (A6) and agent networks (B2). No Medium-rated study is lost, so what is lost is self-reported or vendor material (Annex C).
+4. **Empirical evidence is concentrated in voting (A1).** A1 has empirical studies in every column except privacy, and three of them are rated Medium (S02, S23, S24). Grant allocation (A4) has two Low-rated studies (S03, S10) across all eight risks, and four of its eight cells have none.
+5. **Many cells depend on sources with an interest in the result.** Twenty-eight of 53 sources carry an advocacy flag (13 Yes, 14 Partly, 1 to check). Without them, covered cells fall from 61 to 54, and nine cells lose all their empirical evidence, mostly in disputes (A6) and agent networks (B2). No Medium-rated study is lost, so what is lost is self-reported or vendor material (Annex C).
 6. **Studies from other fields mostly challenge optimistic claims.** Of 10 studies from comparable settings, 5 challenge, 3 are mixed and 2 support the idea that AI's benefits would carry over to DAOs. For example, LLM scores of grant applications agreed only weakly with expert scores (rank correlation 0.22; I05); AI summaries showed bias by author status (I06); and failures of web identity certificates came mainly from issuers not following rules, not from broken cryptography (I09). These studies suggest hypotheses only (Annex D).
 
 #### Conclusions
@@ -207,7 +207,7 @@ The standards gap is built into the field: DAO standards ignore AI, and AI stand
 #### Findings
 
 1. **No new principles are appearing.** The last 14 sources coded (S42 to S55) added no new principle theme, well past the five required. The final batch of 10 added none, below the 5% threshold. The estimate of unseen themes (Chao1) is 22, equal to the 22 observed, because only one theme appears in a single source.
-2. **The priority ranking is stable.** Removing the final batch of 10 sources leaves the ten highest-priority gaps unchanged. Eight of 40 scores change by one point, all in drafting and summarizing (A2) because S46 adds a live use, and the rank correlation between the two rankings is 0.98. Removing both expansion batches (20 sources) changes the gap type of 9 cells but keeps 9 of the top 10.
+2. **The priority ranking is stable.** Removing the final batch of 10 sources leaves the ten highest-priority gaps unchanged. Eight of 40 scores change by one point, all in drafting and summarizing (A2) because S46 adds a live use, and the rank correlation between the two rankings is 0.98. Removing both expansion batches (20 sources) changes the gap type of 10 cells but keeps 9 of the top 10.
 3. **Coverage of cells stopped growing.** The map has covered 61 of 64 cells since the 34th source.
 4. **A human check agreed with the AI-drafted codes.** The Principal Researcher re-coded five sources without the theme list and agreed with the codes; no new themes emerged.
 
@@ -220,7 +220,7 @@ For this report's purpose (showing where evidence is present or missing and whic
 1. **The search frame.** Sources were found through English-language web searches. Governance discussion in chat channels (such as Discord and Telegram), in other languages and in private reports is under-represented. The extra batches used to test saturation came from the same kind of search, so they show that this frame is exhausted, not that other channels would add nothing.
 2. **Counts are not prevalence.** The map counts what has been written, not what is happening. A use with many sources may be more written about, not more common. Deployment scores in the gap ranking reflect the sample: for example, AI in disputes scores Low because only one source describes a live (beta) system.
 3. **Small and uneven sample.** Fifty-three sources is small for 64 cells. Deliberation (A3) and disputes (A6) have only four sources each, so their cell-level findings are fragile.
-4. **Weak evidence base.** No study is rated High. Most empirical studies are single cases, self-reported or tests against past decisions. Ten cells lose all their empirical evidence when advocacy-flagged sources are removed.
+4. **Weak evidence base.** No study is rated High. Most empirical studies are single cases, self-reported or tests against past decisions. Nine cells lose all their empirical evidence when advocacy-flagged sources are removed.
 5. **The estimate of unseen themes is unreliable at small counts.** Chao1 is based on how many themes are seen once or twice; with one theme seen once, small changes in coding can move it.
 6. **AI-assisted coding.** An AI research agent drafted the codes and the principle themes while reading. This can make themes look saturated earlier than they are. To check this, the Principal Researcher re-coded five sources without the theme list and agreed with the codes, with no new themes; a check on five sources reduces this risk but does not remove it.
 7. **Full-text rule.** Two sources that could be read only in part were dropped, and one comparison study (I02) is included with a few clipped sentences. ISO/IEC 42001 was assessed from its overview only.
@@ -290,27 +290,27 @@ Top 20 of 40 ranked cells. Flag = studies from other fields bear on the cell but
 | Rank | Cell: use × risk | Gap type | Prev. | Sev. | Depth | Total | Flag |
 |---|---|---|---|---|---|---|---|
 | 1 | A4R1: Grants and funding × Accountability | Evidence gap | H | H | H | 9 |  |
-| 2 | A4R3: Grants and funding × Security and manipulation | Evidence gap | H | H | H | 9 |  |
-| 3 | A4R4: Grants and funding × Capture | Evidence gap | H | H | H | 9 |  |
-| 4 | A4R6: Grants and funding × Loss of oversight | Evidence gap | H | H | H | 9 |  |
-| 5 | A4R8: Grants and funding × Decision quality | Weak | H | H | M | 8 | Yes |
-| 6 | A1R7: Voting and delegation × Privacy | Evidence gap | H | M | H | 8 |  |
-| 7 | A4R2: Grants and funding × Opacity | Evidence gap | H | M | H | 8 |  |
-| 8 | A4R5: Grants and funding × Legitimacy | Evidence gap | H | M | H | 8 |  |
-| 9 | A4R7: Grants and funding × Privacy | Evidence gap | H | M | H | 8 |  |
-| 10 | A5R6: Treasury and execution × Loss of oversight | Weak | M | H | M | 7 | Yes |
-| 11 | A5R3: Treasury and execution × Security and manipulation | Weak | M | H | M | 7 | Yes |
-| 12 | A5R8: Treasury and execution × Decision quality | Weak | M | H | M | 7 | Yes |
-| 13 | B2R1: Decentralized AI networks and agents × Accountability | Weak | M | H | M | 7 | Yes |
-| 14 | B2R3: Decentralized AI networks and agents × Security and manipulation | Weak | M | H | M | 7 | Yes |
-| 15 | A2R3: Drafting and summarizing × Security and manipulation | Evidence gap | M | M | H | 7 |  |
-| 16 | A3R3: Deliberation × Security and manipulation | Discourse gap | M | M | H | 7 |  |
-| 17 | A3R6: Deliberation × Loss of oversight | Discourse gap | M | M | H | 7 |  |
+| 2 | A4R4: Grants and funding × Capture | Evidence gap | H | H | H | 9 |  |
+| 3 | A4R8: Grants and funding × Decision quality | Weak | H | H | M | 8 | Yes |
+| 4 | A5R6: Treasury and execution × Loss of oversight | Evidence gap | M | H | H | 8 | Yes |
+| 5 | A5R3: Treasury and execution × Security and manipulation | Evidence gap | M | H | H | 8 | Yes |
+| 6 | A5R8: Treasury and execution × Decision quality | Evidence gap | M | H | H | 8 | Yes |
+| 7 | A1R7: Voting and delegation × Privacy | Evidence gap | H | M | H | 8 |  |
+| 8 | A4R3: Grants and funding × Security and manipulation | Weak | H | H | M | 8 |  |
+| 9 | A4R5: Grants and funding × Legitimacy | Evidence gap | H | M | H | 8 |  |
+| 10 | A4R6: Grants and funding × Loss of oversight | Weak | H | H | M | 8 |  |
+| 11 | A4R7: Grants and funding × Privacy | Evidence gap | H | M | H | 8 |  |
+| 12 | B2R1: Decentralized AI networks and agents × Accountability | Weak | M | H | M | 7 | Yes |
+| 13 | B2R3: Decentralized AI networks and agents × Security and manipulation | Weak | M | H | M | 7 | Yes |
+| 14 | A2R3: Drafting and summarizing × Security and manipulation | Evidence gap | M | M | H | 7 |  |
+| 15 | A3R3: Deliberation × Security and manipulation | Discourse gap | M | M | H | 7 |  |
+| 16 | A3R6: Deliberation × Loss of oversight | Discourse gap | M | M | H | 7 |  |
+| 17 | A4R2: Grants and funding × Opacity | Weak | H | M | M | 7 |  |
 | 18 | A5R5: Treasury and execution × Legitimacy | Discourse gap | M | M | H | 7 |  |
 | 19 | A5R7: Treasury and execution × Privacy | Evidence gap | M | M | H | 7 |  |
 | 20 | B1R6: Collective governance of AI × Loss of oversight | Evidence gap | M | M | H | 7 |  |
 
-**Reading the ranking.** Grant allocation (A4) takes eight of the top ten places because it combines live and pilot use, decisions that move money and almost no evidence. Voting and delegation privacy (A1×R7) and treasury oversight (A5×R6) complete the top ten; the rest of treasury and execution, agent networks (B2) and the empty deliberation cells follow.
+**Reading the ranking.** Grant allocation (A4) takes six of the top ten places because it combines live and pilot use, decisions that move money and almost no evidence. Treasury and execution (A5) takes three (oversight, security and decision quality), and voting and delegation privacy (A1×R7) completes the ten. Places 3 to 11 all score 8, so the line between ten and eleven is set by the tie-break rules; A4×R7 is eleventh. The rest of treasury and execution, agent networks (B2) and the empty deliberation cells follow.
 
 ### Annex B. Saturation [M1]
 
@@ -331,10 +331,10 @@ Top 20 of 40 ranked cells. Flag = studies from other fields bear on the cell but
 | Analysis | Covered cells | Cells losing all empirical evidence | Medium-rated evidence lost | Reading |
 |---|---|---|---|---|
 | All 53 sources | 61 | — | — | — |
-| Without advocacy-flagged sources (28; 25 remain) | 51 | 10 (A4×R8; A6×R1, R2, R6, R7; B2×R1, R3, R6, R7, R8) | None | Dispute and agent-network findings are fragile; 18 gap types change; 6 of the top 10 stay |
+| Without advocacy-flagged sources (28; 25 remain) | 54 | 9 (A6×R1, R2, R6, R7; B2×R1, R3, R6, R7, R8) | None | Dispute and agent-network findings are fragile; 16 gap types change; 6 of the top 10 stay |
 | Without Metagov-affiliated sources (S13, S14, S46) | 61 | 0 | None | Robust: 1 gap type changes; same top 10 |
 | Without the final expansion batch (S46 to S55) | 61 | 0 | None | Robust: same top 10; rank correlation 0.98 |
-| Without both expansion batches (33 sources) | — | — | None | 9 gap types change; 9 of the top 10 stay |
+| Without both expansion batches (33 sources) | — | — | None | 10 gap types change; 9 of the top 10 stay |
 | Without the distant comparison study (I02) | — | — | — | No change to the map; only hypothesis H-A3-1 rests on it |
 
 ### Annex D. Hypotheses from other fields [RQ3, agenda]
